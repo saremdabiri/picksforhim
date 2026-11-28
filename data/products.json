@@ -24,7 +24,7 @@
     "url": "https://www.amazon.com/dp/B099TCPMQ5",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=braun+series+9+pro"
   },
   {
@@ -164,7 +164,7 @@
     "url": "https://www.amazon.com/dp/B07GLK1NC2",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=traeger+pro+22"
   },
   {
@@ -584,7 +584,7 @@
     "url": "https://www.amazon.com/dp/B0F8QZ7233",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=garmin+forerunner+970"
   },
   {
@@ -766,7 +766,7 @@
     "url": "https://www.amazon.com/dp/B0GSS4SGZR",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=airpods+max+2"
   },
   {
@@ -864,7 +864,7 @@
     "url": "https://www.amazon.com/dp/B0F2GYMC8H",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=meta+quest+3s"
   },
   {
@@ -892,7 +892,7 @@
     "url": "https://www.amazon.com/dp/B00DS4767K",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=breville+barista+express"
   },
   {
@@ -906,7 +906,7 @@
     "url": "https://www.amazon.com/dp/B0BG5YV9TX",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=solo+stove+bonfire"
   },
   {
@@ -1077,7 +1077,7 @@
     "url": "https://www.amazon.com/dp/B0F3GWXLTS",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=nintendo+switch+2"
   },
   {
@@ -1147,7 +1147,7 @@
     "url": "https://www.amazon.com/dp/B0C8RR4WN3",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=kindle+paperwhite+signature+edition"
   },
   {
@@ -2027,7 +2027,7 @@
     "dateAdded": "2026-11-08",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-11-28"
   },
   {
     "id": "leatherman-signal",
@@ -2648,7 +2648,7 @@
     "url": "https://www.amazon.com/dp/B0C3PQHGR7",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-11-28"
   },
   {
     "id": "chamberlain-myq-smart-garage-control",
@@ -2674,7 +2674,7 @@
     "url": "https://www.amazon.com/dp/B0HJ9ZXCSD",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=apple+watch+series+12"
   },
   {
@@ -3192,7 +3192,7 @@
     "url": "https://www.amazon.com/dp/B095BRZYP2",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-25",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=coravin+timeless+three+plus"
   },
   {
@@ -3458,5 +3458,103 @@
     "verified": true,
     "lastVerified": "2026-11-27",
     "merchant": "Amazon"
+  },
+  {
+    "id": "coravin-timeless-six-plus",
+    "name": "Coravin Timeless Six+ Wine By-the-Glass System",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Coravin's flagship by-the-glass system: pours through the cork with argon so the bottle keeps for weeks; includes an aerator and stand.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B0H37N4C3G",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=coravin+timeless+six+plus"
+  },
+  {
+    "id": "ivation-12-bottle-wine-cooler",
+    "name": "Ivation 12-Bottle Compressor Wine Cooler with Lock",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Freestanding compressor wine fridge for 12 bottles with a digital thermostat, glass door and lock.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B0864S2FPR",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=ivation+12+bottle+wine+cooler"
+  },
+  {
+    "id": "zwiesel-glas-pure-cabernet-set-4",
+    "name": "Zwiesel Glas Pure Cabernet Red Wine Glasses (Set of 4)",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Tall, thin-rimmed German crystal red wine glasses, dishwasher safe, set of four.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B00MIOGBA4",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=zwiesel+glas+pure+cabernet"
+  },
+  {
+    "id": "le-chateau-crystal-wine-decanter",
+    "name": "Le Chateau Crystal Wine Decanter with Built-in Aerator",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Hand-blown lead-free crystal decanter with a built-in aerator spout for red wine.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B01AVTQ1D4",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=le+chateau+wine+decanter"
+  },
+  {
+    "id": "oxo-steel-vertical-lever-corkscrew",
+    "name": "OXO Steel Vertical Lever Corkscrew with Foil Cutter",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Lever-style wine opener that pulls a cork in one smooth motion; includes a removable foil cutter.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B01DP8Q5BG",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=oxo+vertical+lever+corkscrew"
+  },
+  {
+    "id": "rabbit-wine-aerator-pourer",
+    "name": "Rabbit Wine Aerator Pourer Spout",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "In-bottle aerator and pourer that opens up red wine as it pours, with a drip-free spout.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B00M72R5GG",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=rabbit+wine+aerator+pourer"
+  },
+  {
+    "id": "vacu-vin-wine-saver-pump",
+    "name": "Vacu Vin Original Wine Saver Pump with 4 Stoppers",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "Hand vacuum pump and reusable stoppers that seal an open bottle to keep wine fresher for days.",
+    "image": null,
+    "dateAdded": "2026-11-28",
+    "url": "https://www.amazon.com/dp/B07ZTXD1R6",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=vacu+vin+wine+saver"
   }
 ]
