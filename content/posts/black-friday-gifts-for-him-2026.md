@@ -4,8 +4,8 @@
  "slug": "black-friday-gifts-for-him-2026",
  "pillar": "gift-guides",
  "date": "2026-10-27",
- "updated": "2026-11-26",
- "description": "The best Black Friday gifts for him in 2026, checked November 26: the Nintendo Switch 2 (40K+ bought last month), Apple Watch Series 12, Meta Quest 3S, Garmin watches with Black Friday deals, a Traeger grill and a DEWALT drill set, all rated 4.4 stars or higher and sold by Amazon.com, the brand or an authorized dealer.",
+ "updated": "2026-11-28",
+ "description": "The best Black Friday gifts for him in 2026, checked November 28: the Nintendo Switch 2 (40K+ bought last month), Apple Watch Series 12, Meta Quest 3S, Garmin watches with Black Friday deals, a Traeger grill and a DEWALT drill set, all rated 4.4 stars or higher and sold by Amazon.com, the brand or an authorized dealer.",
  "heroAlt": "Wrapped gifts in black paper with gold ribbon beside headphones, a watch and a game controller",
  "keyword": "black friday gifts for him 2026",
  "quickPicks": [
@@ -82,6 +82,10 @@
    "a": "Black Friday is Friday, November 27, 2026, and Cyber Monday is November 30. Many Amazon deals start earlier in November, and several of the picks on this page are already marked down."
   },
   {
+   "q": "Are there still Cyber Monday deals on gifts for him in 2026?",
+   "a": "Yes. Cyber Monday is Monday, November 30, 2026, and many Black Friday prices on Amazon carry through the weekend into Cyber Monday. Every pick on this page was re-checked on November 28; tap through to see today's price, since deals can end without notice."
+  },
+  {
    "q": "What are the best Black Friday gifts for him in 2026?",
    "a": "The big-ticket gifts most worth buying on sale this year: the Nintendo Switch 2, Apple Watch Series 12, Garmin Forerunner 970 and Instinct 3 (both with Black Friday deals when we checked), Meta Quest 3S, a Traeger pellet grill and a DEWALT drill kit."
   },
@@ -113,7 +117,7 @@
 ---
 Black Friday is the one week a year when the big gifts, the ones he'd never buy himself, get within reach. This list skips the gadget filler and sticks to big-ticket gifts that are worth the money at any price: each one is rated 4.4 stars or higher on Amazon.
 
-Every pick was re-checked on Amazon on November 26, 2026: in stock, with an Add to Cart button, and sold by Amazon.com, the brand or an authorized dealer. We refresh this page through Cyber Monday and swap in whatever is actually on sale; picks with a Black Friday deal badge when we checked say so. We never list prices here because they change by the hour; each button shows today's price on Amazon.
+Every pick was re-checked on Amazon on November 28, 2026: in stock, with an Add to Cart button, and sold by Amazon.com, the brand or an authorized dealer. We refresh this page through Cyber Monday and swap in whatever is actually on sale; picks with a Black Friday deal badge when we checked say so. We never list prices here because they change by the hour; each button shows today's price on Amazon.
 
 <!-- list -->
 
