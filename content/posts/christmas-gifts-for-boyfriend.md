@@ -132,3 +132,5 @@ Shopping for his family too? See [Christmas gifts for dad](/christmas-gifts-for-
 
 
 Running out of time? See [last minute Christmas gifts for him](/last-minute-christmas-gifts-for-him/), with 2026 shipping cutoffs.
+
+**Just got engaged?** See [engagement gifts for fiance (male)](/engagement-gifts-for-fiance/): 8 keepsakes he will actually use, from a leather wallet to a honeymoon duffel.

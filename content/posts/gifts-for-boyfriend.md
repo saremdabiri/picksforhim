@@ -128,3 +128,5 @@ For Christmas, pair one practical gift with one personal one. AirPods Pro 3 or a
 Also see [Christmas gifts for boyfriend](/christmas-gifts-for-boyfriend/), [gifts for husband](/gifts-for-husband/), [birthday gifts for men](/birthday-gifts-for-men/) and [Christmas gifts for him](/luxury-christmas-gifts-for-him/). Shopping for her too? Try [gifts for girlfriend](https://picksforher.com/gifts-for-girlfriend/) on Picks for Her.
 
 **Just got engaged?** Our [Christmas gifts for fiance (male)](/christmas-gifts-for-fiance/) guide has 8 sentimental and practical picks for your first Christmas engaged.
+
+**Just got engaged?** See [engagement gifts for fiance (male)](/engagement-gifts-for-fiance/): 8 keepsakes he will actually use, from a leather wallet to a honeymoon duffel.

@@ -115,3 +115,5 @@ For your first Christmas engaged, give one gift that looks back and one that loo
 If you're saving for the wedding, keep the gift small and personal. The What I Love About You book and the A Year of Us journal are budget-friendly and mean more than a pricier gadget. Pair one with an experience you plan yourself, like recreating your first date. More ideas: [Christmas gifts for boyfriend](/christmas-gifts-for-boyfriend/), [Christmas gifts for men under 25 dollars](/christmas-gifts-for-men-under-25/) and [sentimental gifts for boyfriend](/gifts-for-boyfriend/).
 
 Shopping for her too? See [Christmas gifts for fiance (female)](https://picksforher.com/christmas-gifts-for-fiance/) on our sister site Picks for Her. Already married? Start with [Christmas gifts for husband](/christmas-gifts-for-husband/).
+
+**Just got engaged?** See [engagement gifts for fiance (male)](/engagement-gifts-for-fiance/): 8 keepsakes he will actually use, from a leather wallet to a honeymoon duffel.
