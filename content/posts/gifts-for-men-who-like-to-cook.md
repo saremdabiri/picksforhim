@@ -31,9 +31,9 @@
    "text": "An electric outdoor grill that also smokes with real wood pellets, air fries, roasts, bakes, broils and dehydrates. Its 180 square inches fit up to a 10-pound brisket or two racks of ribs, and the ProConnect app lets him monitor two proteins from his phone. Rated 4.6 stars by more than 1,000 buyers, shipped and sold by Amazon.com.\n\n**Best for:** patios and decks where a full-size smoker won't fit.\n\n**Skip it if:** he feeds big crowds; the Traeger below has more room."
   },
   {
-   "title": "Traeger Pro 22 pellet grill: the classic big-backyard smoker",
+   "title": "Traeger Woodridge Pro pellet grill: the classic big-backyard smoker",
    "product": "traeger-pro-22",
-   "text": "Traeger's long-running wood pellet grill: it grills, smokes, bakes, roasts, braises and does BBQ with digital temperature control, so he sets the heat and the grill feeds itself pellets. It's the one to get for a guy who wants to smoke whole briskets and pork shoulders for the family. Rated 4.5 stars by nearly 2,500 buyers, shipped and sold by Amazon.com.\n\n**Best for:** the backyard pitmaster with room for a full-size grill.\n\n**Skip it if:** he lives in an apartment; pick the Ninja Woodfire or the pizza oven."
+   "text": "Traeger's WiFi-connected Woodridge Pro pellet grill: it grills, smokes, bakes, roasts, braises and does BBQ with digital temperature control, so he sets the heat and the grill feeds itself pellets. It's the one to get for a guy who wants to smoke whole briskets and pork shoulders for the family. Rated 4.3 stars on Amazon, shipped and sold by Amazon.com.\n\n**Best for:** the backyard pitmaster with room for a full-size grill.\n\n**Skip it if:** he lives in an apartment; pick the Ninja Woodfire or the pizza oven."
   },
   {
    "title": "Ninja Artisan pizza oven: 12-inch pizza in about 3 minutes",
@@ -63,7 +63,7 @@
   },
   {
    "q": "What is a good Christmas gift for a man who loves to grill?",
-   "a": "A wireless meat thermometer like the MEATER Plus is the safest pick because it works with any grill. For a bigger gift, the Ninja Woodfire ProConnect Premium XL grills and smokes with real wood pellets, and the Traeger Pro 22 suits big backyards."
+   "a": "A wireless meat thermometer like the MEATER Plus is the safest pick because it works with any grill. For a bigger gift, the Ninja Woodfire ProConnect Premium XL grills and smokes with real wood pellets, and the Traeger Woodridge Pro suits big backyards."
   },
   {
    "q": "What temperature should steak and chicken be cooked to?",
@@ -96,7 +96,7 @@ We chose these from Amazon listings rated 4.3 stars or higher with hundreds or t
 | MEATER Plus thermometer | Both | Every cook | 4.3 stars |
 | Shun Classic 8-in chef's knife | Indoor | Everyday prep | 4.7 stars |
 | Ninja Woodfire ProConnect XL | Outdoor | Patios and decks | 4.6 stars |
-| Traeger Pro 22 | Outdoor | Big-backyard smoking | 4.5 stars |
+| Traeger Woodridge Pro | Outdoor | Big-backyard smoking | 4.3 stars |
 | Ninja Artisan pizza oven | Outdoor | Homemade pizza | 4.7 stars |
 | Le Creuset 5.5-qt Dutch oven | Indoor | Braises and stews | 4.6 stars |
 | Breville Smart Oven Air Fryer Pro | Indoor | Weeknights and holidays | 4.5 stars |
@@ -112,7 +112,7 @@ Because doneness is the hardest part of grilling, and a probe solves it. FoodSaf
 
 ## Grill, smoker or pizza oven: which outdoor gift should you pick?
 
-Match it to his space. A Traeger Pro 22 is the classic choice for a big backyard and long smoking sessions. The Ninja Woodfire ProConnect fits a patio or deck and still smokes with real wood pellets. If he already has a grill, the Ninja Artisan pizza oven adds something new instead of replacing what he has. For more big-ticket ideas, see our [luxury gifts for men](/luxury-gifts-for-men/) and [gifts for men who have everything](/gifts-for-men-who-have-everything/) guides.
+Match it to his space. A Traeger Woodridge Pro is the classic choice for a big backyard and long smoking sessions. The Ninja Woodfire ProConnect fits a patio or deck and still smokes with real wood pellets. If he already has a grill, the Ninja Artisan pizza oven adds something new instead of replacing what he has. For more big-ticket ideas, see our [luxury gifts for men](/luxury-gifts-for-men/) and [gifts for men who have everything](/gifts-for-men-who-have-everything/) guides.
 
 ## Tips for giving a cooking gift
 

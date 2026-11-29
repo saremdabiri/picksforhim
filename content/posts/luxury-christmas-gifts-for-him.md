@@ -30,9 +30,9 @@
    "text": "Nintendo's new console plays on the big TV or as a handheld on the couch or a flight, with a larger, sharper screen than the original. It's one of the most-bought gifts on Amazon this season (20K+ bought last month), rated 4.8 stars and sold by Amazon.com."
   },
   {
-   "title": "For the pitmaster: Traeger Pro 22",
+   "title": "For the pitmaster: Traeger Woodridge Pro",
    "product": "traeger-pro-22",
-   "text": "Wood-fired flavor without babysitting a fire. The Traeger that made pellet smoking famous, and the gift that turns him into the host."
+   "text": "Wood-fired flavor without babysitting a fire. From the brand that made pellet smoking famous, and the gift that turns him into the host."
   },
   {
    "title": "For the man who checks his wrist all day: Apple Watch Series 12",

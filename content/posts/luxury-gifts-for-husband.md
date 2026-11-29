@@ -46,9 +46,9 @@
       "text": "A stainless steel, low-smoke wood-burning fire pit that turns the backyard into the place everyone wants to be. The stand lets it sit on a deck or patio.\n\n**Best for:** the husband who loves hosting."
     },
     {
-      "title": "The pitmaster's gift: Traeger Pro 22",
+      "title": "The pitmaster's gift: Traeger Woodridge Pro",
       "product": "traeger-pro-22",
-      "text": "The wood-pellet smoker that made pellet grilling famous, with 572 sq in of cooking space. He sets the temperature and the Traeger keeps the fire going.\n\n**Best for:** weekend grillers ready for brisket and ribs."
+      "text": "Traeger's WiFi-connected pellet smoker, from the brand that made pellet grilling famous, with 970 sq in of cooking space. He sets the temperature and the Traeger keeps the fire going.\n\n**Best for:** weekend grillers ready for brisket and ribs."
     },
     {
       "title": "The signature scent: Valentino Uomo Born in Roma Green Stravaganza",
@@ -110,7 +110,7 @@ That's the trick with luxury gifts for a husband: skip the novelty and upgrade t
 | Apple AirPods Max 2 | Headphones | Travel and work from home |
 | Hyperice Normatec Elite | Recovery boots | Runners and lifters |
 | Solo Stove Bonfire | Fire pit | The host |
-| Traeger Pro 22 | Pellet smoker | The griller |
+| Traeger Woodridge Pro | Pellet smoker | The griller |
 | Valentino Born in Roma Green Stravaganza | Fragrance | Date nights |
 | Oura Ring 5 | Smart ring | Sleep and fitness data |
 | Bellroy Hide & Seek | Leather wallet | A second gift |

@@ -40,9 +40,9 @@
    "text": "Bright, sharp 10x42 binoculars from the optics brand hunters trust most, waterproof and fogproof and covered by Vortex's no-questions-asked VIP warranty. Rated 4.8 stars by thousands of Amazon buyers.\n\n**Add:** a bino harness keeps them on his chest and out of the way."
   },
   {
-   "title": "Vortex Viper HD 3000 rangefinder: know the distance",
+   "title": "Vortex Sonora HD 1800 rangefinder: know the distance",
    "product": "vortex-crossfire-hd-1400",
-   "text": "A 7x25 laser rangefinder rated to 3,000 yards (2,000 yards on game), with HD glass, a red OLED display that stays readable in low light, four target modes plus angle-compensated ranging, and Vortex's lifetime VIP warranty. Rated 4.6 stars by 230+ Amazon buyers."
+   "text": "A 6x21 laser rangefinder with HD glass that ranges to 1,800 yards on reflective targets and 700 yards on game, with HCD angle-compensated ranging for bow and rifle shots, O-ring seals against moisture and dust, and a soft carry case. Rated 4.7 stars by 100+ Amazon buyers, with 600+ bought in the past month."
   },
   {
    "title": "Hunter Safety System Ultra-Lite harness: the gift that brings him home",
@@ -122,7 +122,7 @@ We chose the Amazon picks from listings rated 4.3 stars or higher with hundreds 
 | TIDEWE heated gloves | Heated gloves | Mid-size gift | Late season, duck blinds | TideWe |
 | TIDEWE Slough Dawgs waders | Bootfoot waders | Big gift | Duck and goose hunters | TideWe |
 | Vortex Crossfire HD 10x42 | Binoculars | Mid-size gift | Every hunter (4.8 stars) | Amazon |
-| Vortex Viper HD 3000 | Laser rangefinder | Big gift | Bow and rifle hunters (4.6 stars) | Amazon |
+| Vortex Sonora HD 1800 | Laser rangefinder | Mid-size gift | Bow and rifle hunters (4.7 stars) | Amazon |
 | Hunter Safety System Ultra-Lite | Tree stand harness | Mid-size gift | Tree stand hunters (4.8 stars) | Amazon |
 | Tactacam REVEAL X 3.0 2-pack | Cellular trail cameras | Big gift | Scouting from home (4.4 stars) | Amazon |
 | Outdoor Edge RazorPro L | Replaceable-blade knife | Small gift | Field dressing (4.8 stars) | Amazon |

@@ -21,9 +21,9 @@
    "text": "The 1970s-inspired PRX has an integrated steel bracelet and a sunburst dial that looks far more expensive than it is. A classic way to mark a 50th birthday. Rated 4.6 stars and sold by Amazon.com."
   },
   {
-   "title": "For the weekend pitmaster: Traeger Pro 22 pellet grill",
+   "title": "For the weekend pitmaster: Traeger Woodridge Pro pellet grill",
    "product": "traeger-pro-22",
-   "text": "Wood-fired flavor with set-it-and-forget-it temperature control, so he can smoke brisket, ribs or a Christmas turkey without babysitting a fire. Rated 4.5 stars by about 2,500 buyers and sold by Amazon.com."
+   "text": "Wood-fired flavor with set-it-and-forget-it temperature control, so he can smoke brisket, ribs or a Christmas turkey without babysitting a fire. Rated 4.3 stars on Amazon and sold by Amazon.com."
   },
   {
    "title": "For his golf game: Garmin Approach S70",
@@ -59,7 +59,7 @@
  "faq": [
   {
    "q": "What are the best Christmas gifts for men over 50?",
-   "a": "The best Christmas gifts for men over 50 are high-quality upgrades to things he already enjoys: a Tissot PRX watch, a Traeger Pro 22 pellet grill, a Garmin Approach S70 golf watch, an Oura Ring 5 for sleep tracking, or a Solo Stove Bonfire for the backyard."
+   "a": "The best Christmas gifts for men over 50 are high-quality upgrades to things he already enjoys: a Tissot PRX watch, a Traeger Woodridge Pro pellet grill, a Garmin Approach S70 golf watch, an Oura Ring 5 for sleep tracking, or a Solo Stove Bonfire for the backyard."
   },
   {
    "q": "What are the best gifts for men in their 50s?",
@@ -67,7 +67,7 @@
   },
   {
    "q": "What is a good 50th birthday gift for a husband?",
-   "a": "Something lasting that marks the year: a Swiss watch, a signature cologne like Valentino Born in Roma, or a big hobby upgrade such as the Traeger Pro 22 or Garmin Approach S70. More ideas in our [gifts for husband](/gifts-for-husband/) guide."
+   "a": "Something lasting that marks the year: a Swiss watch, a signature cologne like Valentino Born in Roma, or a big hobby upgrade such as the Traeger Woodridge Pro or Garmin Approach S70. More ideas in our [gifts for husband](/gifts-for-husband/) guide."
   },
   {
    "q": "What do you buy a 50 year old man who has everything?",
@@ -91,7 +91,7 @@
 }
 ---
 
-**Looking for Christmas gifts for men over 50?** Did you know most men his age would rather have one great thing than five OK ones? By 50 he has the basics, so the best gift is the best version of something he already loves: a **Tissot PRX** Swiss watch, a **Traeger Pro 22** pellet grill for the weekend pitmaster, or a **Garmin Approach S70** for his golf game. Every pick works just as well as a 50th birthday gift for a husband or dad.
+**Looking for Christmas gifts for men over 50?** Did you know most men his age would rather have one great thing than five OK ones? By 50 he has the basics, so the best gift is the best version of something he already loves: a **Tissot PRX** Swiss watch, a **Traeger Woodridge Pro** pellet grill for the weekend pitmaster, or a **Garmin Approach S70** for his golf game. Every pick works just as well as a 50th birthday gift for a husband or dad.
 
 The best gifts for men in their 50s celebrate the things he has earned time for: a long round of golf, a slow-smoked brisket, a fire on the patio and a good night's sleep. Whether you're shopping for a 50th birthday gift for your husband or a Christmas gift for your dad, the goal is the best version of something he'll use every week.
 
@@ -104,7 +104,7 @@ Every pick below was checked on Amazon this week: in stock, rated 4.4 stars or h
 | Gift | Category | Best for |
 |---|---|---|
 | Tissot PRX | Swiss watch | The milestone gift |
-| Traeger Pro 22 | Pellet grill | Weekend pitmaster |
+| Traeger Woodridge Pro | Pellet grill | Weekend pitmaster |
 | Garmin Approach S70 | Golf smartwatch | His golf game |
 | Armani Acqua di Giò | Cologne | Safe signature scent |
 | Oura Ring 5 | Smart ring | Sleep and fitness tracking |

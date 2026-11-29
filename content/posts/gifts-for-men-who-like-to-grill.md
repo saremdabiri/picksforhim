@@ -4,7 +4,7 @@
  "slug": "gifts-for-men-who-like-to-grill",
  "pillar": "gift-guides",
  "date": "2026-11-10",
- "description": "The best gifts for men who like to grill and smoke in 2026: a Traeger Pro 22 pellet smoker, the Ninja Woodfire ProConnect XL, a Blackstone 36-inch griddle, the Weber Original Kettle, MEATER Plus and Alpha Grillers thermometers and more, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best gifts for men who like to grill and smoke in 2026: a Traeger Woodridge Pro pellet smoker, the Ninja Woodfire ProConnect XL, a Blackstone 36-inch griddle, the Weber Original Kettle, MEATER Plus and Alpha Grillers thermometers and more, all rated 4.3 stars or higher on Amazon.",
  "heroAlt": "A man flipping burgers on a black outdoor griddle next to a pellet smoker on a backyard patio at dusk",
  "keyword": "gifts for men who like to grill",
  "quickPicks": [
@@ -15,9 +15,9 @@
  "listHeading": "The best gifts for men who like to grill",
  "items": [
   {
-   "title": "Traeger Pro 22 pellet grill: the big gift for the guy who wants to smoke",
+   "title": "Traeger Woodridge Pro pellet grill: the big gift for the guy who wants to smoke",
    "product": "traeger-pro-22",
-   "text": "A wood pellet grill and smoker with 572 square inches of cooking space. He fills the hopper, sets the temperature, and the controller feeds pellets to hold it, which is why pellet grills are the easiest way into low-and-slow brisket, ribs and pulled pork. Shipped and sold by Amazon and rated 4.5 stars by nearly 2,500 buyers when we checked.\n\n**Best for:** the man who keeps saying he wants to get into smoking.\n\n**Skip it if:** he only grills burgers on weeknights; the griddle or kettle fits better."
+   "text": "A wood pellet grill and smoker with 970 square inches of cooking space. He fills the hopper, sets the temperature, and the controller feeds pellets to hold it, which is why pellet grills are the easiest way into low-and-slow brisket, ribs and pulled pork. Shipped and sold by Amazon and rated 4.3 stars when we checked.\n\n**Best for:** the man who keeps saying he wants to get into smoking.\n\n**Skip it if:** he only grills burgers on weeknights; the griddle or kettle fits better."
   },
   {
    "title": "Ninja Woodfire ProConnect Premium XL: grill and smoker that talks to his phone",
@@ -58,11 +58,11 @@
  "faq": [
   {
    "q": "What is a good gift for a man who likes to grill?",
-   "a": "A thermometer is the safest pick because it works with any grill: the MEATER Plus for wireless monitoring or the Alpha Grillers instant-read for quick checks. For a bigger gift, pick a cooker he doesn't own yet: a Traeger Pro 22 for smoking, a Blackstone griddle for flat-top cooking or a Weber Kettle for charcoal."
+   "a": "A thermometer is the safest pick because it works with any grill: the MEATER Plus for wireless monitoring or the Alpha Grillers instant-read for quick checks. For a bigger gift, pick a cooker he doesn't own yet: a Traeger Woodridge Pro for smoking, a Blackstone griddle for flat-top cooking or a Weber Kettle for charcoal."
   },
   {
    "q": "What do you get a man who likes to grill and smoke meat?",
-   "a": "A pellet smoker such as the Traeger Pro 22, or the Ninja Woodfire ProConnect XL if he has a small patio, plus a wireless thermometer like the MEATER Plus so he can leave long cooks alone."
+   "a": "A pellet smoker such as the Traeger Woodridge Pro, or the Ninja Woodfire ProConnect XL if he has a small patio, plus a wireless thermometer like the MEATER Plus so he can leave long cooks alone."
   },
   {
    "q": "Is a griddle or a grill a better gift?",
@@ -82,7 +82,7 @@
 }
 ---
 
-**Shopping for gifts for men who like to grill?** Don't let him see this list yet. The best gifts for men who like to grill (and smoke) in 2026 either give him a new way to cook or take the guesswork out of the one he has: a **Traeger Pro 22** pellet smoker, a **Blackstone 36-inch griddle**, or a **MEATER Plus** wireless thermometer that works on any grill.
+**Shopping for gifts for men who like to grill?** Don't let him see this list yet. The best gifts for men who like to grill (and smoke) in 2026 either give him a new way to cook or take the guesswork out of the one he has: a **Traeger Woodridge Pro** pellet smoker, a **Blackstone 36-inch griddle**, or a **MEATER Plus** wireless thermometer that works on any grill.
 
 We chose these from Amazon listings rated 4.3 stars or higher with hundreds or thousands of reviews, checked on the date shown on this page. We haven't used every product here. Is he into the kitchen too? See our [gifts for men who like to cook](/gifts-for-men-who-like-to-cook/) and [christmas gifts for dad](/christmas-gifts-for-dad/) guides.
 
@@ -92,7 +92,7 @@ We chose these from Amazon listings rated 4.3 stars or higher with hundreds or t
 
 | Gift | Fuel | Gift size | Best for | Rating when checked |
 |---|---|---|---|---|
-| Traeger Pro 22 | Wood pellets | Big gift | Smoking | 4.5 stars |
+| Traeger Woodridge Pro | Wood pellets | Big gift | Smoking | 4.3 stars |
 | Ninja Woodfire ProConnect XL | Electric + pellets | Big gift | Small patios, app control | 4.5 stars |
 | Blackstone 36-in griddle | Propane | Big gift | Feeding a crowd | 4.7 stars |
 | Weber Original Kettle Premium 22-in | Charcoal | Mid-size gift | Charcoal purists | 4.7 stars |

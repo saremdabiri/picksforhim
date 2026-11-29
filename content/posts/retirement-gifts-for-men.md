@@ -4,7 +4,7 @@
  "slug": "retirement-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-10-29",
- "description": "Retirement gifts for men in 2026 that match what he'll actually do with his time: a Traeger Pro 22 smoker, a Solo Stove Bonfire, a Breville espresso machine, a Hamilton Khaki Field watch, a Bushnell golf rangefinder and a Garmin fishfinder.",
+ "description": "Retirement gifts for men in 2026 that match what he'll actually do with his time: a Traeger Woodridge Pro smoker, a Solo Stove Bonfire, a Breville espresso machine, a Hamilton Khaki Field watch, a Bushnell golf rangefinder and a Garmin fishfinder.",
  "heroAlt": "A wrapped gift box beside a mechanical watch, a golf rangefinder and a cup of espresso on a wooden table",
  "keyword": "retirement gifts for men",
  "quickPicks": [
@@ -15,9 +15,9 @@
  "listHeading": "The best retirement gifts for men",
  "items": [
   {
-   "title": "For weekends that never end: Traeger Pro 22 pellet grill and smoker",
+   "title": "For weekends that never end: Traeger Woodridge Pro pellet grill and smoker",
    "product": "traeger-pro-22",
-   "text": "Retirement is when a man finally has time for a 12-hour brisket. The Pro 22 is Traeger's classic wood-pellet grill and smoker with 572 sq in of cooking space, simple enough to set and leave. Rated 4.5 stars by about 2,500 buyers, sold by Amazon.com."
+   "text": "Retirement is when a man finally has time for a 12-hour brisket. The Woodridge Pro is Traeger's WiFi-connected wood-pellet grill and smoker with 970 sq in of cooking space and a Super Smoke mode, simple enough to set and leave. Rated 4.3 stars on Amazon, sold by Amazon.com."
   },
   {
    "title": "Evenings outside: Solo Stove Bonfire 19.5 with stand",
@@ -83,7 +83,7 @@ Every pick below was checked on Amazon this week: in stock, rated 4.4 stars or h
 
 | Gift | Best for | Rating when checked |
 |---|---|---|
-| Traeger Pro 22 | The backyard pitmaster | 4.5 stars, 2,400+ ratings |
+| Traeger Woodridge Pro | The backyard pitmaster | 4.3 stars |
 | Solo Stove Bonfire | Evenings outside | 4.8 stars, 2,000+ ratings |
 | Breville Barista Express | Coffee lovers | 4.4 stars, 27,000+ ratings |
 | Hamilton Khaki Field | A lasting keepsake | 4.5 stars, 300+ ratings |

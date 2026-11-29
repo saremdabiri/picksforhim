@@ -15,7 +15,7 @@
  "listHeading": "The best Christmas gifts for dad",
  "items": [
   {
-   "title": "For the grill master: Traeger Pro 22",
+   "title": "For the grill master: Traeger Woodridge Pro",
    "product": "traeger-pro-22",
    "text": "Most dads have a grill. Far fewer have a wood-pellet smoker that holds its temperature on its own. It turns weekend cookouts and holiday dinners into his thing. Add a [MEATER Plus](https://www.amazon.com/dp/B07H8WTFHW?tag=amirdabiri-20) wireless thermometer as a stocking stuffer."
   },
@@ -67,7 +67,7 @@
   },
   {
    "q": "What should a son get his dad for Christmas?",
-   "a": "Go for the hobby you do together. A Traeger Pro 22 for the cookouts, a Bushnell Tour V6 Shift rangefinder for your rounds of golf, a TheraGun Prime for after the game, or a YETI Tundra 45 for tailgates. Then put a date on the calendar to use it with him."
+   "a": "Go for the hobby you do together. A Traeger Woodridge Pro for the cookouts, a Bushnell Tour V6 Shift rangefinder for your rounds of golf, a TheraGun Prime for after the game, or a YETI Tundra 45 for tailgates. Then put a date on the calendar to use it with him."
   },
   {
    "q": "What do you get a dad who wants nothing?",
@@ -95,7 +95,7 @@
  "updated": "2026-11-27"
 }
 ---
-**Looking for Christmas gifts for dad from daughter or son?** Don't let Dad see this list. The gifts that land best are upgrades to something he already does every week, because he will never buy the flagship version for himself. From a daughter, our top picks are the **Seiko Presage Cocktail Time** watch and the **Kindle Paperwhite**; from a son, the **Traeger Pro 22** smoker and the **Bushnell Tour V6 Shift** rangefinder. Every pick was rated 4.4 stars or higher on Amazon when we checked in November 2026.
+**Looking for Christmas gifts for dad from daughter or son?** Don't let Dad see this list. The gifts that land best are upgrades to something he already does every week, because he will never buy the flagship version for himself. From a daughter, our top picks are the **Seiko Presage Cocktail Time** watch and the **Kindle Paperwhite**; from a son, the **Traeger Woodridge Pro** smoker and the **Bushnell Tour V6 Shift** rangefinder. Every pick was rated 4.4 stars or higher on Amazon when we checked in November 2026.
 
 **Is Dad over 50?** Our [Christmas gifts for men over 50](/best-gifts-for-men-in-their-50s/) guide has 8 milestone-worthy picks.
 
@@ -113,13 +113,13 @@ A gift from a daughter usually works best when it carries a memory as well as a 
 
 ## Christmas gifts for dad from son: what does dad actually want?
 
-Most dads want time and a better version of their favorite gear. Sons tend to share a hobby with Dad, so feed that: a Traeger Pro 22 for backyard cookouts, a Bushnell Tour V6 Shift rangefinder for the course, a TheraGun Prime for after the game or a YETI Tundra 45 for tailgates. The best version of this gift comes with a plan: book the tee time or the fishing trip and go with him.
+Most dads want time and a better version of their favorite gear. Sons tend to share a hobby with Dad, so feed that: a Traeger Woodridge Pro for backyard cookouts, a Bushnell Tour V6 Shift rangefinder for the course, a TheraGun Prime for after the game or a YETI Tundra 45 for tailgates. The best version of this gift comes with a plan: book the tee time or the fishing trip and go with him.
 
 ## Quick comparison
 
 | Gift | Best from | Best for | Rating when checked |
 |---|---|---|---|
-| Traeger Pro 22 | Son | The grill master | 4.5 stars, 2,400+ ratings |
+| Traeger Woodridge Pro | Son | The grill master | 4.3 stars |
 | Garmin Forerunner 970 | Either | Walks, runs, golf, sleep | 4.6 stars, 600+ ratings |
 | Braun Series 9 PRO+ | Either | His morning routine | 4.4 stars, 500+ ratings |
 | YETI Tundra 45 | Son | Tailgates, camping, boat | 4.7 stars, 4,900+ ratings |

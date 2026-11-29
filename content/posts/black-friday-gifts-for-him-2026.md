@@ -56,9 +56,9 @@
    "text": "Grinder, steam wand and precise extraction in one machine, so he can pull café-quality espresso at home. Rated 4.4 stars from 28,000+ reviews, with 400+ bought in the past month, sold by Amazon.com."
   },
   {
-   "title": "9. For the pitmaster: Traeger Pro 22 pellet grill",
+   "title": "9. For the pitmaster: Traeger Woodridge Pro pellet grill",
    "product": "traeger-pro-22",
-   "text": "Wood-fired flavor with set-it-and-forget-it temperature control for smoking, grilling and baking. Rated 4.5 stars from nearly 2,500 reviews, sold by Amazon.com."
+   "text": "Wood-fired flavor with set-it-and-forget-it temperature control for smoking, grilling and baking. Rated 4.3 stars on Amazon, sold by Amazon.com."
   },
   {
    "title": "10. For the garage: DEWALT 20V MAX drill and impact driver kit",
@@ -91,7 +91,7 @@
   },
   {
    "q": "What are the best Black Friday gifts for dad?",
-   "a": "For dad, go for something he'd never buy himself: a DEWALT 20V MAX drill and impact driver kit for the garage, a Traeger Pro 22 for the backyard, a Garmin Instinct 3 for the outdoors or a Kindle Paperwhite for reading. More ideas in our [Christmas gifts for dad](/christmas-gifts-for-dad/) guide."
+   "a": "For dad, go for something he'd never buy himself: a DEWALT 20V MAX drill and impact driver kit for the garage, a Traeger Woodridge Pro for the backyard, a Garmin Instinct 3 for the outdoors or a Kindle Paperwhite for reading. More ideas in our [Christmas gifts for dad](/christmas-gifts-for-dad/) guide."
   },
   {
    "q": "What are the best Black Friday gifts for husband?",

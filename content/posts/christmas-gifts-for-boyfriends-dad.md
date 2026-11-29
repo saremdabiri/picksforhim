@@ -32,7 +32,7 @@
    "text": "A wire-free meat thermometer that sits inside a steak or brisket and sends the temperature to his phone. It's a safe pick when you don't know his setup yet, because it works with any grill, smoker or oven.\n\n**Best for:** the dad who mans the grill at every family cookout. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 25, 2026.\n\n**Skip it if:** he already owns a smart thermometer."
   },
   {
-   "title": "The big gift: Traeger Pro 22 pellet grill",
+   "title": "The big gift: Traeger Woodridge Pro pellet grill",
    "product": "traeger-pro-22",
    "text": "A wood pellet grill and smoker that holds a set temperature on its own, so he can smoke ribs or a turkey without babysitting a fire. This is the one to go in on with your boyfriend as a joint gift.\n\n**Best for:** splitting a gift with your boyfriend for a dad who loves to cook outdoors. Shipped and sold by Amazon.com. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 25, 2026.\n\n**Skip it if:** he already has a smoker, or there's no room on the patio."
   },
@@ -94,7 +94,7 @@ Every product here was checked on Amazon on November 25, 2026: in stock with Add
 |---|---|---|---|
 | Coravin Timeless Three Plus | Wine | Dads who like a nice bottle | Nov 25 |
 | MEATER Plus | Grill | The family grill master | Nov 25 |
-| Traeger Pro 22 | Grill | A joint gift with your boyfriend | Nov 25 |
+| Traeger Woodridge Pro | Grill | A joint gift with your boyfriend | Nov 25 |
 | YETI Tundra 45 | Outdoor | Fishing, camping, tailgating | Nov 25 |
 | Solo Stove Bonfire with stand | Outdoor | Dads with a backyard | Nov 25 |
 | Bose SoundLink Max | Audio | Music in the garage or on the porch | Nov 25 |
