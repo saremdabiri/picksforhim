@@ -155,17 +155,17 @@
   },
   {
     "id": "traeger-pro-22",
-    "name": "Traeger Pro 22 pellet grill & smoker",
+    "name": "Traeger Woodridge Pro pellet grill & smoker (WiFi)",
     "pillar": "home",
     "merchant": "Amazon",
-    "description": "The classic Traeger wood-pellet smoker; 572 sq in of cooking space.",
+    "description": "Traeger's WiFi-connected wood-pellet grill and smoker with 970 sq in of cooking space, Super Smoke mode, a pellet sensor and Keep Warm mode; sold by Amazon.com.",
     "image": null,
     "dateAdded": "2026-10-17",
-    "url": "https://www.amazon.com/dp/B07GLK1NC2",
+    "url": "https://www.amazon.com/dp/B0DQTHGBVP",
     "linkType": "product",
     "verified": true,
     "lastVerified": "2026-11-28",
-    "searchUrl": "https://www.amazon.com/s?k=traeger+pro+22"
+    "searchUrl": "https://www.amazon.com/s?k=traeger+woodridge+pro"
   },
   {
     "id": "yeti-tundra-45",
@@ -1029,16 +1029,17 @@
   },
   {
     "id": "vortex-crossfire-hd-1400",
-    "name": "Vortex Viper HD 3000 laser rangefinder",
+    "name": "Vortex Sonora HD 1800 laser rangefinder",
     "pillar": "outdoors",
     "merchant": "Amazon",
-    "description": "7x25 laser rangefinder with HD glass and a red OLED display, rated to 3,000 yards max (2,000 yards on game), four target modes and angle-compensated ranging; sold by an authorized Vortex dealer.",
+    "description": "6x21 laser rangefinder with HD glass, ranging to 1,800 yards on reflective targets (700 yards on game) and HCD angle-compensated ranging for bow and rifle; O-ring sealed, with a soft case.",
     "image": null,
     "dateAdded": "2026-10-22",
-    "url": "https://www.amazon.com/dp/B09YT4X6NG",
+    "url": "https://www.amazon.com/dp/B0F3YS3CTN",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-11-28",
+    "searchUrl": "https://www.amazon.com/s?k=vortex+sonora+hd+1800"
   },
   {
     "id": "tactacam-reveal-x-3",
@@ -1292,16 +1293,16 @@
   },
   {
     "id": "kh-thermo-kitty-bed",
-    "name": "K&H Thermo-Kitty heated cat bed (20 in, 4 W)",
+    "name": "K&H Thermo-Kitty heated cat bed (Small 16 in, 4 W)",
     "pillar": "home",
     "merchant": "Amazon",
-    "description": "A low-wattage heated cat bed with a removable heater, large 20-inch size; sold by Amazon.com.",
+    "description": "A low-wattage heated cat bed with a pet-activated, removable heater, 16-inch size; sold by Amazon.com.",
     "image": null,
     "dateAdded": "2026-10-31",
-    "url": "https://www.amazon.com/dp/B07HMVNXXS",
+    "url": "https://www.amazon.com/dp/B07HMLDPDJ",
     "linkType": "product",
     "verified": true,
-    "lastVerified": "2026-11-06",
+    "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=k%26h+thermo+kitty+bed"
   },
   {
