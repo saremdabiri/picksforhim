@@ -32,7 +32,7 @@
   {
    "title": "TIDEWE × MinnDak Slough Dawgs waders: dry mornings in the marsh",
    "product": "tidewe-slough-dawgs-waders",
-   "text": "Breathable bootfoot chest waders developed with the MinnDak duck-hunting crew, with 4-layer HYDRA-SHIELD waterproofing and a TIZIP® front zipper, so he can get in and out without wrestling them off.\n\n**Black Friday code:** TideWe's code **W150** applies to these waders (see the TideWe codes box above).\n\n**Best for:** duck and goose hunters who stand in cold water."
+   "text": "Breathable bootfoot chest waders developed with the MinnDak duck-hunting crew, with 4-layer HYDRA-SHIELD waterproofing and a TIZIP® front zipper, so he can get in and out without wrestling them off.\n\n**Best for:** duck and goose hunters who stand in cold water."
   },
   {
    "title": "Vortex Crossfire HD 10x42 binoculars: the hunter's everyday glass",
@@ -103,7 +103,6 @@
   "Deer Hunting Gifts for Men",
   "Heated Hunting Gear He'll Love"
  ],
- "promo": "tidewe-black-friday-2026",
  "updated": "2026-11-24"
 }
 ---

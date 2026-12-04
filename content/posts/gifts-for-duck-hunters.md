@@ -17,7 +17,7 @@
   {
    "title": "TIDEWE × MinnDak Slough Dawgs waders: the big-ticket duck hunting gift",
    "product": "tidewe-slough-dawgs-waders",
-   "text": "Breathable bootfoot chest waders developed with the MinnDak duck-hunting crew, with 4-layer HYDRA-SHIELD waterproofing and a TIZIP® front zipper, so he can get in and out without peeling them off. If his old waders leak, this is the gift he'll thank you for every cold morning.\n\n**Black Friday code:** TideWe's code **W150** applies to these waders (see the TideWe codes box on this page).\n\n**Best for:** hunters who wade cold water from opening day to freeze-up."
+   "text": "Breathable bootfoot chest waders developed with the MinnDak duck-hunting crew, with 4-layer HYDRA-SHIELD waterproofing and a TIZIP® front zipper, so he can get in and out without peeling them off. If his old waders leak, this is the gift he'll thank you for every cold morning.\n\n**Best for:** hunters who wade cold water from opening day to freeze-up."
   },
   {
    "title": "TIDEWE modular panel blind: hide the whole crew on the shoreline",
@@ -78,8 +78,7 @@
   "Gifts for Duck Hunters",
   "Duck Hunting Gifts for Men",
   "Waterfowl Hunting Gifts 2026"
- ],
- "promo": "tidewe-black-friday-2026"
+ ]
 }
 ---
 
