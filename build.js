@@ -23,13 +23,27 @@ function promoBox(id) {
   return `<aside class="promo-box" aria-label="${esc(pr.title)}"><p class="eyebrow">Brand codes</p><h2>${esc(pr.title)}</h2><ul>${rows}</ul><p class="promo-terms">${esc(pr.terms)} ${esc(pr.endText || '')}</p><p class="promo-cta"><a class="btn btn-small" href="${esc(pr.url)}" rel="sponsored nofollow noopener" target="_blank">${esc(pr.cta)}</a></p><p class="promo-note">Codes from ${esc(pr.merchant)}; we earn a commission if you buy through these links.</p></aside>`;
 }
 const pillarBySlug = Object.fromEntries(config.pillars.map((p) => [p.slug, p]));
+// Consolidation (Dec 4, 2026, approved by Amir): retired slugs -> target path. Built as instant meta-refresh redirect stubs
+// (GitHub Pages can't send HTTP 301s; Google treats an instant meta refresh as a permanent redirect). Links to them are rewritten.
+const redirectsFile = path.join(ROOT, 'data/redirects.json');
+const REDIRECTS = fs.existsSync(redirectsFile) ? JSON.parse(fs.readFileSync(redirectsFile, 'utf8')) : {};
+// Thin category pages kept for navigation but noindexed and left out of the sitemap.
+const NOINDEX_PILLARS = new Set(config.noindexPillars || []);
 const SITE = config.siteUrl.replace(/\/$/, '');
 const YEAR = new Date().getFullYear();
 const errors = [];
 const warnings = [];
 
 // ---------- helpers ----------
+function rewriteHtml(html) {
+  for (const [from, to] of Object.entries(REDIRECTS)) {
+    html = html.split(`href="/${from}/`).join(`href="${to}`).split(`href="${config.siteUrl.replace(/\/$/, '')}/${from}/`).join(`href="${to}`);
+  }
+  if (config.amazonTag && config.amazonTag !== 'amirdabiri-20') html = html.split('tag=amirdabiri-20').join('tag=' + config.amazonTag);
+  return html;
+}
 function write(rel, content) {
+  if (rel.endsWith('.html')) content = rewriteHtml(content);
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, content);
@@ -65,6 +79,7 @@ const BANNED = [
   /\bvet[- ]approved\b/i, /\bhands[- ]on\b/i,
 ];
 
+config.popular = (config.popular || []).filter((x) => !REDIRECTS[x.url.replace(/^\/|\/$/g, '')]);
 const popularHtml = (config.popular || []).length ? `<nav class="popular" aria-label="Popular gift searches"><strong>Popular gift searches:</strong> ${config.popular.map((x) => `<a href="${x.url}">${esc(x.label)}</a>`).join(' · ')}</nav>` : '';
 
 // Holiday gift checklist sign-up (Oct 25, 2026). Sign-ups go to the Fur & Nest form handler (Cloudflare Pages + KV), form-name picks-<siteKey>-checklist.
@@ -77,6 +92,7 @@ const posts = fs.readdirSync(postDir).filter((f) => f.endsWith('.md')).map((file
   const { data, body } = parseFrontMatter(fs.readFileSync(path.join(postDir, file), 'utf8'));
   const slug = data.slug || file.replace(/\.md$/, '');
   if (data.draft) return null;
+  if (REDIRECTS[slug]) return null;
   if (!pillarBySlug[data.pillar]) errors.push(`${file}: unknown pillar "${data.pillar}"`);
   for (const item of data.items || []) {
     if (!productById[item.product]) warnings.push(`${file}: product "${item.product}" is not in data/products.json (item skipped)`);
@@ -324,7 +340,7 @@ for (const p of config.pillars) {
   <h1>${esc(p.name)}</h1><p class="lede">${esc(p.blurb)}</p>
 </div></section>
 <div class="wrap">${list.length ? `<div class="grid grid-3">${list.map(card).join('')}</div>` : `<p class="empty">New guides for this topic are on the way. In the meantime, <a href="/">see the latest posts</a>.</p>`}</div>`;
-  write(`category/${p.slug}/index.html`, layout({ title: p.name, description: p.blurb, urlPath: `/category/${p.slug}/`, body }));
+  write(`category/${p.slug}/index.html`, layout({ title: p.name, description: p.blurb, urlPath: `/category/${p.slug}/`, body, extraHead: NOINDEX_PILLARS.has(p.slug) ? '<meta name="robots" content="noindex, follow">' : '' }));
 }
 
 // Printables page (our own products on Etsy)
@@ -364,8 +380,14 @@ write('contact/thanks/index.html', layout({ title: 'Thanks!', description: 'Mess
 write('404.html', layout({ title: 'Page not found', description: 'Page not found', urlPath: '/404.html',
   body: `<article class="page wrap-narrow"><h1>That page wandered off</h1><p>Try the <a href="/">home page</a> or browse a topic from the menu above.</p></article>` }));
 
+// Redirect stubs for consolidated pages
+for (const [from, to] of Object.entries(REDIRECTS)) {
+  const target = SITE + to;
+  write(`${from}/index.html`, `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0; url=${target}"><meta name="robots" content="noindex"><script>location.replace(${JSON.stringify(target)})</script></head><body><p>This guide has moved to <a href="${target}">${target}</a>.</p></body></html>`);
+}
+
 // Sitemap, RSS, robots
-const urls = ['/', ...(printables.length ? ['/printables/'] : []), ...config.pillars.map((p) => `/category/${p.slug}/`), ...posts.map((p) => `/${p.slug}/`), ...pages.map((p) => `/${p.slug}/`), '/holiday-gift-checklist/'];
+const urls = ['/', ...(printables.length ? ['/printables/'] : []), ...config.pillars.filter((p) => !NOINDEX_PILLARS.has(p.slug)).map((p) => `/category/${p.slug}/`), ...posts.map((p) => `/${p.slug}/`), ...pages.map((p) => `/${p.slug}/`), '/holiday-gift-checklist/'];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => { const po = posts.find((p) => `/${p.slug}/` === u); const lm = po ? (po.updated || po.date) : (u === '/' && posts[0] ? (posts[0].updated || posts[0].date) : ''); return `  <url><loc>${SITE}${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ''}</url>`; }).join('\n')}

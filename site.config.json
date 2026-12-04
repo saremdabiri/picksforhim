@@ -4,7 +4,7 @@
   "tagline": "The best gifts for men, husbands and boyfriends: Christmas, birthday and anniversary ideas he'll actually use",
   "siteUrl": "https://picksforhim.com",
   "contactEmail": "",
-  "amazonTag": "amirdabiri-20",
+  "amazonTag": "picksforhim-20",
   "pinterestDomainVerify": "edfa7b97f280cee7c0aa581f67dbd5ab",
   "pinterestProfileUrl": "https://www.pinterest.com/saremdabiripicks/",
   "analyticsSnippet": "",
@@ -76,7 +76,7 @@
   "homeTitle": "Picks for Him: Best Gifts for Men, Husbands & Boyfriends (2026)",
   "popular": [
     {
-      "label": "Top 10 gifts for men 2026",
+      "label": "Best gifts for men 2026",
       "url": "/top-10-gifts-for-men-2026/"
     },
     {
@@ -111,5 +111,13 @@
       "label": "Christmas gifts for brother",
       "url": "/christmas-gifts-for-brother/"
     }
+  ],
+  "noindexPillars": [
+    "grooming",
+    "watches",
+    "outdoors",
+    "home",
+    "tech",
+    "security"
   ]
 }
