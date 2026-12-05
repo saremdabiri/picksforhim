@@ -1,15 +1,37 @@
 ---
-{"title": "About", "slug": "about", "description": "What {{siteName}} is and how we choose what to feature."}
+{"title": "About", "slug": "about", "description": "Who runs Picks for Him and how gift picks are researched and chosen. Research-based; we don't claim to test products."}
 ---
-{{siteName}} is a curated edit of considered gifts: the well-made, well-loved pieces that are worth giving and worth keeping. No clutter, no novelty junk, no filler.
+{{siteName}} is a gift guide for people shopping for the men in their lives: husbands, dads, brothers, sons and friends. Each guide starts from a real gifting situation (who he is, what he's into, what the occasion is) and narrows a huge market down to a short list worth your time. No clutter, no novelty junk, no filler.
 
-## How we choose
+## Who's behind {{siteName}}
 
-- We feature **established brands and products with a strong record of owner reviews**, chosen for quality, design and how long they last.
-- Every guide explains **what to look for**, so you can judge any option, not only the ones we list.
-- We don't publish fake reviews or claim to have tested things we haven't. When we say something is popular or highly rated, that is what we mean.
-- Prices change constantly, so we never print them. The buttons take you to the current price.
+{{siteName}} is run by Amir Dabiri. Amir also runs [Fur & Nest](https://thefurandnest.com/about/), a home-and-gear site for people who live with dogs and cats, and the sister site [Picks for Her](https://picksforher.com/). At home he shares the house with a Belgian Malinois, a German Shepherd and three cats, which is why Fur & Nest exists. On {{siteName}}, Amir sets the rules below for how every guide is put together and what is allowed on the site.
+
+## How picks are chosen: research, not product testing
+
+We don't test the products on this site, and we don't pretend to. {{siteName}} is research-based. For each guide we:
+
+- **Start with the person, not the product.** Who the gift is for, what he already has and what the occasion is decide what belongs on the list.
+- **Read the listing and the maker's own information.** Sizes, compatibility, what's in the box and what needs a subscription come from the product listing and, where available, the manufacturer's specs or help pages.
+- **Look for a strong owner-review record.** We favor established brands and products with a high rating across a large number of owner reviews, and pass on products with thin or weak review histories.
+- **Check availability and keep checking.** We confirm a product is available before linking it and recheck guides over time. When a product goes unavailable or a detail turns out to be wrong, we fix the guide.
+- **Explain what to look for**, so you can judge any option, not only the ones we list.
+
+## What we don't do
+
+- No fake reviews, ratings or "we tried it" stories. When we say something is popular or highly rated, that is what we mean.
+- No printed prices. Prices change constantly, so the buttons take you to the current price.
+- No cosmetic date bumps. A guide's "Updated" date changes only when its content really changes.
+
+## Where to start
+
+- [Best gifts for men 2026](/top-10-gifts-for-men-2026/): ideas sorted by what he's into.
+- [All gift guides](/category/gift-guides/): browse every guide on the site.
 
 ## How the site is funded
 
 Some links are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. It never changes what we recommend. See our [affiliate disclosure](/affiliate-disclosure/).
+
+## Spot a mistake?
+
+If a product is gone or a detail is wrong, please [contact us](/contact/) and we'll fix it.
