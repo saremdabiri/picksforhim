@@ -119,5 +119,107 @@
     "home",
     "tech",
     "security"
+  ],
+  "checklistHub": {
+    "slug": "top-10-gifts-for-men-2026",
+    "label": "our best gifts for men"
+  },
+  "checklistGroups": [
+    {
+      "heading": "Partner",
+      "links": [
+        [
+          "christmas-gifts-for-husband",
+          "Husband"
+        ],
+        [
+          "christmas-gifts-for-husband-who-has-everything",
+          "Husband who has everything"
+        ],
+        [
+          "christmas-gifts-for-boyfriend",
+          "Boyfriend"
+        ],
+        [
+          "christmas-gifts-for-fiance",
+          "Fiancé"
+        ]
+      ]
+    },
+    {
+      "heading": "Family",
+      "links": [
+        [
+          "christmas-gifts-for-dad",
+          "Dad"
+        ],
+        [
+          "christmas-gifts-for-dad-who-has-everything",
+          "Dad who has everything"
+        ],
+        [
+          "christmas-gifts-for-grandpa",
+          "Grandpa"
+        ],
+        [
+          "christmas-gifts-for-brother",
+          "Brother"
+        ],
+        [
+          "christmas-gifts-for-boyfriends-dad",
+          "Your boyfriend's dad"
+        ],
+        [
+          "gifts-for-teenage-boys",
+          "Teenage boys"
+        ]
+      ]
+    },
+    {
+      "heading": "By what he's into",
+      "links": [
+        [
+          "fishing-gifts-for-men",
+          "Fishing"
+        ],
+        [
+          "whiskey-gifts-for-men",
+          "Whiskey"
+        ],
+        [
+          "gifts-for-men-who-like-to-grill",
+          "Grilling"
+        ],
+        [
+          "golf-gifts-for-men",
+          "Golf"
+        ],
+        [
+          "tech-gifts-for-men",
+          "Tech"
+        ],
+        [
+          "coffee-gifts-for-men",
+          "Coffee"
+        ]
+      ]
+    },
+    {
+      "heading": "Small, shared and last-minute",
+      "links": [
+        [
+          "stocking-stuffers-for-men",
+          "Stocking stuffers"
+        ],
+        [
+          "white-elephant-gifts-for-men",
+          "White elephant swaps"
+        ],
+        [
+          "last-minute-christmas-gifts-for-him",
+          "Last-minute gifts"
+        ]
+      ]
+    }
   ]
 }
