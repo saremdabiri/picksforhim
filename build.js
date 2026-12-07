@@ -158,7 +158,7 @@ function layout({ title, description, urlPath, body, ogImage, type = 'website', 
   const fullTitle = (title === config.siteName || title === config.homeTitle) ? title : `${title} | ${config.siteName}`;
   const canonical = SITE + urlPath;
   const img = ogImage ? SITE + ogImage : SITE + (fs.existsSync(path.join(ROOT, 'public/images/og-default.png')) ? '/images/og-default.png' : '/favicon.svg');
-  const nav = config.pillars.map((p) => `<a href="/category/${p.slug}/">${esc(p.short)}</a>`).join('') + (printables.length ? '<a class="nav-shop" href="/printables/">Printables</a>' : '');
+  const nav = (config.navLinks || []).length ? config.navLinks.map((x) => `<a href="${x.url}">${esc(x.label)}</a>`).join('') : config.pillars.map((p) => `<a href="/category/${p.slug}/">${esc(p.short)}</a>`).join('') + (printables.length ? '<a class="nav-shop" href="/printables/">Printables</a>' : '');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -239,6 +239,14 @@ fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 copyDir(path.join(ROOT, 'public'), DIST);
 
+// Browse by person, hobby and occasion (Dec 7, 2026, Task D priority 3): site.config.json browse = { pillar, intro, groups: [{ id, heading, short, links: [[slug, label]] }] }.
+// Rendered on the browse pillar's category page (top nav navLinks point at its #anchors) and as a compact link block on the hub post. Build fails on a missing or retired slug.
+const BROWSE_PILLAR = config.browse?.pillar || '';
+const browseGroups = (config.browse?.groups || []).map((g) => ({ ...g, links: g.links.filter(([slug]) => { const ok = posts.some((x) => x.slug === slug); if (!ok) errors.push(`browse: "${slug}" is not a live post`); return ok; }) }));
+{ const inBrowse = new Set(browseGroups.flatMap((g) => g.links.map(([s]) => s))); if (browseGroups.length) for (const po of posts) if (!inBrowse.has(po.slug)) warnings.push(`browse: "${po.slug}" is not in any browse group`); }
+const browseHtml = browseGroups.length ? `<section class="browse"><p class="lede">${esc(config.browse.intro || '')}</p><nav class="browse-jump" aria-label="Jump to a section">${browseGroups.map((g) => `<a href="#${g.id}">${esc(g.short || g.heading)}</a>`).join('')}<a href="#all-guides">All guides</a></nav>${browseGroups.map((g) => `<div class="browse-group" id="${g.id}"><h2>${esc(g.heading)}</h2><ul>${g.links.map(([slug, label]) => `<li><a href="/${slug}/">${esc(label)}</a><span>${esc(posts.find((x) => x.slug === slug).description || '')}</span></li>`).join('')}</ul></div>`).join('')}</section>` : '';
+const BROWSE_CSS = '<style>.browse{margin:8px 0 40px}.browse-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}.browse-jump a{border:1px solid currentColor;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.95rem;line-height:1.3}.browse-group{scroll-margin-top:24px;margin-top:32px}.browse-group h2{margin:0 0 10px}.browse-group ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.browse-group li a{font-weight:600}.browse-group li span{display:block;font-size:.9rem;opacity:.75;margin-top:2px}</style>';
+const hubBrowse = browseGroups.length ? `<section class="browse-hub prose"><h2 id="browse-by">Narrow it down: guides by person, hobby and occasion</h2><p>Each of these guides is written for one kind of reader. If you know who you're shopping for or what they're into, start there:</p>${browseGroups.map((g) => `<p><strong>${esc(g.heading)}:</strong> ${g.links.filter(([s]) => s !== config.checklistHub?.slug).map(([slug, label]) => `<a href="/${slug}/">${esc(label)}</a>`).join(' · ')}</p>`).join('')}<p><a href="/category/${BROWSE_PILLAR}/">See every guide, sorted by person, hobby and occasion →</a></p></section>` : '';
 // Post pages
 for (const post of posts) {
   if (heroUrl(post).endsWith('.svg')) write(`images/posts/${post.slug}-hero.svg`, heroSvg(post));
@@ -299,6 +307,7 @@ for (const post of posts) {
   ${list}
   <div class="prose">${markdown(post.after)}</div>
   ${faq}
+  ${post.slug === config.checklistHub?.slug ? hubBrowse : ''}
   ${checklistBox}
   <p class="disclosure-note bottom">We don't accept payment for placement. Prices and availability change often, so check the retailer for current details. As an Amazon Associate we earn from qualifying purchases.</p>
 </article>
@@ -339,8 +348,8 @@ for (const p of config.pillars) {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav>
   <h1>${esc(p.name)}</h1><p class="lede">${esc(p.blurb)}</p>
 </div></section>
-<div class="wrap">${list.length ? `<div class="grid grid-3">${list.map(card).join('')}</div>` : `<p class="empty">New guides for this topic are on the way. In the meantime, <a href="/">see the latest posts</a>.</p>`}</div>`;
-  write(`category/${p.slug}/index.html`, layout({ title: p.name, description: p.blurb, urlPath: `/category/${p.slug}/`, body, extraHead: NOINDEX_PILLARS.has(p.slug) ? '<meta name="robots" content="noindex, follow">' : '' }));
+<div class="wrap">${p.slug === BROWSE_PILLAR ? browseHtml : ''}${list.length ? `${p.slug === BROWSE_PILLAR && browseHtml ? '<h2 class="section-title" id="all-guides">Every guide, newest first</h2>' : ''}<div class="grid grid-3">${list.map(card).join('')}</div>` : `<p class="empty">New guides for this topic are on the way. In the meantime, <a href="/">see the latest posts</a>.</p>`}</div>`;
+  write(`category/${p.slug}/index.html`, layout({ title: p.name, description: p.blurb, urlPath: `/category/${p.slug}/`, body, extraHead: (NOINDEX_PILLARS.has(p.slug) ? '<meta name="robots" content="noindex, follow">' : '') + (p.slug === BROWSE_PILLAR && browseHtml ? BROWSE_CSS : '') }));
 }
 
 // Printables page (our own products on Etsy)

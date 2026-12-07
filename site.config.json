@@ -221,5 +221,336 @@
         ]
       ]
     }
-  ]
+  ],
+  "navLinks": [
+    {
+      "label": "Best Gifts for Men",
+      "url": "/top-10-gifts-for-men-2026/"
+    },
+    {
+      "label": "Husband & Partner",
+      "url": "/category/gift-guides/#partner"
+    },
+    {
+      "label": "Dad & Family",
+      "url": "/category/gift-guides/#family"
+    },
+    {
+      "label": "By Hobby",
+      "url": "/category/gift-guides/#hobby"
+    },
+    {
+      "label": "By Occasion",
+      "url": "/category/gift-guides/#occasion"
+    },
+    {
+      "label": "All Guides",
+      "url": "/category/gift-guides/"
+    }
+  ],
+  "browse": {
+    "pillar": "gift-guides",
+    "intro": "Start with the person, then what he's into. Each guide is written for one kind of reader, so pick the one closest to who you're shopping for. The line under each link says what that guide covers.",
+    "groups": [
+      {
+        "id": "partner",
+        "short": "Husband & partner",
+        "heading": "For your husband, boyfriend or fiancé",
+        "links": [
+          [
+            "christmas-gifts-for-husband",
+            "Christmas gifts for husband"
+          ],
+          [
+            "christmas-gifts-for-husband-who-has-everything",
+            "Husband who has everything"
+          ],
+          [
+            "christmas-gifts-for-husband-first-year-married",
+            "Husband: first Christmas married"
+          ],
+          [
+            "christmas-gifts-for-husband-gamer",
+            "Husband who games"
+          ],
+          [
+            "gifts-for-husband",
+            "Gifts for husband, any occasion"
+          ],
+          [
+            "luxury-gifts-for-husband",
+            "Luxury gifts for husband"
+          ],
+          [
+            "gifts-for-boyfriend",
+            "Gifts for boyfriend"
+          ],
+          [
+            "christmas-gifts-for-boyfriend",
+            "Christmas gifts for boyfriend"
+          ],
+          [
+            "christmas-gifts-for-fiance",
+            "Christmas gifts for fiancé"
+          ]
+        ]
+      },
+      {
+        "id": "family",
+        "short": "Dad & family",
+        "heading": "For Dad, Grandpa, brothers and family",
+        "links": [
+          [
+            "christmas-gifts-for-dad",
+            "Christmas gifts for Dad"
+          ],
+          [
+            "christmas-gifts-for-dad-who-has-everything",
+            "Dad who has everything"
+          ],
+          [
+            "christmas-gifts-for-grandpa",
+            "Grandpa"
+          ],
+          [
+            "christmas-gifts-for-brother",
+            "Brother"
+          ],
+          [
+            "christmas-gifts-for-boyfriends-dad",
+            "Your boyfriend's dad"
+          ]
+        ]
+      },
+      {
+        "id": "age",
+        "short": "By age",
+        "heading": "By age",
+        "links": [
+          [
+            "gifts-for-teenage-boys",
+            "Teenage boys"
+          ],
+          [
+            "stocking-stuffers-for-teen-boys",
+            "Stocking stuffers for teen boys"
+          ],
+          [
+            "christmas-gifts-for-men-under-25",
+            "Men under 25"
+          ],
+          [
+            "best-gifts-for-men-in-their-30s",
+            "Men in their 30s"
+          ],
+          [
+            "best-gifts-for-men-in-their-40s",
+            "Men in their 40s"
+          ],
+          [
+            "best-gifts-for-men-in-their-50s",
+            "Men over 50"
+          ]
+        ]
+      },
+      {
+        "id": "hobby",
+        "short": "Outdoors & sport",
+        "heading": "By hobby: outdoors, sport and travel",
+        "links": [
+          [
+            "fishing-gifts-for-men",
+            "Fishing"
+          ],
+          [
+            "offshore-fishing-tech-gifts",
+            "Offshore fishing tech"
+          ],
+          [
+            "gifts-for-hunters",
+            "Hunting"
+          ],
+          [
+            "gifts-for-duck-hunters",
+            "Duck hunting"
+          ],
+          [
+            "gifts-for-outdoorsman",
+            "Outdoorsman"
+          ],
+          [
+            "golf-gifts-for-men",
+            "Golf"
+          ],
+          [
+            "fitness-gifts-for-men",
+            "Fitness"
+          ],
+          [
+            "gifts-for-men-who-like-to-travel",
+            "Travel"
+          ]
+        ]
+      },
+      {
+        "id": "food-drink",
+        "short": "Food & drink",
+        "heading": "By hobby: food and drink",
+        "links": [
+          [
+            "gifts-for-men-who-like-to-grill",
+            "Grilling"
+          ],
+          [
+            "gifts-for-men-who-like-to-cook",
+            "Cooking"
+          ],
+          [
+            "coffee-gifts-for-men",
+            "Coffee"
+          ],
+          [
+            "whiskey-gifts-for-men",
+            "Whiskey"
+          ],
+          [
+            "wine-gifts-for-him",
+            "Wine"
+          ],
+          [
+            "cocktail-gifts-for-him",
+            "Cocktails"
+          ]
+        ]
+      },
+      {
+        "id": "tech",
+        "short": "Tech",
+        "heading": "By hobby: tech and gadgets",
+        "links": [
+          [
+            "tech-gifts-for-men",
+            "Tech gifts"
+          ],
+          [
+            "smart-home-gifts-for-men",
+            "Smart home"
+          ],
+          [
+            "wearable-tech-gifts-for-men",
+            "Wearable tech"
+          ],
+          [
+            "best-headphones-for-men",
+            "Headphones and speakers"
+          ]
+        ]
+      },
+      {
+        "id": "style",
+        "short": "Style & grooming",
+        "heading": "Style, grooming and keepsakes",
+        "links": [
+          [
+            "best-cologne-for-men",
+            "Cologne"
+          ],
+          [
+            "best-luxury-electric-shavers-for-men",
+            "Electric shavers"
+          ],
+          [
+            "luxury-watches-for-men-gift-guide",
+            "Watches"
+          ],
+          [
+            "leather-gifts-for-men",
+            "Leather goods"
+          ]
+        ]
+      },
+      {
+        "id": "home",
+        "short": "Home & fandoms",
+        "heading": "Home, garage and fandoms",
+        "links": [
+          [
+            "garage-gifts-for-men",
+            "Garage and workshop"
+          ],
+          [
+            "best-gun-safes-for-home",
+            "Home safes"
+          ],
+          [
+            "lego-sets-for-adults",
+            "LEGO sets for adults"
+          ],
+          [
+            "gifts-for-star-wars-fans",
+            "Star Wars fans"
+          ],
+          [
+            "harry-potter-gifts-for-adults",
+            "Harry Potter fans"
+          ],
+          [
+            "christmas-gifts-for-cat-lovers-men",
+            "Cat lovers"
+          ]
+        ]
+      },
+      {
+        "id": "occasion",
+        "short": "By occasion",
+        "heading": "By occasion",
+        "links": [
+          [
+            "top-10-gifts-for-men-2026",
+            "Best gifts for men: start here"
+          ],
+          [
+            "last-minute-christmas-gifts-for-him",
+            "Last-minute Christmas gifts"
+          ],
+          [
+            "stocking-stuffers-for-men",
+            "Stocking stuffers for men"
+          ],
+          [
+            "stocking-stuffers-for-adults",
+            "Stocking stuffers for adults"
+          ],
+          [
+            "white-elephant-gifts-for-men",
+            "White elephant swaps"
+          ],
+          [
+            "birthday-gifts-for-men",
+            "Birthday gifts for men"
+          ],
+          [
+            "birthday-gifts-for-husband",
+            "Birthday gifts for husband"
+          ],
+          [
+            "anniversary-gifts-for-husband",
+            "Anniversary gifts for husband"
+          ],
+          [
+            "leather-anniversary-gifts-for-husband",
+            "Leather anniversary gifts"
+          ],
+          [
+            "engagement-gifts-for-fiance",
+            "Engagement gifts"
+          ],
+          [
+            "retirement-gifts-for-men",
+            "Retirement gifts"
+          ]
+        ]
+      }
+    ]
+  }
 }
