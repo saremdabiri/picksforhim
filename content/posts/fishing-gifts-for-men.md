@@ -1,6 +1,6 @@
 ---
 {
- "title": "Fishing Gifts for Men: Did You Know Anglers Want These 9 Upgrades More Than Another Fish Mug? (2026)",
+ "title": "Fishing Gifts for Men: 9 Gear Upgrades Anglers Actually Use",
  "slug": "fishing-gifts-for-men",
  "pillar": "outdoors",
  "date": "2026-10-17",
