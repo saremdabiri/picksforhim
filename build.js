@@ -166,7 +166,7 @@ function layout({ title, description, urlPath, body, ogImage, type = 'website', 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${extraHead.includes('name="robots"') ? '' : '<meta name="robots" content="max-image-preview:large">\n'}<title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${canonical}">
+${urlPath === '/404.html' ? '' : `<link rel="canonical" href="${canonical}">`}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 ${config.headExtra||""}
 <link rel="alternate" type="application/rss+xml" title="${esc(config.siteName)}" href="/rss.xml">
@@ -206,7 +206,7 @@ ${body}
     ${config.sister?`<p class="sister">Shopping for someone else? <a href="${config.sister.url}">${esc(config.sister.name)} →</a></p>`:''}<p class="copyright">© ${YEAR} ${esc(config.siteName)}</p>
   </div>
 </footer>
-<script>var SITEKEY=${JSON.stringify(config.siteKey||'')};(function(){try{if(/[?&](notrack|nocount)=1/.test(location.search)){try{localStorage.notrack='1'}catch(e){}}try{if(localStorage.notrack==='1'||navigator.webdriver)return}catch(e){}var d=new Date().toISOString().slice(0,10),u=0,s=0;try{if(localStorage['v_'+SITEKEY]!==d){localStorage['v_'+SITEKEY]=d;u=1}}catch(e){}try{if(!sessionStorage['s_'+SITEKEY]){sessionStorage['s_'+SITEKEY]=1;s=1}}catch(e){}var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var b=function(q){try{navigator.sendBeacon?navigator.sendBeacon(q):fetch(q,{method:'POST',keepalive:true})}catch(e){}};b('https://thefurandnest.com/api/t?e=pv&p='+encodeURIComponent(SITEKEY+location.pathname)+'&r='+encodeURIComponent(r)+'&u='+u+'&s='+s);document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!/amazon\.|amzn\.to|etsy\.com|chewy\.com|awin1\.com/.test(a.href))return;b('https://thefurandnest.com/api/t?e=click&p='+encodeURIComponent(SITEKEY+location.pathname)+'&to='+encodeURIComponent(a.href.split('?')[0]))},true)}catch(e){}})();</script>
+<script>var SITEKEY=${JSON.stringify(config.siteKey||'')};(function(){try{if(/[?&](notrack|nocount)=1/.test(location.search)){try{localStorage.notrack='1'}catch(e){}}try{if(localStorage.notrack==='1'||navigator.webdriver)return}catch(e){}var d=new Date().toISOString().slice(0,10),u=0,s=0;try{if(localStorage['v_'+SITEKEY]!==d){localStorage['v_'+SITEKEY]=d;u=1}}catch(e){}try{if(!sessionStorage['s_'+SITEKEY]){sessionStorage['s_'+SITEKEY]=1;s=1}}catch(e){}var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var b=function(q){try{navigator.sendBeacon?navigator.sendBeacon(q):fetch(q,{method:'POST',keepalive:true})}catch(e){}};b('https://thefurandnest.com/api/t?e=pv&p='+encodeURIComponent(SITEKEY+location.pathname)+'&r='+encodeURIComponent(r)+'&u='+u+'&s='+s+'&z='+((function(){try{return navigator.webdriver||!navigator.languages||!navigator.languages.length||!outerWidth||!innerWidth?1:0}catch(e){return 0}})()));var P2=encodeURIComponent(SITEKEY+location.pathname),BU='https://thefurandnest.com/api/t?';var eg=0,E=function(){if(eg)return;eg=1;var v=0;try{if(localStorage['e_'+SITEKEY]!==d){localStorage['e_'+SITEKEY]=d;v=1}}catch(e){}b(BU+'e=eng&p='+P2+'&r='+encodeURIComponent(r)+'&u='+v)},T=0,V=function(){if(document.visibilityState==='visible'){if(!T)T=setTimeout(E,10000)}else if(T){clearTimeout(T);T=0}};document.addEventListener('visibilitychange',V);V();var seen={};addEventListener('scroll',function(){var h=document.documentElement,pc=(scrollY+innerHeight)/h.scrollHeight*100;if(pc>=25)E();[25,50,75,90].forEach(function(t){if(pc>=t&&!seen[t]){seen[t]=1;b(BU+'e=sd&p='+P2+'&d='+t)}})},{passive:true});document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!/amazon\.|amzn\.to|etsy\.com|chewy\.com|awin1\.com/.test(a.href))return;b('https://thefurandnest.com/api/t?e=click&p='+encodeURIComponent(SITEKEY+location.pathname)+'&to='+encodeURIComponent(a.href.split('?')[0]))},true)}catch(e){}})();</script>
 </body>
 </html>`;
 }
@@ -394,7 +394,7 @@ write('newsletter/thanks/index.html', layout({ title: "You're in!", description:
   body: `<article class="page wrap-narrow"><h1>You're in!</h1><p>Thank you.</p></article>` }));
 write('contact/thanks/index.html', layout({ title: 'Thanks!', description: 'Message sent', urlPath: '/contact/thanks/',
   body: `<article class="page wrap-narrow"><h1>Thanks for reaching out</h1><p>We read every message and will reply as soon as we can. <a href="/">Back to home</a>.</p></article>` }));
-write('404.html', layout({ title: 'Page not found', description: 'Page not found', urlPath: '/404.html',
+write('404.html', layout({ title: 'Page not found', description: 'Page not found', urlPath: '/404.html', extraHead: '<meta name="robots" content="noindex">',
   body: `<article class="page wrap-narrow"><h1>That page wandered off</h1><p>Try the <a href="/">home page</a> or browse a topic from the menu above.</p></article>` }));
 
 // Redirect stubs for consolidated pages
