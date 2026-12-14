@@ -75,42 +75,16 @@
   ],
   "homeTitle": "Picks for Him: Best Gifts for Men, Husbands & Boyfriends (2026)",
   "popular": [
-    {
-      "label": "Best gifts for men 2026",
-      "url": "/top-10-gifts-for-men-2026/"
-    },
-    {
-      "label": "Gifts for him 2026",
-      "url": "/gifts-for-him-2026/"
-    },
-    {
-      "label": "Christmas gifts for him",
-      "url": "/luxury-christmas-gifts-for-him/"
-    },
-    {
-      "label": "Luxury gifts for men",
-      "url": "/luxury-gifts-for-men/"
-    },
-    {
-      "label": "Best cologne for men",
-      "url": "/best-cologne-for-men/"
-    },
-    {
-      "label": "Stocking stuffers for adults",
-      "url": "/stocking-stuffers-for-adults/"
-    },
-    {
-      "label": "Christmas gifts for husband",
-      "url": "/christmas-gifts-for-husband/"
-    },
-    {
-      "label": "Christmas gifts for husband who has everything",
-      "url": "/christmas-gifts-for-husband-who-has-everything/"
-    },
-    {
-      "label": "Christmas gifts for brother",
-      "url": "/christmas-gifts-for-brother/"
-    }
+    {"label":"Best gifts for men","url":"/top-10-gifts-for-men-2026/"},
+    {"label":"Tech gifts for men","url":"/tech-gifts-for-men/"},
+    {"label":"Smart home gifts","url":"/smart-home-gifts-for-men/"},
+    {"label":"Whiskey gifts","url":"/whiskey-gifts-for-men/"},
+    {"label":"Fishing gifts","url":"/fishing-gifts-for-men/"},
+    {"label":"Electric shavers","url":"/best-luxury-electric-shavers-for-men/"},
+    {"label":"Gifts for husband","url":"/christmas-gifts-for-husband/"},
+    {"label":"Gifts for dad","url":"/christmas-gifts-for-dad/"},
+    {"label":"Gifts for boyfriend","url":"/gifts-for-boyfriend/"},
+    {"label":"Gifts for men in their 50s","url":"/best-gifts-for-men-in-their-50s/"}
   ],
   "noindexPillars": [
     "grooming",
