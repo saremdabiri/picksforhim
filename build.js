@@ -394,6 +394,10 @@ write('newsletter/thanks/index.html', layout({ title: "You're in!", description:
   body: `<article class="page wrap-narrow"><h1>You're in!</h1><p>Thank you.</p></article>` }));
 write('contact/thanks/index.html', layout({ title: 'Thanks!', description: 'Message sent', urlPath: '/contact/thanks/',
   body: `<article class="page wrap-narrow"><h1>Thanks for reaching out</h1><p>We read every message and will reply as soon as we can. <a href="/">Back to home</a>.</p></article>` }));
+// Cloudflare Pages staging (Dec 14, 2026): real HTTP 301s for retired slugs, and noindex on the *.pages.dev copies.
+// GitHub Pages ignores both files; they only take effect if the site is served by Cloudflare Pages.
+write('_redirects', Object.entries(REDIRECTS).map(([from, to]) => `/${from}/ ${to} 301\n/${from} ${to} 301`).join('\n') + '\n');
+write('_headers', 'https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n');
 write('404.html', layout({ title: 'Page not found', description: 'Page not found', urlPath: '/404.html', extraHead: '<meta name="robots" content="noindex">',
   body: `<article class="page wrap-narrow"><h1>That page wandered off</h1><p>Try the <a href="/">home page</a> or browse a topic from the menu above.</p></article>` }));
 
