@@ -14,6 +14,17 @@ const AMZ_DATA = /\d(?:\.\d)?\s*(?:-|\s)?stars?\b|\bstars? or (?:higher|better|m
 const SENTENCE = /(?:[^.!?]|\.(?=\d)|\.(?=[a-z]{2,3}\b))+(?:[.!?]+["')\]*_]*|$)\s*/g;
 const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
 function scrubFragment(s) { return typeof s === 'string' && AMZ_DATA.test(s) ? s.replace(AMZ_DATA_G, '').replace(/\(\s*\)/g, '').replace(/\s{2,}/g, ' ').trim() : s; }
+function trimSentence(p) {
+  let s = p;
+  for (let guard = 0; guard < 6 && AMZ_DATA.test(s); guard++) {
+    const idx = s.search(AMZ_DATA);
+    const cut = Math.max(...[',', ';', ':', ' - ', ' – ', ' — ', ' with ', ' rated ', ' and ', ' (', ' that ', ' which '].map((c) => s.lastIndexOf(c, idx)));
+    if (cut < 25) return '';
+    const tail = (p.match(/[.!?]+["')\]*_]*\s*$/) || ['. '])[0];
+    s = s.slice(0, cut).replace(/[\s,;:(–—-]+$/, '') + tail;
+  }
+  return AMZ_DATA.test(s) ? '' : s;
+}
 function scrubText(s) {
   if (typeof s !== 'string' || !AMZ_DATA.test(s)) return s;
   let t = s.replace(/\s*\([^()\n]*\)/g, (m) => (AMZ_DATA.test(m) ? '' : m));
@@ -22,9 +33,9 @@ function scrubText(s) {
     if (/^\s*\|/.test(line)) return line.split('|').map((c) => (AMZ_DATA.test(c) ? ' - ' : c)).join('|');
     const lead = (line.match(/^\s*(?:[-*+]\s+|\d+\.\s+|>\s*|#{1,6}\s+)?(?:\*\*[^*]+\*\*\s*)?/) || [''])[0];
     const rest = line.slice(lead.length);
-    if (AMZ_DATA.test(lead)) { const k2 = (rest.match(SENTENCE) || [rest]).filter((p) => !AMZ_DATA.test(p)).join('').trim(); return (scrubFragment(lead) + ' ' + k2).trimEnd(); }
+    if (AMZ_DATA.test(lead)) { const k2 = (rest.match(SENTENCE) || [rest]).map((p) => (AMZ_DATA.test(p) ? trimSentence(p) : p)).filter(Boolean).join('').trim(); return (scrubFragment(lead) + ' ' + k2).trimEnd(); }
     const parts = rest.match(SENTENCE) || [rest];
-    const kept = parts.filter((p) => !AMZ_DATA.test(p)).join('').trim();
+    const kept = parts.map((p) => (AMZ_DATA.test(p) ? trimSentence(p) : p)).filter(Boolean).join('').trim();
     return kept ? lead + kept : (/^\s*#/.test(lead) ? lead.trim() + ' ' + rest.replace(AMZ_DATA, '').trim() : '');
   }).join('\n');
   return t.replace(/\n{3,}/g, '\n\n').replace(/ {2,}/g, ' ');
@@ -36,7 +47,7 @@ function scrubDeep(v) {
   if (v && typeof v === 'object') { for (const k of Object.keys(v)) if (!SCRUB_SKIP.test(k)) v[k] = /^(title|name|heading|listHeading|heroAlt|q|label|cta)$/i.test(k) ? scrubFragment(v[k]) : scrubDeep(v[k]); return v; }
   return v;
 }
-function scrubParsed(r) { return { ...r, data: scrubDeep(r.data), body: scrubText(r.body) }; }
+function scrubParsed(r) { const hadDesc = r.data && r.data.description; const data = scrubDeep(r.data); if (hadDesc && !String(data.description || '').trim()) data.description = (data.title ? String(data.title).replace(/\s*\(\d{4}\)\s*$/, '') + ': ' : '') + 'our picks, key specs and what to check before you buy.'; return { ...r, data, body: scrubText(r.body) }; }
 const COMPLIANCE_HITS = [];
 function complianceCheck(rel, content) {
   if (!/\.(html|xml|json)$/.test(rel)) return;
