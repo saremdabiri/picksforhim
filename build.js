@@ -385,6 +385,7 @@ for (const post of posts) {
   <p class="lede">${esc(config.tagline)}. ${esc(config.homeLedeTail||'')}</p>
 </div></section>
 <div class="wrap">
+  ${(config.shopCategories || []).length ? `<section class="shop-cats"><h2 class="section-title">${esc(config.shopTitle || 'Shop by category')}</h2><div class="popular-grid">${config.shopCategories.map((x) => `<a class="popular-chip" href="${x.url}">${esc(x.label)}</a>`).join('')}</div></section>` : ''}
   ${(config.popular || []).length ? `<section><h2 class="section-title">${esc(config.popularTitle || 'Most searched gift guides')}</h2><div class="popular-grid">${config.popular.map((x) => `<a class="popular-chip" href="${x.url}">${esc(x.label)}</a>`).join('')}</div></section>` : ''}
   ${checklistBox}
   <section><h2 class="section-title">Latest guides</h2><div class="grid grid-3">${posts.slice(0, 9).map(card).join('')}</div></section>

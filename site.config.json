@@ -1,7 +1,7 @@
 {
   "siteName": "Picks for Him",
   "siteKey": "him",
-  "tagline": "The best gifts for men, husbands and boyfriends: Christmas, birthday and anniversary ideas he'll actually use",
+  "tagline": "Practical tech, smart home, car, gaming, outdoor and grooming gear for men, organized by category, plus gift guides for every occasion",
   "siteUrl": "https://picksforhim.com",
   "contactEmail": "",
   "amazonTag": "picksforhim-20",
@@ -9,9 +9,9 @@
   "pinterestProfileUrl": "https://www.pinterest.com/saremdabiripicks/",
   "analyticsSnippet": "<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{\"token\": \"74e851dd70df4ab8b50eb101ee0f6a08\"}'></script>",
   "headExtra": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap\" rel=\"stylesheet\">",
-  "homeEyebrow": "The Gentleman's Gift Edit",
-  "homeH1": "Gifts worth giving. <em>Things worth keeping.</em>",
-  "homeLedeTail": "Precision shavers, fine watches, serious gear for the grill and the water: chosen for craftsmanship, not clutter.",
+  "homeEyebrow": "Gear for men, by category",
+  "homeH1": "Gear he'll actually use. <em>Gifts when you need them.</em>",
+  "homeLedeTail": "Browse by category below or jump to the gift guides. Picks are researched from specs and maker information, and we say so when a product has a known catch.",
   "sister": {
     "name": "Picks for Her",
     "url": "https://picksforher.com"
@@ -73,18 +73,48 @@
       "blurb": "Curated edits for Christmas, birthdays, Father's Day and every milestone."
     }
   ],
-  "homeTitle": "Picks for Him: Best Gifts for Men, Husbands & Boyfriends (2026)",
+  "homeTitle": "Picks for Him: Men's Tech, Smart Home, Outdoor Gear & Gift Guides",
   "popular": [
-    {"label":"Best gifts for men","url":"/top-10-gifts-for-men-2026/"},
-    {"label":"Tech gifts for men","url":"/tech-gifts-for-men/"},
-    {"label":"Smart home gifts","url":"/smart-home-gifts-for-men/"},
-    {"label":"Whiskey gifts","url":"/whiskey-gifts-for-men/"},
-    {"label":"Fishing gifts","url":"/fishing-gifts-for-men/"},
-    {"label":"Electric shavers","url":"/best-luxury-electric-shavers-for-men/"},
-    {"label":"Gifts for husband","url":"/christmas-gifts-for-husband/"},
-    {"label":"Gifts for dad","url":"/christmas-gifts-for-dad/"},
-    {"label":"Gifts for boyfriend","url":"/gifts-for-boyfriend/"},
-    {"label":"Gifts for men in their 50s","url":"/best-gifts-for-men-in-their-50s/"}
+    {
+      "label": "Best gifts for men",
+      "url": "/top-10-gifts-for-men-2026/"
+    },
+    {
+      "label": "Tech gifts for men",
+      "url": "/tech-gifts-for-men/"
+    },
+    {
+      "label": "Smart home gifts",
+      "url": "/smart-home-gifts-for-men/"
+    },
+    {
+      "label": "Whiskey gifts",
+      "url": "/whiskey-gifts-for-men/"
+    },
+    {
+      "label": "Fishing gifts",
+      "url": "/fishing-gifts-for-men/"
+    },
+    {
+      "label": "Electric shavers",
+      "url": "/best-luxury-electric-shavers-for-men/"
+    },
+    {
+      "label": "Gifts for husband",
+      "url": "/christmas-gifts-for-husband/"
+    },
+    {
+      "label": "Gifts for dad",
+      "url": "/christmas-gifts-for-dad/"
+    },
+    {
+      "label": "Gifts for boyfriend",
+      "url": "/gifts-for-boyfriend/"
+    },
+    {
+      "label": "Gifts for men in their 50s",
+      "url": "/best-gifts-for-men-in-their-50s/"
+    }
   ],
   "noindexPillars": [
     "grooming",
@@ -198,34 +228,172 @@
   ],
   "navLinks": [
     {
-      "label": "Best Gifts for Men",
-      "url": "/top-10-gifts-for-men-2026/"
+      "label": "Tech & Gadgets",
+      "url": "/category/gift-guides/#tech"
     },
     {
-      "label": "Husband & Partner",
+      "label": "Smart Home",
+      "url": "/category/gift-guides/#smart-home"
+    },
+    {
+      "label": "Automotive",
+      "url": "/category/gift-guides/#automotive"
+    },
+    {
+      "label": "Gaming",
+      "url": "/category/gift-guides/#gaming"
+    },
+    {
+      "label": "Outdoors",
+      "url": "/category/gift-guides/#outdoors"
+    },
+    {
+      "label": "Grooming & Style",
+      "url": "/category/gift-guides/#grooming-style"
+    },
+    {
+      "label": "Gifts",
       "url": "/category/gift-guides/#partner"
-    },
-    {
-      "label": "Dad & Family",
-      "url": "/category/gift-guides/#family"
-    },
-    {
-      "label": "By Hobby",
-      "url": "/category/gift-guides/#hobby"
-    },
-    {
-      "label": "By Occasion",
-      "url": "/category/gift-guides/#occasion"
-    },
-    {
-      "label": "All Guides",
-      "url": "/category/gift-guides/"
     }
   ],
   "browse": {
     "pillar": "gift-guides",
-    "intro": "Start with the person, then what he's into. Each guide is written for one kind of reader, so pick the one closest to who you're shopping for. The line under each link says what that guide covers.",
+    "intro": "Shop by category first, or start with the person you're buying for. The line under each link says what that guide covers.",
     "groups": [
+      {
+        "id": "tech",
+        "short": "Tech & Gadgets",
+        "heading": "Tech and gadgets",
+        "links": [
+          [
+            "tech-gifts-for-men",
+            "Tech gadgets for men"
+          ],
+          [
+            "wearable-tech-gifts-for-men",
+            "Smartwatches, smart rings and wearables"
+          ],
+          [
+            "best-headphones-for-men",
+            "Headphones"
+          ],
+          [
+            "offshore-fishing-tech-gifts",
+            "Fishing electronics and marine tech"
+          ]
+        ]
+      },
+      {
+        "id": "smart-home",
+        "short": "Smart Home",
+        "heading": "Smart home and home security",
+        "links": [
+          [
+            "smart-home-gifts-for-men",
+            "Smart home devices"
+          ],
+          [
+            "best-gun-safes-for-home",
+            "Home safes"
+          ]
+        ]
+      },
+      {
+        "id": "automotive",
+        "short": "Automotive",
+        "heading": "Car, garage and workshop",
+        "links": [
+          [
+            "garage-gifts-for-men",
+            "Garage, car and workshop gear"
+          ]
+        ]
+      },
+      {
+        "id": "gaming",
+        "short": "Gaming",
+        "heading": "Gaming and collectibles",
+        "links": [
+          [
+            "christmas-gifts-for-husband-gamer",
+            "Gaming gear and accessories"
+          ],
+          [
+            "lego-sets-for-adults",
+            "LEGO sets for adults"
+          ],
+          [
+            "gifts-for-star-wars-fans",
+            "Star Wars gear"
+          ],
+          [
+            "harry-potter-gifts-for-adults",
+            "Harry Potter collectibles"
+          ]
+        ]
+      },
+      {
+        "id": "outdoors",
+        "short": "Outdoors",
+        "heading": "Outdoors, sport and travel",
+        "links": [
+          [
+            "gifts-for-outdoorsman",
+            "Outdoor and camping gear"
+          ],
+          [
+            "gifts-for-hunters",
+            "Hunting gear"
+          ],
+          [
+            "gifts-for-duck-hunters",
+            "Duck hunting gear"
+          ],
+          [
+            "fishing-gifts-for-men",
+            "Fishing gear"
+          ],
+          [
+            "golf-gifts-for-men",
+            "Golf gear"
+          ],
+          [
+            "gifts-for-men-who-like-to-grill",
+            "Grilling and BBQ gear"
+          ],
+          [
+            "fitness-gifts-for-men",
+            "Fitness gear"
+          ],
+          [
+            "gifts-for-men-who-like-to-travel",
+            "Travel gear"
+          ]
+        ]
+      },
+      {
+        "id": "grooming-style",
+        "short": "Grooming & Style",
+        "heading": "Grooming and style",
+        "links": [
+          [
+            "best-luxury-electric-shavers-for-men",
+            "Electric shavers"
+          ],
+          [
+            "best-cologne-for-men",
+            "Cologne"
+          ],
+          [
+            "luxury-watches-for-men-gift-guide",
+            "Watches"
+          ],
+          [
+            "leather-gifts-for-men",
+            "Leather goods"
+          ]
+        ]
+      },
       {
         "id": "partner",
         "short": "Husband & partner",
@@ -328,48 +496,9 @@
         ]
       },
       {
-        "id": "hobby",
-        "short": "Outdoors & sport",
-        "heading": "By hobby: outdoors, sport and travel",
-        "links": [
-          [
-            "fishing-gifts-for-men",
-            "Fishing"
-          ],
-          [
-            "offshore-fishing-tech-gifts",
-            "Offshore fishing tech"
-          ],
-          [
-            "gifts-for-hunters",
-            "Hunting"
-          ],
-          [
-            "gifts-for-duck-hunters",
-            "Duck hunting"
-          ],
-          [
-            "gifts-for-outdoorsman",
-            "Outdoorsman"
-          ],
-          [
-            "golf-gifts-for-men",
-            "Golf"
-          ],
-          [
-            "fitness-gifts-for-men",
-            "Fitness"
-          ],
-          [
-            "gifts-for-men-who-like-to-travel",
-            "Travel"
-          ]
-        ]
-      },
-      {
         "id": "food-drink",
         "short": "Food & drink",
-        "heading": "By hobby: food and drink",
+        "heading": "Gifts by interest: food, drink and pets",
         "links": [
           [
             "gifts-for-men-who-like-to-grill",
@@ -394,83 +523,10 @@
           [
             "cocktail-gifts-for-him",
             "Cocktails"
-          ]
-        ]
-      },
-      {
-        "id": "tech",
-        "short": "Tech",
-        "heading": "By hobby: tech and gadgets",
-        "links": [
-          [
-            "tech-gifts-for-men",
-            "Tech gifts"
-          ],
-          [
-            "smart-home-gifts-for-men",
-            "Smart home"
-          ],
-          [
-            "wearable-tech-gifts-for-men",
-            "Wearable tech"
-          ],
-          [
-            "best-headphones-for-men",
-            "Headphones and speakers"
-          ]
-        ]
-      },
-      {
-        "id": "style",
-        "short": "Style & grooming",
-        "heading": "Style, grooming and keepsakes",
-        "links": [
-          [
-            "best-cologne-for-men",
-            "Cologne"
-          ],
-          [
-            "best-luxury-electric-shavers-for-men",
-            "Electric shavers"
-          ],
-          [
-            "luxury-watches-for-men-gift-guide",
-            "Watches"
-          ],
-          [
-            "leather-gifts-for-men",
-            "Leather goods"
-          ]
-        ]
-      },
-      {
-        "id": "home",
-        "short": "Home & fandoms",
-        "heading": "Home, garage and fandoms",
-        "links": [
-          [
-            "garage-gifts-for-men",
-            "Garage and workshop"
-          ],
-          [
-            "best-gun-safes-for-home",
-            "Home safes"
-          ],
-          [
-            "lego-sets-for-adults",
-            "LEGO sets for adults"
-          ],
-          [
-            "gifts-for-star-wars-fans",
-            "Star Wars fans"
-          ],
-          [
-            "harry-potter-gifts-for-adults",
-            "Harry Potter fans"
           ],
           [
             "christmas-gifts-for-cat-lovers-men",
-            "Cat lovers"
+            "Gifts for men who love cats"
           ]
         ]
       },
@@ -526,5 +582,33 @@
         ]
       }
     ]
-  }
+  },
+  "shopTitle": "Shop by category",
+  "shopCategories": [
+    {
+      "label": "Tech & Gadgets",
+      "url": "/category/gift-guides/#tech"
+    },
+    {
+      "label": "Smart Home",
+      "url": "/category/gift-guides/#smart-home"
+    },
+    {
+      "label": "Automotive",
+      "url": "/category/gift-guides/#automotive"
+    },
+    {
+      "label": "Gaming",
+      "url": "/category/gift-guides/#gaming"
+    },
+    {
+      "label": "Outdoors",
+      "url": "/category/gift-guides/#outdoors"
+    },
+    {
+      "label": "Grooming & Style",
+      "url": "/category/gift-guides/#grooming-style"
+    }
+  ],
+  "popularTitle": "Popular guides"
 }
