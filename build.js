@@ -62,7 +62,7 @@ function complianceCheck(rel, content) {
 // 1) Amazon compliance: drop any table column headed Rating/Ratings/Review(s)/Star(s) on every page.
 // 2) Mobile cards: for posts listed in site.config.json "cardTables" (or "*"), add data-label/data-pri to body cells
 //    and class "cards" to the wrapper; styles.css turns rows into stacked cards under 640px. Desktop markup is unchanged.
-const RATING_COL = /^(rating|ratings|reviews?|stars?)\b/i;
+const RATING_COL = /\b(ratings?|reviews?)\b|^stars?$/i; // any header mentioning rating/review (e.g. 'Amazon rating when checked')
 const CARD_PRI = /(best for|not for|who|plan|subscription|fee|fits?\b|size|weight|capacit|compatib)/i;
 function cardsOn(slug) { const c = config.cardTables; return c === '*' || (Array.isArray(c) && c.includes(slug)); }
 function tidyTables(html, slug) {
