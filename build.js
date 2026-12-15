@@ -4,11 +4,52 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { markdown, parseFrontMatter, escapeHtml as esc, inline, slugify } from './lib/markdown.js';
+// ---------- Amazon Associates compliance (added Dec 16, 2026) ----------
+// Amazon's Associates Program Policies do not allow showing Amazon customer reviews, star ratings or other Amazon
+// product data (review counts, "bought in past month", Best Seller claims) unless it comes from the Product Advertising
+// API, which we do not use. scrubText() removes those phrases from every post, page and product text at build time;
+// complianceCheck() scans every generated file and the build reports (and, when COMPLIANCE_STRICT is true, fails) on any left.
+const COMPLIANCE_STRICT = false;
+const AMZ_DATA = /\d(?:\.\d)?\s*(?:-|\s)?stars?\b|\bstars? or (?:higher|better|more)\b|\b\d\.\d\s*(?:out of|\/)\s*5\b|[\d][\d,.]*\s*[kK]?\+?\s*(?:customer\s+|verified\s+|global\s+|amazon\s+|buyer\s+)?(?:reviews?|ratings?|reviewers|raters)\b|\bbought (?:in )?(?:the )?(?:past|last) month\b|\bbest[- ]?sell(?:er|ers|ing)\b|#1 best|\bamazon'?s choice\b|\bstar ratings?\b|\b(?:best|top|highly)[- ]rated\b|\bwell[- ]reviewed\b|\brated\s+\d|\bsold by amazon|\bshipped and sold\b|\bin stock\b|\badd to cart\b/i;
+const SENTENCE = /(?:[^.!?]|\.(?=\d)|\.(?=[a-z]{2,3}\b))+(?:[.!?]+["')\]*_]*|$)\s*/g;
+const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
+function scrubFragment(s) { return typeof s === 'string' && AMZ_DATA.test(s) ? s.replace(AMZ_DATA_G, '').replace(/\(\s*\)/g, '').replace(/\s{2,}/g, ' ').trim() : s; }
+function scrubText(s) {
+  if (typeof s !== 'string' || !AMZ_DATA.test(s)) return s;
+  let t = s.replace(/\s*\([^()\n]*\)/g, (m) => (AMZ_DATA.test(m) ? '' : m));
+  t = t.split('\n').map((line) => {
+    if (!AMZ_DATA.test(line)) return line;
+    if (/^\s*\|/.test(line)) return line.split('|').map((c) => (AMZ_DATA.test(c) ? ' - ' : c)).join('|');
+    const lead = (line.match(/^\s*(?:[-*+]\s+|\d+\.\s+|>\s*|#{1,6}\s+)?(?:\*\*[^*]+\*\*\s*)?/) || [''])[0];
+    const rest = line.slice(lead.length);
+    if (AMZ_DATA.test(lead)) { const k2 = (rest.match(SENTENCE) || [rest]).filter((p) => !AMZ_DATA.test(p)).join('').trim(); return (scrubFragment(lead) + ' ' + k2).trimEnd(); }
+    const parts = rest.match(SENTENCE) || [rest];
+    const kept = parts.filter((p) => !AMZ_DATA.test(p)).join('').trim();
+    return kept ? lead + kept : (/^\s*#/.test(lead) ? lead.trim() + ' ' + rest.replace(AMZ_DATA, '').trim() : '');
+  }).join('\n');
+  return t.replace(/\n{3,}/g, '\n\n').replace(/ {2,}/g, ' ');
+}
+const SCRUB_SKIP = /^(id|slug|product|products|asin|url|link|href|image|images|img|tag|pillar|quickPicks|date|updated)$/i;
+function scrubDeep(v) {
+  if (typeof v === 'string') return scrubText(v);
+  if (Array.isArray(v)) return v.map(scrubDeep);
+  if (v && typeof v === 'object') { for (const k of Object.keys(v)) if (!SCRUB_SKIP.test(k)) v[k] = /^(title|name|heading|listHeading|heroAlt|q|label|cta)$/i.test(k) ? scrubFragment(v[k]) : scrubDeep(v[k]); return v; }
+  return v;
+}
+function scrubParsed(r) { return { ...r, data: scrubDeep(r.data), body: scrubText(r.body) }; }
+const COMPLIANCE_HITS = [];
+function complianceCheck(rel, content) {
+  if (!/\.(html|xml|json)$/.test(rel)) return;
+  const text = String(content).replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
+  const m = text.match(new RegExp('.{0,60}(?:' + AMZ_DATA.source + ').{0,40}', 'i'));
+  if (m) COMPLIANCE_HITS.push(rel + ': ' + m[0].replace(/\s+/g, ' ').trim());
+}
+// ----------------------------------------------------------------------
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
-const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8'));
+const products = scrubDeep(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8')));
 const productById = Object.fromEntries(products.map((p) => [p.id, p]));
 const printablesFile = path.join(ROOT, 'data/printables.json');
 const printables = fs.existsSync(printablesFile) ? JSON.parse(fs.readFileSync(printablesFile, 'utf8')) : [];
@@ -43,6 +84,7 @@ function rewriteHtml(html) {
   return html;
 }
 function write(rel, content) {
+  complianceCheck(rel, content);
   if (rel.endsWith('.html')) content = rewriteHtml(content);
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -89,7 +131,7 @@ const checklistBox = `<section class="cl-box"><p class="eyebrow">Free download</
 // ---------- load posts ----------
 const postDir = path.join(ROOT, 'content/posts');
 const posts = fs.readdirSync(postDir).filter((f) => f.endsWith('.md')).map((file) => {
-  const { data, body } = parseFrontMatter(fs.readFileSync(path.join(postDir, file), 'utf8'));
+  const { data, body } = scrubParsed(parseFrontMatter(fs.readFileSync(path.join(postDir, file), 'utf8')));
   const slug = data.slug || file.replace(/\.md$/, '');
   if (data.draft) return null;
   if (REDIRECTS[slug]) return null;
@@ -368,7 +410,7 @@ const pageDir = path.join(ROOT, 'content/pages');
 const pages = fs.readdirSync(pageDir).filter((f) => f.endsWith('.md')).map((file) => {
   const raw = fs.readFileSync(path.join(pageDir, file), 'utf8')
     .replaceAll('{{siteName}}', config.siteName).replaceAll('{{contactEmail}}', config.contactEmail).replaceAll('{{year}}', String(YEAR));
-  const { data, body: filled } = parseFrontMatter(raw);
+  const { data, body: filled } = scrubParsed(parseFrontMatter(raw));
   let html = markdown(filled);
   if (data.slug === 'contact') {
 
@@ -423,6 +465,9 @@ write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 // ---------- report ----------
 console.log(`Built ${posts.length} posts, ${config.pillars.length} categories, ${pages.length} pages → dist/`);
 if (warnings.length) console.log(`Note: ${warnings.length} product(s) need verification`);
+write('compliance-report.txt', COMPLIANCE_HITS.length ? COMPLIANCE_HITS.join('\n') + '\n' : 'OK: 0 Amazon rating, review, bestseller or availability phrases in generated files\n');
+if (COMPLIANCE_HITS.length) console.log('Amazon compliance: ' + COMPLIANCE_HITS.length + ' file(s) flagged, see dist/compliance-report.txt');
+if (COMPLIANCE_STRICT && COMPLIANCE_HITS.length) errors.push('Amazon compliance: ' + COMPLIANCE_HITS.length + ' generated file(s) still contain Amazon ratings, reviews, bestseller or availability wording (see compliance-report.txt)');
 if (errors.length) {
   console.error('\nBUILD ERRORS:\n- ' + errors.join('\n- '));
   process.exit(1);
