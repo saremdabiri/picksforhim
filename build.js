@@ -54,12 +54,47 @@ function complianceCheck(rel, content) {
   const text = String(content).replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
   const m = text.match(new RegExp('.{0,60}(?:' + AMZ_DATA.source + ').{0,40}', 'i'));
   if (m) COMPLIANCE_HITS.push(rel + ': ' + m[0].replace(/\s+/g, ' ').trim());
+  const m2 = text.match(/.{0,60}[1-5]\.\d\s*\((?:about\s+[\d,]+|\d{1,3}(?:,\d{3})+)\+?\).{0,20}/i); // Amazon rating + review count like '4.7 (about 15,100)'
+  if (m2) COMPLIANCE_HITS.push(rel + ': rating+count ' + m2[0].replace(/\s+/g, ' ').trim());
+}
+// ----------------------------------------------------------------------
+// Comparison tables (owner-approved Dec 15, 2026; same as pet-blog):
+// 1) Amazon compliance: drop any table column headed Rating/Ratings/Review(s)/Star(s) on every page.
+// 2) Mobile cards: for posts listed in site.config.json "cardTables" (or "*"), add data-label/data-pri to body cells
+//    and class "cards" to the wrapper; styles.css turns rows into stacked cards under 640px. Desktop markup is unchanged.
+const RATING_COL = /^(rating|ratings|reviews?|stars?)\b/i;
+const CARD_PRI = /(best for|not for|who|plan|subscription|fee|fits?\b|size|weight|capacit|compatib)/i;
+function cardsOn(slug) { const c = config.cardTables; return c === '*' || (Array.isArray(c) && c.includes(slug)); }
+function tidyTables(html, slug) {
+  return String(html).replace(/<div class="table-wrap"><table>([\s\S]*?)<\/table><\/div>/g, (whole, inner) => {
+    const headRow = (inner.match(/<thead>([\s\S]*?)<\/thead>/) || [])[1] || '';
+    const heads = [...headRow.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim());
+    const drop = new Set(heads.map((h, i) => (RATING_COL.test(h) ? i : -1)).filter((i) => i >= 0));
+    const cards = cardsOn(slug) && heads.length - drop.size >= 3;
+    if (!drop.size && !cards) return whole;
+    const fixRow = (cellsHtml) => {
+      const tag = /<th[\s>]/.test(cellsHtml) ? 'th' : 'td';
+      let i = -1;
+      return cellsHtml.replace(new RegExp('<' + tag + '([^>]*)>([\\s\\S]*?)<\\/' + tag + '>', 'g'), (cell, attrs, body) => {
+        i++;
+        if (drop.has(i)) return '';
+        if (!cards || tag !== 'td') return cell;
+        const label = (heads[i] || '').replace(/"/g, '&quot;');
+        const pri = i > 0 && CARD_PRI.test(heads[i] || '') ? ' data-pri="1"' : '';
+        return '<td' + attrs + ' data-label="' + label + '"' + pri + '>' + body + '</td>';
+      });
+    };
+    const out = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (r, cellsHtml) => '<tr>' + fixRow(cellsHtml) + '</tr>');
+    return '<div class="table-wrap' + (cards ? ' cards' : '') + '"><table>' + out + '</table></div>';
+  });
 }
 // ----------------------------------------------------------------------
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
+// Stylesheet version stamp (changes whenever public/styles.css changes) so browsers fetch new CSS right away.
+const CSS_VER = (() => { try { const t = fs.readFileSync(path.join(ROOT, 'public/styles.css'), 'utf8'); let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return h.toString(36); } catch { return '1'; } })();
 const products = scrubDeep(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8')));
 const productById = Object.fromEntries(products.map((p) => [p.id, p]));
 const printablesFile = path.join(ROOT, 'data/printables.json');
@@ -225,7 +260,7 @@ ${urlPath === '/404.html' ? '' : `<link rel="canonical" href="${canonical}">`}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 ${config.headExtra||""}
 <link rel="alternate" type="application/rss+xml" title="${esc(config.siteName)}" href="/rss.xml">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=${CSS_VER}">
 <meta property="og:site_name" content="${esc(config.siteName)}">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
@@ -356,11 +391,11 @@ for (const post of posts) {
   <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem Dabiri</a></p>
   ${disclosureTop}
   <img class="hero" src="${heroUrl(post)}" alt="${esc(post.heroAlt || post.title)}" width="1200" height="630">
-  <div class="prose">${markdown(post.intro)}</div>
+  <div class="prose">${tidyTables(markdown(post.intro), post.slug)}</div>
   ${post.promo ? promoBox(post.promo) : ''}
   ${quickBox}
   ${list}
-  <div class="prose">${markdown(post.after)}</div>
+  <div class="prose">${tidyTables(markdown(post.after), post.slug)}</div>
   ${faq}
   ${post.slug === config.checklistHub?.slug ? hubBrowse : ''}
   ${checklistBox}
