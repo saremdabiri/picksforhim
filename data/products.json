@@ -3557,5 +3557,50 @@
     "verified": true,
     "lastVerified": "2026-11-28",
     "searchUrl": "https://www.amazon.com/s?k=vacu+vin+wine+saver"
+  },
+  {
+    "id": "xtool-m2",
+    "name": "xTool M2 Color Craft Laser (enclosed, Class 1)",
+    "pillar": "tech",
+    "merchant": "xTool",
+    "description": "Enclosed diode laser engraver with color printing; 10/20/40W modules",
+    "image": null,
+    "dateAdded": "2026-12-16",
+    "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-12-16",
+    "unpaid": true,
+    "searchUrl": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+  },
+  {
+    "id": "creality-falcon-a1-pro",
+    "name": "Creality Falcon A1 Pro 20W enclosed laser engraver",
+    "pillar": "tech",
+    "merchant": "Creality",
+    "description": "20W enclosed diode laser, Class 1 (FDA) per Creality, camera + AI autofocus",
+    "image": null,
+    "dateAdded": "2026-12-16",
+    "url": "https://www.creality.com/products/falcon-a1-pro-20w",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-12-16",
+    "unpaid": true,
+    "searchUrl": "https://www.creality.com/products/falcon-a1-pro-20w"
+  },
+  {
+    "id": "creality-falcon-a1c",
+    "name": "Creality Falcon A1C enclosed laser engraver (AI Camera)",
+    "pillar": "tech",
+    "merchant": "Creality",
+    "description": "Compact enclosed 5W/10W diode laser, 150 x 150 mm",
+    "image": null,
+    "dateAdded": "2026-12-16",
+    "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+    "linkType": "product",
+    "verified": true,
+    "lastVerified": "2026-12-16",
+    "unpaid": true,
+    "searchUrl": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera"
   }
 ]
