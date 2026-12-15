@@ -229,3 +229,17 @@ a:hover { color: var(--gold); }
 .promo-terms,.promo-note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
 .promo-cta{margin:10px 0 0}
 .promo-cta .btn{letter-spacing:.12em;max-width:100%;white-space:normal;text-align:center}
+
+/* Mobile comparison cards (owner-approved Dec 15, 2026). Opt-in per post via site.config.json "cardTables";
+   build.js adds class "cards" + data-label/data-pri. Phones only: rows become stacked cards; desktop tables unchanged. */
+@media (max-width: 640px) {
+  .table-wrap.cards { overflow: visible; border: 0; border-radius: 0; background: none; }
+  .table-wrap.cards table { border: 0; }
+  .table-wrap.cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .table-wrap.cards tr { display: flex; flex-direction: column; margin: 0 0 14px; padding: 4px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .table-wrap.cards td { display: grid; grid-template-columns: 38% 1fr; gap: 10px; order: 2; padding: 8px 0; border: 0; border-top: 1px solid var(--line); }
+  .table-wrap.cards td[data-pri] { order: 1; }
+  .table-wrap.cards td:first-child { order: 0; display: block; padding: 10px 0 6px; border-top: 0; font-weight: 700; font-size: 1.05em; }
+  .table-wrap.cards td::before { content: attr(data-label); font-weight: 600; color: var(--muted); font-size: 0.9em; }
+  .table-wrap.cards td:first-child::before { content: none; }
+}
