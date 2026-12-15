@@ -9,7 +9,7 @@ import { markdown, parseFrontMatter, escapeHtml as esc, inline, slugify } from '
 // product data (review counts, "bought in past month", Best Seller claims) unless it comes from the Product Advertising
 // API, which we do not use. scrubText() removes those phrases from every post, page and product text at build time;
 // complianceCheck() scans every generated file and the build reports (and, when COMPLIANCE_STRICT is true, fails) on any left.
-const COMPLIANCE_STRICT = false;
+const COMPLIANCE_STRICT = true; // build fails if any Amazon rating/review/bestseller/availability wording reaches a generated page
 const AMZ_DATA = /\d(?:\.\d)?\s*(?:-|\s)?stars?\b|\bstars? or (?:higher|better|more)\b|\b\d\.\d\s*(?:out of|\/)\s*5\b|[\d][\d,.]*\s*[kK]?\+?\s*(?:customer\s+|verified\s+|global\s+|amazon\s+|buyer\s+)?(?:reviews?|ratings?|reviewers|raters)\b|\bbought (?:in )?(?:the )?(?:past|last) month\b|\bbest[- ]?sell(?:er|ers|ing)\b|#1 best|\bamazon'?s choice\b|\bstar ratings?\b|\b(?:best|top|highly)[- ]rated\b|\bwell[- ]reviewed\b|\brated\s+\d|\bsold by amazon|\bshipped and sold\b|\bin stock\b|\badd to cart\b/i;
 const SENTENCE = /(?:[^.!?]|\.(?=\d)|\.(?=[a-z]{2,3}\b))+(?:[.!?]+["')\]*_]*|$)\s*/g;
 const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
