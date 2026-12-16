@@ -634,6 +634,16 @@ const pages = fs.readdirSync(pageDir).filter((f) => f.endsWith('.md')).map((file
     .replaceAll('{{siteName}}', config.siteName).replaceAll('{{contactEmail}}', config.contactEmail).replaceAll('{{year}}', String(YEAR));
   const { data, body: filled } = scrubParsed(parseFrontMatter(raw));
   let html = markdown(filled);
+  // Pages with front matter "tool" get content/tools/<tool>.html at a '<!-- tool -->' line; {{BUY:product-id}} becomes that product's affiliate URL (Dec 16, 2026).
+  if (data.tool) {
+    const toolFile = path.join(ROOT, 'content/tools', `${data.tool}.html`);
+    if (!fs.existsSync(toolFile)) errors.push(`content/pages/${file}: tool "${data.tool}" not found in content/tools/`);
+    else {
+      const toolHtml = fs.readFileSync(toolFile, 'utf8').replace(/\{\{BUY:([a-z0-9-]+)\}\}/g, (m, id) => { const p = productById[id]; if (!p) { errors.push(`tool ${data.tool}: product "${id}" missing`); return '#'; } return affiliateUrl(p); });
+      const [before, after = ''] = filled.split(/^<!--\s*tool\s*-->\s*$/m);
+      html = markdown(before) + toolHtml + markdown(after);
+    }
+  }
   if (data.slug === 'contact') {
 
   }
