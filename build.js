@@ -348,6 +348,7 @@ const postDir = path.join(ROOT, 'content/posts');
 const posts = fs.readdirSync(postDir).filter((f) => f.endsWith('.md')).map((file) => {
   const { data, body } = scrubParsed(parseFrontMatter(fs.readFileSync(path.join(postDir, file), 'utf8')));
   const slug = data.slug || file.replace(/\.md$/, '');
+  if (config.titleOverrides && config.titleOverrides[slug]) data.title = config.titleOverrides[slug]; // shorter titles, Dec 16 2026 (URLs unchanged)
   if (data.draft) return null;
   if (REDIRECTS[slug]) return null;
   if (!pillarBySlug[data.pillar]) errors.push(`${file}: unknown pillar "${data.pillar}"`);
