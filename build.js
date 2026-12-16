@@ -577,6 +577,13 @@ for (const post of posts) {
 
 // Home
 {
+  const shelfGuide = (id) => { const p = posts.find((x) => (x.items || []).some((it) => it.product === id) || (x.quickPicks || []).includes(id)); return p ? `/${p.slug}/` : null; };
+  const shelvesHtml = (config.homeShelves || []).map((s) => {
+    const ps = (s.items || []).map((it) => (typeof it === 'string' ? { product: it } : it)).map((it) => ({ p: productById[it.product], it })).filter((x) => x.p && !x.p.unpaid);
+    if (!ps.length) return '';
+    return `<section class="quick-picks home-shelf" aria-label="${esc(s.title)}"><h2>${esc(s.title)}</h2>${s.intro ? `<p class="shelf-intro">${esc(s.intro)}</p>` : ''}<ol>${ps.map(({ p, it }) => { const g = it.guide || shelfGuide(p.id); return `<li><div><strong>${esc(p.name)}</strong><span>${esc(it.note || p.description)}${g ? ` <a href="${g}">Read the guide</a>` : ''}</span></div>${buyButton(p, 'btn btn-small')}</li>`; }).join('')}</ol></section>`;
+  }).join('');
+  const shelvesBlock = shelvesHtml ? `<style>.home-shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:0 24px}.home-shelves .quick-picks{margin:14px 0}.home-shelf .shelf-intro{margin:0 0 4px;color:var(--muted);font-size:.95rem}</style><section aria-labelledby="shop-picks-h"><h2 class="section-title" id="shop-picks-h">${esc(config.homeShelvesTitle || 'Worth buying right now')}</h2><p class="disclosure-note"><strong>Heads up:</strong> the buttons below are affiliate links. If you buy through them we may earn a commission, at no extra cost to you. <a href="/affiliate-disclosure/">How we make money</a>.</p><div class="home-shelves">${shelvesHtml}</div></section>` : '';
   const pillarsHtml = config.pillars.map((p) => {
     const n = posts.filter((x) => x.pillar === p.slug).length;
     return `<a class="pillar pillar-${p.slug}" href="/category/${p.slug}/"><strong>${esc(p.name)}</strong><span>${esc(p.blurb)}</span><em>${n ? n + (n === 1 ? ' guide' : ' guides') : 'New edit coming soon'}</em></a>`;
@@ -587,6 +594,7 @@ for (const post of posts) {
   <p class="lede">${esc(config.tagline)}. ${esc(config.homeLedeTail||'')}</p>
 </div></section>
 <div class="wrap">
+  ${shelvesBlock}
   ${(config.shopCategories || []).length ? `<section class="shop-cats"><h2 class="section-title">${esc(config.shopTitle || 'Shop by category')}</h2><div class="popular-grid">${config.shopCategories.map((x) => `<a class="popular-chip" href="${x.url}">${esc(x.label)}</a>`).join('')}</div></section>` : ''}
   ${(config.popular || []).length ? `<section><h2 class="section-title">${esc(config.popularTitle || 'Most searched gift guides')}</h2><div class="popular-grid">${config.popular.map((x) => `<a class="popular-chip" href="${x.url}">${esc(x.label)}</a>`).join('')}</div></section>` : ''}
   ${checklistBox}
