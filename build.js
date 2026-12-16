@@ -10,7 +10,7 @@ import { markdown, parseFrontMatter, escapeHtml as esc, inline, slugify } from '
 // API, which we do not use. scrubText() removes those phrases from every post, page and product text at build time;
 // complianceCheck() scans every generated file and the build reports (and, when COMPLIANCE_STRICT is true, fails) on any left.
 const COMPLIANCE_STRICT = true; // build fails if any Amazon rating/review/bestseller/availability wording reaches a generated page
-const AMZ_DATA = /\d(?:\.\d)?\s*(?:-|\s)?stars?\b|\bstars? or (?:higher|better|more)\b|\b\d\.\d\s*(?:out of|\/)\s*5\b|[\d][\d,.]*\s*[kK]?\+?\s*(?:customer\s+|verified\s+|global\s+|amazon\s+|buyer\s+)?(?:reviews?|ratings?|reviewers|raters)\b|\bbought (?:in )?(?:the )?(?:past|last) month\b|\bbest[- ]?sell(?:er|ers|ing)\b|\bmost[- ]reviewed\b|\bmost[- ]rated\b|\btop[- ]sell(?:er|ers|ing)\b|\bthousands of (?:happy|five[- ]star|5[- ]star)\b|\bamazon'?s top\b|#1 best|\bamazon'?s choice\b|\bstar ratings?\b|\b(?:best|top|highly)[- ]rated\b|\b(?:highest|lowest)[- ]rated\b|\bbest[- ]reviewed\b|\bmost[- ]bought\b|\bmost popular\b[^.]{0,40}?\bon amazon\b|\b[\d,.]+[kK]?\+\s*(?:bought|sold)\b|\bbought on amazon\b|\b\d+[kK]\+\s*(?:bought\s+)?(?:in the )?(?:past|last) month\b|\bthousands of reviews\b|\bowner ratings\b|\bwell[- ]reviewed\b|\brated\s+\d|\bsold by amazon|\bshipped and sold\b|\bin stock\b|\badd to cart\b|\bmost popular\b/i;
+const AMZ_DATA = /\d(?:\.\d)?\s*(?:-|\s)?stars?\b|\bstars? or (?:higher|better|more)\b|\b\d\.\d\s*(?:out of|\/)\s*5\b|[\d][\d,.]*\s*[kK]?\+?\s*(?:customer\s+|verified\s+|global\s+|amazon\s+|buyer\s+)?(?:reviews?|ratings?|reviewers|raters)\b|\bbought (?:in )?(?:the )?(?:past|last) month\b|\bbest[- ]?sell(?:er|ers|ing)\b|\bmost[- ]reviewed\b|\bmost[- ]rated\b|\btop[- ]sell(?:er|ers|ing)\b|\bthousands of (?:happy|five[- ]star|5[- ]star)\b|\bamazon'?s top\b|#1 best|\bamazon'?s choice\b|\bstar ratings?\b|\b(?:best|top|highly)[- ]rated\b|\b(?:highest|lowest)[- ]rated\b|\bbest[- ]reviewed\b|\bmost[- ]bought\b|\bmost popular\b[^.]{0,40}?\bon amazon\b|\b[\d,.]+[kK]?\+\s*(?:bought|sold)\b|\bbought on amazon\b|\b\d+[kK]\+\s*(?:bought\s+)?(?:in the )?(?:past|last) month\b|\bthousands of reviews\b|\bowner ratings\b|\bwell[- ]reviewed\b|\brated\s+\d|\bsold by amazon|\bshipped and sold\b|\bin stock\b|\badd to cart\b|\bmost popular\b|\b(?:hundreds|thousands|millions|hundred|thousand|million)\s+(?:of\s+)?(?:(?:happy|verified|customer|five-star|5-star|amazon|owner)\s+)?(?:reviews|ratings|reviewers|raters|buyers)\b|\bfastest[- ]sell(?:er|ers|ing)\b/i;
 const SENTENCE = /(?:[^.!?]|\.(?=\d)|\.(?=[a-z]{2,3}\b))+(?:[.!?]+["')\]*_]*|$)\s*/g;
 const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
 // ---------- Unsupported popularity / Amazon-data claims (added Dec 16, 2026) ----------
@@ -38,6 +38,19 @@ const CLAIM_FIXES = [
   [/ is one of the most popular Christmas and anniversary jewelry gifts because/g, ' is a classic Christmas and anniversary jewelry gift because'],
   [/Most popular: /g, 'Classic pick: '],
   [/\*\*Check reviews and ratings\.\*\* Many beauty devices have few reviews; every pick here has hundreds or thousands\./g, '**Read the details.** Check what the maker says about skin types, settings and warranty before you buy.'],
+  [/8 popular, in-stock Amazon picks/g, '8 easy picks'],
+  [/ are popular, in-stock (things|items) /g, ' are useful $1 '],
+  [/ It's one of the fastest-selling [^.]*\./g, ''],
+  [/ All are popular and easy to wrap\./g, ' All are easy to wrap.'],
+  [/ is one of the best-known beauty gifts on Amazon\./g, ' is a classic beauty gift.'],
+  [/A popular gift-set pick for/g, 'A gift-set pick for'],
+  [/Popular picks this year include/g, 'Good picks this year include'],
+  [/Crowd favou?rites include/g, 'Good picks include'],
+  [/: the crowd favou?rite\b/g, ': the sensible pick'],
+  [/A sensible, well-proven option/g, 'A sensible option'],
+  [/; popular Airwrap alternative/g, '; an Airwrap alternative'],
+  [/the popular alternative to the Dyson Airwrap/g, 'an alternative to the Dyson Airwrap'],
+  [/ that went viral and stayed popular\./g, ' that went viral.'],
 ];
 function fixClaims(s) { if (typeof s !== 'string') return s; for (const [re, rep] of CLAIM_FIXES) s = s.replace(re, rep); return s; }
 function scrubFragment(s) { s = fixClaims(s); return typeof s === 'string' && AMZ_DATA.test(s) ? s.replace(AMZ_DATA_G, '').replace(/\(\s*\)/g, '').replace(/\s{2,}/g, ' ').trim() : s; }
