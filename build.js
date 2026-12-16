@@ -574,9 +574,29 @@ function buildRelated() {
   const tok = (p) => new Set(`${p.slug} ${p.keyword || ''}`.toLowerCase().split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !STOP.has(t)));
   const prods = (p) => new Set((p.items || []).map((i) => i.product));
   const hash = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+  const CLUSTERS = {
+    drinks: 'whiskey bourbon wine cocktail cocktails coffee beer bar tea',
+    outdoors: 'fishing fish offshore hunters hunting duck outdoorsman outdoor camping hiking golf grill bbq travel',
+    kitchen: 'cook cooking baking grill bbq coffee kitchen chef',
+    tech: 'tech gadgets headphones smart home wearable gaming gamer laser engraver kindle reading walking pad desk',
+    grooming: 'cologne shavers shaver electric grooming perfume fragrance',
+    beauty: 'beauty skincare lip spa self care led masks mask hair dyson shark tools face',
+    cozy: 'cozy candle candles ugg slippers throw blanket pajamas',
+    style: 'leather watches watch jewelry tennis bracelet pearl handbag designer luxury',
+    fitness: 'fitness wearable golf walking workout',
+    fandom: 'star wars lego harry potter',
+    partner: 'husband wife boyfriend girlfriend fiance married anniversary engagement valentines',
+    family: 'dad mom grandpa grandma brother sister daughter son boyfriends',
+    age: '20s 30s 40s 50s 60s teen teens teenage boys girls retirement',
+    small: 'stocking stuffers white elephant last minute coworkers friends',
+    pets: 'cat cats dog dogs lovers',
+  };
+  const CL = {}; for (const [k, v] of Object.entries(CLUSTERS)) for (const w of v.split(' ')) (CL[w] = CL[w] || new Set()).add(k);
+  const clusters = (set) => { const c = new Set(); for (const t of set) for (const k of CL[t] || []) c.add(k); return c; };
   const T = Object.fromEntries(posts.map((p) => [p.slug, tok(p)]));
+  const C = Object.fromEntries(posts.map((p) => [p.slug, clusters(T[p.slug])]));
   const P = Object.fromEntries(posts.map((p) => [p.slug, prods(p)]));
-  const score = (a, b) => { let s = 0; for (const t of T[b.slug]) if (T[a.slug].has(t)) s += 3; if (a.pillar === b.pillar) s += 1; let sh = 0; for (const x of P[b.slug]) if (P[a.slug].has(x)) sh++; return s + Math.min(sh, 3) * 0.5; };
+  const score = (a, b) => { let s = 0; for (const t of T[b.slug]) if (T[a.slug].has(t)) s += 3; for (const c of C[b.slug]) if (C[a.slug].has(c)) s += 2; if (a.pillar === b.pillar) s += 1; let sh = 0; for (const x of P[b.slug]) if (P[a.slug].has(x)) sh++; return s + Math.min(sh, 3) * 0.5; };
   const map = {};
   for (const a of posts) map[a.slug] = posts.filter((b) => b.slug !== a.slug).map((b) => ({ b, s: score(a, b), h: hash(a.slug + '|' + b.slug) })).sort((x, y) => y.s - x.s || x.h - y.h).slice(0, 3).map((x) => x.b.slug);
   const inbound = {};
