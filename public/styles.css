@@ -243,3 +243,11 @@ a:hover { color: var(--gold); }
   .table-wrap.cards td::before { content: attr(data-label); font-weight: 600; color: var(--muted); font-size: 0.9em; }
   .table-wrap.cards td:first-child::before { content: none; }
 }
+
+/* Dec 16, 2026 conversion test: on phones, show the quick picks (with buy buttons) right after the title and disclosure, before the hero image and the long comparison table. Compare mobile clicks per pageview before/after in the tracker. */
+@media (max-width: 560px) {
+  article.post { display: flex; flex-direction: column; }
+  article.post > * { order: 2; }
+  article.post > .crumbs, article.post > h1, article.post > .post-meta, article.post > .disclosure-note:not(.bottom) { order: 0; }
+  article.post > .quick-picks { order: 1; margin-top: 8px; }
+}
