@@ -1,0 +1,70 @@
+<section class="ring-tool" aria-labelledby="ring-tool-h" style="border:1px solid var(--line,#e5ddd2);border-radius:16px;padding:20px 22px;margin:24px 0;background:var(--surface,#faf7f2)">
+<h2 id="ring-tool-h" style="margin-top:0">Which smart ring fits you?</h2>
+<p style="margin:0 0 14px">Three questions. Nothing you enter is saved or sent anywhere; the match runs in your browser.</p>
+<form id="srf" onsubmit="return false" style="display:grid;gap:14px">
+  <label style="display:grid;gap:4px"><strong>Your phone</strong>
+    <select id="srf-phone" style="padding:10px;border:1px solid #d8cbb9;border-radius:10px;font-size:16px;max-width:320px">
+      <option value="ios">iPhone</option><option value="galaxy">Samsung Galaxy phone</option><option value="android">Other Android phone</option>
+    </select>
+  </label>
+  <label style="display:grid;gap:4px"><strong>Ongoing membership fee?</strong>
+    <select id="srf-sub" style="padding:10px;border:1px solid #d8cbb9;border-radius:10px;font-size:16px;max-width:320px">
+      <option value="ok">Fine if the app is worth it</option><option value="no">I want no subscription</option>
+    </select>
+  </label>
+  <label style="display:grid;gap:4px"><strong>What matters most?</strong>
+    <select id="srf-pri" style="padding:10px;border:1px solid #d8cbb9;border-radius:10px;font-size:16px;max-width:320px">
+      <option value="sleep">Sleep and recovery insights</option>
+      <option value="battery">Longest time between charges</option>
+      <option value="ecg">A heart-rhythm (ECG) reading</option>
+      <option value="thin">Thinnest, lightest ring</option>
+    </select>
+  </label>
+  <button id="srf-go" type="button" class="btn" style="justify-self:start">Show my match</button>
+</form>
+<div id="srf-out" aria-live="polite" style="margin-top:16px"></div>
+<p style="font-size:13px;color:var(--muted,#6b5f53);margin:14px 0 0">Specs come from each maker's own website, checked December 16, 2026. We haven't tested these rings. The Oura button is an affiliate link (we may earn a commission at no extra cost to you); the other buttons go to the maker's site and earn us nothing.</p>
+</section>
+<script>
+(function () {
+  var R = {
+    oura: { name: 'Oura Ring 5', url: '{{BUY:oura-ring-5}}', paid: true, shop: 'Check current price on Amazon',
+      facts: 'Works with iPhone and Android. A paid membership (monthly or yearly) is needed for full features; without it you get three daily scores. Oura lists 6 to 9 days of battery, sizes 6 to 13 with a free sizing kit, and water resistance to 100 m.' },
+    rc3: { name: 'RingConn Gen 3', url: 'https://ringconn.com/products/ringconn-gen-3', paid: false, shop: 'See it at RingConn',
+      facts: 'No subscription. RingConn lists 10 to 14 days of battery (depending on vibration alerts), a charging case in the box, sizes 6 to 15 with a free sizing kit, and a 2.3 mm profile. RingConn says it is not a medical device.' },
+    uhp: { name: 'Ultrahuman Ring PRO', url: 'https://www.ultrahuman.com/blog/ring-pro-vs-ring-air-specs/', paid: false, shop: 'See Ultrahuman specs',
+      facts: 'No subscription for core features (paid add-ons are optional). Ultrahuman lists up to 15 days of battery, sizes 5 to 14 and water resistance to 100 m, and says Ring PRO is the model it sells in the US.' },
+    circ: { name: 'Circular Ring 2', url: 'https://shop.circular-ring.com/products/circular-ring-2', paid: false, shop: 'See it at Circular',
+      facts: 'Has a single-lead ECG sensor plus PPG. No subscription required (some reports are optional premium features). Circular lists about 8 days in its power mode, a charging case and US sizes 6 to 14. It does not state an FDA clearance on its product page.' },
+    gal: { name: 'Samsung Galaxy Ring', url: 'https://www.samsung.com/us/rings/galaxy-ring/', paid: false, shop: 'See it at Samsung',
+      facts: 'Android only; some features (such as Double Pinch and Find My Ring) work only with Galaxy phones. No fee. Samsung lists up to 7 days of battery, a charging case and a free sizing kit.' }
+  };
+  function card(k, label) {
+    var r = R[k];
+    return '<div style="border:1px solid var(--line,#e5ddd2);border-radius:12px;padding:14px 16px;margin:10px 0;background:#fff">' +
+      '<p style="margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#6b5f53)">' + label + '</p>' +
+      '<p style="margin:0 0 6px;font-size:18px;font-weight:700">' + r.name + '</p>' +
+      '<p style="margin:0 0 10px">' + r.facts + '</p>' +
+      '<a class="btn btn-small" href="' + r.url + '" target="_blank" ' + (r.paid ? 'rel="sponsored nofollow noopener"' : 'rel="nofollow noopener" data-m="unpaid"') + '>' + r.shop + (r.paid ? '' : ' <small>(unpaid link)</small>') + '</a></div>';
+  }
+  function run() {
+    var phone = document.getElementById('srf-phone').value;
+    var nosub = document.getElementById('srf-sub').value === 'no';
+    var pri = document.getElementById('srf-pri').value;
+    var first, second, notes = [];
+    if (pri === 'ecg') { first = 'circ'; second = phone === 'galaxy' ? 'gal' : 'rc3'; notes.push('Smart rings are wellness devices; for a heart-rhythm concern, talk to a doctor.'); }
+    else if (pri === 'battery') { first = 'uhp'; second = 'rc3'; }
+    else if (pri === 'thin') { first = 'rc3'; second = nosub ? 'uhp' : 'oura'; }
+    else { first = nosub ? 'rc3' : 'oura'; second = nosub ? 'uhp' : 'rc3'; }
+    if (phone === 'galaxy' && pri !== 'ecg') { second = first; first = 'gal'; if (second === 'gal') second = 'rc3'; }
+    if (nosub && (first === 'oura')) { first = 'rc3'; }
+    if (nosub && second === 'oura') { second = 'uhp'; }
+    if (first === second) second = first === 'rc3' ? 'uhp' : 'rc3';
+    if (!nosub && first !== 'oura' && second !== 'oura' && pri === 'sleep') notes.push('Oura Ring 5 is the other one to compare if you are happy to pay its membership.');
+    notes.push('Order the free sizing kit before the ring: each maker uses its own sizes.');
+    document.getElementById('srf-out').innerHTML = card(first, 'Best match') + card(second, 'Also consider') +
+      '<ul style="margin:8px 0 0 18px">' + notes.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+  }
+  document.getElementById('srf-go').addEventListener('click', run);
+})();
+</script>
