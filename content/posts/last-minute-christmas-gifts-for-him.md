@@ -1,10 +1,10 @@
 ---
 {
- "title": "Last Minute Christmas Gifts for Him 2026: Did You Know You Still Have Time? 8 Gifts That Don't Look Last Minute",
+ "title": "Last Minute Christmas Gifts for Him 2026: 10 Gifts That Don't Look Last Minute, Including Digital Gifts",
  "slug": "last-minute-christmas-gifts-for-him",
  "pillar": "gift-guides",
  "date": "2026-11-27",
- "description": "Last minute Christmas gifts for him in 2026: 8 popular, in-stock Amazon picks that don't look rushed, from AirPods Pro 3 and a Kindle Paperwhite to a MEATER Plus thermometer and a NOCO jump starter, plus 2026 shipping cutoffs, a comparison table and FAQ.",
+ "description": "Last minute Christmas gifts for him in 2026: 10 picks that don't look rushed, from AirPods Pro 3 and a Kindle Paperwhite to a MEATER Plus thermometer and a NOCO jump starter, plus two gift memberships Amazon delivers digitally, a comparison table and FAQ.",
  "heroAlt": "A man's Christmas gift wrapped in brown paper and twine next to wireless earbuds, a travel mug and a knit beanie on a wooden table",
  "keyword": "last minute christmas gifts for him",
  "quickPicks": [
@@ -12,7 +12,7 @@
   "meater-plus",
   "yeti-rambler-20oz-travel-mug"
  ],
- "listHeading": "8 last minute Christmas gifts for him",
+ "listHeading": "10 last minute Christmas gifts for him",
  "pinTag": "Last Minute Christmas Gifts for Him",
  "pinHeadlines": [
   "Last Minute Christmas Gifts for Him",
@@ -60,6 +60,16 @@
    "title": "Best small tech gift: Anker 10,000mAh portable charger",
    "product": "anker-powercore-10k-poweriq",
    "text": "A slim battery pack that charges a phone about two times over. It works with iPhone and Android, and it's useful for travel, game days and long work shifts.\n\n**Best for:** any man whose phone dies by dinner. Rated 4.3 stars or higher when checked on November 22, 2026.\n\n**Skip it if:** he already carries one; go with the MEATER or YETI instead."
+  },
+  {
+   "title": "Too late to ship? An Audible gift membership",
+   "product": "audible-gift-membership",
+   "text": "Amazon sells Audible memberships as gifts in 1-, 3-, 6- and 12-month plans and delivers them digitally, so this works even after shipping cutoffs pass.\n\n**Best for:** commuters, runners and anyone who listens more than they read.\n\n**Skip it if:** they already pay for Audible."
+  },
+  {
+   "title": "Too late to ship? A Kindle Unlimited gift membership",
+   "product": "kindle-unlimited-gift",
+   "text": "Amazon's ebook subscription, given as a 6-, 12- or 24-month gift and delivered digitally. It covers a large catalog of ebooks, read on a Kindle or in the free Kindle app on a phone or tablet.\n\n**Best for:** readers who go through several books a month.\n\n**Skip it if:** they mostly want new releases from big publishers, which often aren't included."
   }
  ],
  "faq": [
@@ -78,8 +88,13 @@
   {
    "q": "What is a good last minute Christmas gift for a man who has everything?",
    "a": "For a man who has everything, go practical or consumable: a NOCO Boost jump starter for his car, a MEATER Plus for the grill, or a YETI mug to replace the old one. Our guide to gifts for men who have everything has more ideas."
+  },
+  {
+   "q": "What can I give if it's too late to ship?",
+   "a": "A gift membership that Amazon delivers digitally, such as Audible (1 to 12 months) or Kindle Unlimited (6 to 24 months). Both are on this list. For anything physical, check the delivery date at checkout before you order."
   }
- ]
+ ],
+ "updated": "2026-12-16"
 }
 ---
 
