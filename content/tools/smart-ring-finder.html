@@ -14,7 +14,8 @@
   </label>
   <label style="display:grid;gap:4px"><strong>What matters most?</strong>
     <select id="srf-pri" style="padding:10px;border:1px solid #d8cbb9;border-radius:10px;font-size:16px;max-width:320px">
-      <option value="sleep">Sleep and recovery insights</option>
+      <option value="train">Training and recovery</option>
+      <option value="sleep">Sleep insights</option>
       <option value="battery">Longest time between charges</option>
       <option value="ecg">A heart-rhythm (ECG) reading</option>
       <option value="thin">Thinnest, lightest ring</option>
@@ -27,6 +28,7 @@
 </section>
 <script>
 (function () {
+  var TK = (function () { var sent = {}; return function (a, rec) { try { if (localStorage.notrack === '1' || navigator.webdriver) return; } catch (e) {} if (a === 'start' && sent.start) return; sent[a] = 1; var p = (typeof SITEKEY !== 'undefined' ? SITEKEY : '') + location.pathname; var q = 'https://thefurandnest.com/api/t?e=tool&p=' + encodeURIComponent(p) + '&a=' + a + (rec ? '&rec=' + encodeURIComponent(rec) : ''); try { if (navigator.sendBeacon) navigator.sendBeacon(q); else fetch(q, { method: 'POST', keepalive: true }); } catch (e) {} }; })();
   var R = {
     oura: { name: 'Oura Ring 5', url: '{{BUY:oura-ring-5}}', paid: true, shop: 'Check current price on Amazon',
       facts: 'Works with iPhone and Android. A paid membership (monthly or yearly) is needed for full features; without it you get three daily scores. Oura lists 6 to 9 days of battery, sizes 6 to 13 with a free sizing kit, and water resistance to 100 m.' },
@@ -53,6 +55,7 @@
     var pri = document.getElementById('srf-pri').value;
     var first, second, notes = [];
     if (pri === 'ecg') { first = 'circ'; second = phone === 'galaxy' ? 'gal' : 'rc3'; notes.push('Smart rings are wellness devices; for a heart-rhythm concern, talk to a doctor.'); }
+    else if (pri === 'train') { first = nosub ? 'uhp' : 'oura'; second = nosub ? 'rc3' : 'uhp'; notes.push('None of these rings has GPS; for pace and route data, pair one with a GPS watch.'); }
     else if (pri === 'battery') { first = 'uhp'; second = 'rc3'; }
     else if (pri === 'thin') { first = 'rc3'; second = nosub ? 'uhp' : 'oura'; }
     else { first = nosub ? 'rc3' : 'oura'; second = nosub ? 'uhp' : 'rc3'; }
@@ -64,7 +67,9 @@
     notes.push('Order the free sizing kit before the ring: each maker uses its own sizes.');
     document.getElementById('srf-out').innerHTML = card(first, 'Best match') + card(second, 'Also consider') +
       '<ul style="margin:8px 0 0 18px">' + notes.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+    TK('done', 'ring-' + first);
   }
   document.getElementById('srf-go').addEventListener('click', run);
+  document.getElementById('srf').addEventListener('change', function () { TK('start'); });
 })();
 </script>
