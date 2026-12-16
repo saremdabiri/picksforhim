@@ -343,10 +343,7 @@ for (const post of posts) {
   const pillar = pillarBySlug[post.pillar];
   const quick = (post.quickPicks || []).map((id) => productById[id]).filter(Boolean);
   const items = (post.items || []).filter((it) => productById[it.product]);
-  const related = [
-    ...posts.filter((p) => p.slug !== post.slug && p.pillar === post.pillar),
-    ...posts.filter((p) => p.slug !== post.slug && p.pillar !== post.pillar),
-  ].slice(0, 3);
+  const related = relatedFor(post.slug);
 
   const quickBox = quick.length ? `<aside class="quick-picks" aria-label="Quick picks">
   <h2>Quick picks</h2>
@@ -520,4 +517,36 @@ if (COMPLIANCE_STRICT && COMPLIANCE_HITS.length) errors.push('Amazon compliance:
 if (errors.length) {
   console.error('\nBUILD ERRORS:\n- ' + errors.join('\n- '));
   process.exit(1);
+}
+
+// Related guides ("Keep reading"), chosen by topic, not recency (Dec 16, 2026).
+// The old rule showed the 3 newest posts of the pillar on every page, so almost every older guide had no inbound "Keep reading" link.
+// Score: shared slug/keyword words (x3), same pillar (+1), shared products (x0.5, max 3). Then every guide with no inbound link replaces
+// the third card of its best-matching host whose third card already has more than one inbound link. Deterministic (no randomness).
+var RELATED_CACHE = null; // var: hoisted, so the post loop above can call relatedFor() before this line runs
+function relatedFor(slug) {
+  if (!RELATED_CACHE) RELATED_CACHE = buildRelated();
+  return (RELATED_CACHE[slug] || []).map((s) => posts.find((p) => p.slug === s)).filter(Boolean);
+}
+function buildRelated() {
+  const STOP = new Set(['gifts','gift','for','men','man','mens','women','woman','womens','her','him','his','the','and','best','2026','christmas','who','what','that','with','ideas','top','from','has','have','everything','like','likes','love','loves','your','you','are','guide','under','dollars']);
+  const tok = (p) => new Set(`${p.slug} ${p.keyword || ''}`.toLowerCase().split(/[^a-z0-9]+/).filter((t) => t.length > 2 && !STOP.has(t)));
+  const prods = (p) => new Set((p.items || []).map((i) => i.product));
+  const hash = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+  const T = Object.fromEntries(posts.map((p) => [p.slug, tok(p)]));
+  const P = Object.fromEntries(posts.map((p) => [p.slug, prods(p)]));
+  const score = (a, b) => { let s = 0; for (const t of T[b.slug]) if (T[a.slug].has(t)) s += 3; if (a.pillar === b.pillar) s += 1; let sh = 0; for (const x of P[b.slug]) if (P[a.slug].has(x)) sh++; return s + Math.min(sh, 3) * 0.5; };
+  const map = {};
+  for (const a of posts) map[a.slug] = posts.filter((b) => b.slug !== a.slug).map((b) => ({ b, s: score(a, b), h: hash(a.slug + '|' + b.slug) })).sort((x, y) => y.s - x.s || x.h - y.h).slice(0, 3).map((x) => x.b.slug);
+  const inbound = {};
+  for (const p of posts) inbound[p.slug] = 0;
+  for (const k in map) for (const s of map[k]) inbound[s]++;
+  for (const orphan of posts.filter((p) => inbound[p.slug] === 0)) {
+    const hosts = posts.filter((a) => a.slug !== orphan.slug && !map[a.slug].includes(orphan.slug)).map((a) => ({ a, s: score(a, orphan), h: hash(orphan.slug + '|' + a.slug) })).sort((x, y) => y.s - x.s || x.h - y.h);
+    for (const { a } of hosts) {
+      const last = map[a.slug][2];
+      if (last === undefined || inbound[last] > 1) { if (last !== undefined) inbound[last]--; map[a.slug][2] = orphan.slug; inbound[orphan.slug]++; break; }
+    }
+  }
+  return map;
 }
