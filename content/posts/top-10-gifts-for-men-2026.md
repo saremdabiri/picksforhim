@@ -93,6 +93,16 @@
    "title": "For the car guy who builds: LEGO Technic Nissan Skyline GT-R (R34)",
    "product": "lego-technic-nissan-skyline-gtr-r34",
    "text": "A detailed LEGO Technic model of the Skyline from *2 Fast 2 Furious*, made for adult builders. It's a long, satisfying build that ends up on a shelf.\n\n**Best for:** car fans and anyone who likes a project. **Skip it if:** he doesn't have the patience for a long build."
+  },
+  {
+   "title": "Too late to ship? An Audible gift membership",
+   "product": "audible-gift-membership",
+   "text": "Amazon sells Audible memberships as gifts in 1-, 3-, 6- and 12-month plans and delivers them digitally, so this works even after shipping cutoffs pass.\n\n**Best for:** commuters, runners and anyone who listens more than they read.\n\n**Skip it if:** they already pay for Audible."
+  },
+  {
+   "title": "Too late to ship? A Kindle Unlimited gift membership",
+   "product": "kindle-unlimited-gift",
+   "text": "Amazon's ebook subscription, given as a 6-, 12- or 24-month gift and delivered digitally. It covers a large catalog of ebooks, read on a Kindle or in the free Kindle app on a phone or tablet.\n\n**Best for:** readers who go through several books a month.\n\n**Skip it if:** they mostly want new releases from big publishers, which often aren't included."
   }
  ],
  "faq": [
@@ -115,6 +125,10 @@
   {
    "q": "What should I buy if he has an Android phone?",
    "a": "Skip the AirPods Pro 3 and the Apple Watch Ultra 4, since both are built around the iPhone. The Bose QuietComfort Headphones and the Garmin Forerunner 970 work fully with Android."
+  },
+  {
+   "q": "What can I give if it's too late to ship?",
+   "a": "A gift membership that Amazon delivers digitally, such as Audible (1 to 12 months) or Kindle Unlimited (6 to 24 months). Both are on this list. For anything physical, check the delivery date at checkout before you order."
   }
  ],
  "pinTag": "Best Gifts for Men 2026",
@@ -123,10 +137,12 @@
   "Gifts for Men, Sorted by What He's Into",
   "Gift Ideas for the Man Who Has Everything"
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-16"
 }
 ---
 The best gift for a man is one that fits how he already spends his time. So this guide is sorted by what he's into, not by what's trending. Each pick says who it suits, who should skip it, and anything it needs to work, like an iPhone or an app.
+
+**Shopping late?** Delivery cutoffs depend on the item, the seller and your address, so check the delivery date at checkout before you buy. If it's too late to ship, the last two picks below are gift memberships Amazon delivers digitally, so there's no box to wait for.
 
 Three questions narrow it down fast:
 
@@ -173,3 +189,9 @@ We haven't tested these products ourselves. This guide is research from manufact
 - **Brother:** [Christmas gifts for brother](/christmas-gifts-for-brother/)
 - **Teenage son:** [gifts for teenage boys](/gifts-for-teenage-boys/)
 - **Short on time:** [last-minute Christmas gifts for him](/last-minute-christmas-gifts-for-him/)
+
+## After Christmas: New Year and Valentine's ideas
+
+- **New Year fitness goals:** our [fitness gifts for men](/fitness-gifts-for-men/) and [wearable tech gifts](/wearable-tech-gifts-for-men/) cover trackers, recovery tools and home-gym gear.
+- **Getting organized:** [smart home gifts](/smart-home-gifts-for-men/) and [tech gifts for men](/tech-gifts-for-men/) for the desk and the house.
+- **Valentine's Day:** start with [anniversary gifts for husband](/anniversary-gifts-for-husband/), [the best cologne for men](/best-cologne-for-men/) or a [luxury watch](/luxury-watches-for-men-gift-guide/).
