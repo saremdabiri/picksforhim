@@ -13,4 +13,4 @@ None of these rings has GPS, so a ring won't replace a running or cycling watch 
 
 Oura needs a membership for full features. RingConn, Ultrahuman (core features), Circular and Samsung charge no monthly fee, so over two or three years the cheapest ring to buy is not always the cheapest to own.
 
-Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. These are wellness devices, not medical devices.
+Every spec comes from the maker's own website, checked December 16, 2026. We haven't tested these rings, and makers update features, so confirm on the product page before you buy. Treat these rings as wellness devices: RingConn and Ultrahuman say their rings are not medical devices, and none of these makers' product pages claims an FDA clearance for the ring itself. A ring reading is not a diagnosis; for a heart-rhythm or health concern, talk to a doctor.
