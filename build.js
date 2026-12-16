@@ -51,6 +51,16 @@ const CLAIM_FIXES = [
   [/; popular Airwrap alternative/g, '; an Airwrap alternative'],
   [/the popular alternative to the Dyson Airwrap/g, 'an alternative to the Dyson Airwrap'],
   [/ that went viral and stayed popular\./g, ' that went viral.'],
+  [/Buy popular sets early\./g, 'Buy sets early.'],
+  [/Order early\. Popular gifts sell out in December,/g, 'Order early. December deliveries take longer,'],
+  [/Popular consoles and headphones can sell out in December/g, 'Consoles and headphones can take longer to arrive in December'],
+  [/ Popular Swarovski pieces sell out in December\./g, ' December deliveries take longer.'],
+  [/ Popular UGG sizes sell out in December\./g, ' Check her size first.'],
+  [/Seasonal favorites like NEST Holiday sell out close to Christmas\./g, 'Seasonal scents like NEST Holiday are made for the holidays, so order early.'],
+  [/ Popular shades and scents sell out every December\./g, ''],
+  [/ Popular gifts sell out in December,/g, ' December deliveries take longer,'],
+  [/LEGO Star Wars sets often sell out in December\./g, 'LEGO Star Wars sets can take longer to arrive in December.'],
+  [/ sell out in some shades and scents every December\./g, ' are worth ordering early in December.'],
   // ---- Hype wording (owner Dec 16): drop unsupported "viral", "cult favorite", "trending", "everyone is talking about" claims ----
   [/ ?It's the viral beauty-tech gift of the season\./g, ''],
   [/, the beauty-tech gift everyone is talking about this year\./g, '.'],
@@ -284,6 +294,10 @@ function rewriteHtml(html) {
 }
 function write(rel, content) {
   complianceCheck(rel, content);
+  // Accurate page-level disclosure (Dec 16, 2026): a guide with no affiliate links says so instead of the generic affiliate notice.
+  if (rel.endsWith('.html') && content.includes('<p class="disclosure-note"><strong>Heads up:</strong> this post contains affiliate links.') && !/href="https:\/\/(?:www\.)?(?:amazon\.com|awin1\.com)\//.test(content)) {
+    content = content.replace(/<p class="disclosure-note"><strong>Heads up:<\/strong> this post contains affiliate links\.[\s\S]*?<\/p>/, '<p class="disclosure-note"><strong>Heads up:</strong> this guide has no affiliate links right now. Product links go to the makers\' own sites, and we earn nothing from them. <a href="/affiliate-disclosure/">How we make money</a>.</p>');
+  }
   if (rel.endsWith('.html')) content = rewriteHtml(content);
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -323,7 +337,7 @@ const BANNED = [
 ];
 
 config.popular = (config.popular || []).filter((x) => !REDIRECTS[x.url.replace(/^\/|\/$/g, '')]);
-const popularHtml = (config.popular || []).length ? `<nav class="popular" aria-label="Popular gift searches"><strong>Popular gift searches:</strong> ${config.popular.map((x) => `<a href="${x.url}">${esc(x.label)}</a>`).join(' · ')}</nav>` : '';
+const popularHtml = (config.popular || []).length ? `<nav class="popular" aria-label="Gift guides"><strong>Gift guides:</strong> ${config.popular.map((x) => `<a href="${x.url}">${esc(x.label)}</a>`).join(' · ')}</nav>` : '';
 
 // Holiday gift checklist sign-up (Oct 25, 2026). Sign-ups go to the Fur & Nest form handler (Cloudflare Pages + KV), form-name picks-<siteKey>-checklist.
 const FORM_ACTION = 'https://furandnest.pages.dev/api/form';
@@ -525,7 +539,7 @@ for (const post of posts) {
   const jsonLd = [{
     '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: post.description,
     datePublished: `${post.date}T12:00:00+00:00`, dateModified: `${post.updated || post.date}T12:00:00+00:00`, image: `${SITE}${heroUrl(post)}`,
-    author: { '@type': 'Person', name: 'Sarem Dabiri', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: config.siteName },
+    author: { '@type': 'Person', name: 'Sarem', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: config.siteName },
     mainEntityOfPage: `${SITE}/${post.slug}/`,
   }];
   jsonLd.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: pillar.name, item: `${SITE}/category/${pillar.slug}/` }, { '@type': 'ListItem', position: 3, name: post.title, item: `${SITE}/${post.slug}/` } ] });
@@ -538,7 +552,7 @@ for (const post of posts) {
   const body = `<article class="post wrap-narrow">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${pillar.slug}/">${esc(pillar.name)}</a></nav>
   <h1>${esc(post.title)}</h1>
-  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem Dabiri</a></p>
+  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem</a></p>
   ${disclosureTop}
   <img class="hero" src="${heroUrl(post)}" alt="${esc(post.heroAlt || post.title)}" width="1200" height="630">
   <div class="prose">${tidyTables(markdown(post.intro), post.slug)}</div>
