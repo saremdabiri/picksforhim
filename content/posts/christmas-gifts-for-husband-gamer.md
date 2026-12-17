@@ -110,6 +110,7 @@ Yes, if he plays on PS5 often. PlayStation says the DualSense Edge adds back but
 
 - **Find out his system.** Look at the console under the TV or ask what he plays on; PS5, Xbox, Switch and PC gear don't all mix.
 - **Upgrade what he uses most.** Controller for console players, mouse and headset for PC players.
+- **Got him GTA VI?** It needs up to 212 GB, so check his free space first. Our [GTA 6 storage guide](/gta-6-storage-upgrade/) covers PS5 SSDs and Xbox expansion cards that can run it.
 - **Keep the box and receipt.** Gamers can be picky about gear, so make returns easy.
 - **Add a stocking stuffer.** The headphone stand or a digital gift card for his platform rounds out the gift.
 
