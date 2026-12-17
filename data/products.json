@@ -3680,5 +3680,44 @@
     "linkType": "search",
     "verified": true,
     "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "jackery-explorer-1000-v2",
+    "name": "Jackery Explorer 1000 v2 portable power station",
+    "pillar": "outdoors",
+    "merchant": "Amazon",
+    "description": "LiFePO4, 1500 W rated AC output (3000 W surge); Jackery lists 1,024 Wh and 1,070 Wh on the same page; charges 32-113 F, discharges 14-113 F (maker page, checked Dec 17, 2026).",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=Jackery+Explorer+1000+v2",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17"
+  },
+  {
+    "id": "ecoflow-delta-3-classic",
+    "name": "EcoFlow DELTA 3 Classic portable power station",
+    "pillar": "outdoors",
+    "merchant": "Amazon",
+    "description": "1024 Wh LFP, 1800 W rated AC output; charges 32-113 F, discharges 14-113 F; about 26.7 lb (maker spec page, checked Dec 17, 2026).",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=EcoFlow+DELTA+3+Classic",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17"
+  },
+  {
+    "id": "anker-solix-c1000",
+    "name": "Anker SOLIX C1000 portable power station",
+    "pillar": "outdoors",
+    "merchant": "Amazon",
+    "description": "1056 Wh LiFePO4, 1800 W AC output; discharges down to -4 F, charges 32-104 F; 28.44 lb; 5-year warranty (maker page, checked Dec 17, 2026).",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=Anker+SOLIX+C1000",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17"
   }
 ]
