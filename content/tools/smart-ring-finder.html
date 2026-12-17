@@ -31,15 +31,15 @@
   var TK = (function () { var sent = {}; return function (a, rec) { try { if (localStorage.notrack === '1' || navigator.webdriver) return; } catch (e) {} if (a === 'start' && sent.start) return; sent[a] = 1; var p = (typeof SITEKEY !== 'undefined' ? SITEKEY : '') + location.pathname; var q = 'https://thefurandnest.com/api/t?e=tool&p=' + encodeURIComponent(p) + '&a=' + a + (rec ? '&rec=' + encodeURIComponent(rec) : ''); try { if (navigator.sendBeacon) navigator.sendBeacon(q); else fetch(q, { method: 'POST', keepalive: true }); } catch (e) {} }; })();
   var R = {
     oura: { name: 'Oura Ring 5', url: '{{BUY:oura-ring-5}}', paid: true, shop: 'Check current price on Amazon',
-      facts: 'Works with iPhone and Android. A paid membership (monthly or yearly) is needed for full features; without it you get three daily scores. Oura lists 6 to 9 days of battery, sizes 6 to 13 with a free sizing kit, and water resistance to 100 m.' },
+      facts: 'Works with iPhone and Android. A paid membership (monthly or yearly) is needed for full features; without it you get three daily scores. Oura lists 6 to 9 days of battery, sizes 6 to 13 (the sizing kit is free when you order the ring from ouraring.com), and water resistance to 100 m.' },
     rc3: { name: 'RingConn Gen 3', url: 'https://ringconn.com/products/ringconn-gen-3', paid: false, shop: 'See it at RingConn',
-      facts: 'No subscription. RingConn lists 10 to 14 days of battery (depending on vibration alerts), a charging case in the box, sizes 6 to 15 with a free sizing kit, and a 2.3 mm profile. RingConn says it is not a medical device.' },
+      facts: 'No subscription. RingConn lists 10 to 14 days of battery (depending on vibration alerts), a charging case in the box, sizes 6 to 15 (the sizing kit is free with a ring order on ringconn.com; a kit bought on its own carries a 10 USD non-refundable shipping fee), and a 2.3 mm profile. RingConn says it is not a medical device.' },
     uhp: { name: 'Ultrahuman Ring PRO', url: 'https://www.ultrahuman.com/blog/ring-pro-vs-ring-air-specs/', paid: false, shop: 'See Ultrahuman specs',
       facts: 'No subscription for core features (paid add-ons are optional). Ultrahuman lists up to 15 days of battery, sizes 5 to 14 and water resistance to 100 m, and says Ring PRO is the model it sells in the US.' },
     circ: { name: 'Circular Ring 2', url: 'https://shop.circular-ring.com/products/circular-ring-2', paid: false, shop: 'See it at Circular',
       facts: 'Has a single-lead ECG sensor plus PPG. No subscription required (some reports are optional premium features). Circular lists about 8 days in its power mode, a charging case and US sizes 6 to 14. It does not state an FDA clearance on its product page.' },
     gal: { name: 'Samsung Galaxy Ring', url: 'https://www.samsung.com/us/rings/galaxy-ring/', paid: false, shop: 'See it at Samsung',
-      facts: 'Android only; some features (such as Double Pinch and Find My Ring) work only with Galaxy phones. No fee. Samsung lists up to 7 days of battery, a charging case and a free sizing kit.' }
+      facts: 'Android only; some features (such as Double Pinch and Find My Ring) work only with Galaxy phones. No fee. Samsung lists up to 7 days of battery, a charging case, and a sizing kit free with a ring order on samsung.com (one per order; confirm your size within 14 days or the order is cancelled and refunded).' }
   };
   function card(k, label) {
     var r = R[k];
@@ -64,7 +64,7 @@
     if (nosub && second === 'oura') { second = 'uhp'; }
     if (first === second) second = first === 'rc3' ? 'uhp' : 'rc3';
     if (!nosub && first !== 'oura' && second !== 'oura' && pri === 'sleep') notes.push('Oura Ring 5 is the other one to compare if you are happy to pay its membership.');
-    notes.push('Order the free sizing kit before the ring: each maker uses its own sizes.');
+    notes.push('Choose the maker\'s sizing-kit option when you order: each maker uses its own sizes. Oura, RingConn, Samsung and Ultrahuman send the kit free with a ring order from their own store, and the ring ships after you confirm your size. Circular\'s kit costs 5 USD. A kit bought on its own or from another retailer may cost extra.');
     document.getElementById('srf-out').innerHTML = card(first, 'Best match') + card(second, 'Also consider') +
       '<ul style="margin:8px 0 0 18px">' + notes.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
     TK('done', 'ring-' + first);
