@@ -334,7 +334,7 @@ function affiliateUrl(p) {
 function buyButton(p, cls = 'btn') {
   // Unpaid manufacturer links (affiliate approval pending): no rel=sponsored, labelled as unpaid, tracked via data-m. See claude/unpaid-links.csv.
   if (p.unpaid) return `<a class="${cls}" href="${esc(p.url)}" rel="nofollow noopener" target="_blank" data-m="unpaid">See it at ${esc(p.merchant)} <small>(unpaid link)</small></a>`;
-  const label = p.merchant === 'Amazon' ? 'Check current price on Amazon' : `See it at ${esc(p.merchant)}`;
+  const label = p.merchant === 'Amazon' ? (/amazon\.[a-z.]+\/s\?/.test(p.url || '') ? 'See search results on Amazon' : 'Check current price on Amazon') : `See it at ${esc(p.merchant)}`;
   return `<a class="${cls}" href="${esc(affiliateUrl(p))}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
 }
 
