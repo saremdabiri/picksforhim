@@ -17,6 +17,8 @@ const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
 // We cannot verify popularity ("most popular") or that picks came from Amazon ratings, so these sentences are rewritten
 // at build time. "most popular" is also in AMZ_DATA so any new instance is scrubbed and reported by complianceCheck().
 const CLAIM_FIXES = [
+  [/\bSarem Dabiri\b/g, 'Sarem'], // public name is Sarem (owner's middle name; rule 12.48)
+  [/\bSarum\b/gi, 'Sarem'], // 'Sarum' was a typo (Dec 16); always publish Sarem
   [/We picked these from Amazon ratings, review counts and (?:what each listing says|availability), checked on the date shown on this page\./g, 'We picked these for what each product does and who it suits, using the details on each listing, checked on the date shown on this page.'],
   [/Ratings were checked on the date shown on this page and change over time\./g, 'Product details were checked on the date shown on this page and can change.'],
   [/What is the most popular stocking stuffer for teen boys in 2026\?/g, 'What is a good stocking stuffer for teen boys in 2026?'],
@@ -212,6 +214,11 @@ function scrubDeep(v) {
 }
 function scrubParsed(r) { const hadDesc = r.data && r.data.description; const data = scrubDeep(r.data); if (hadDesc && !String(data.description || '').trim()) data.description = (data.title ? String(data.title).replace(/\s*\(\d{4}\)\s*$/, '') + ': ' : '') + 'our picks, key specs and what to check before you buy.'; return { ...r, data, body: scrubText(r.body) }; }
 const COMPLIANCE_HITS = [];
+// Identity guard (owner, Dec 17, 2026): the build FAILS if the owner's first name, surname or the wrong spelling 'Sarum'
+// reaches any generated file (checked on the final output, after the Amazon tag rewrite). Public name is Sarem only.
+// Never weaken or remove this check.
+const IDENTITY_LEAK = /\bamir\b|dabiri|\bsarum\b/i;
+const IDENTITY_HITS = [];
 function complianceCheck(rel, content) {
   if (!/\.(html|xml|json)$/.test(rel)) return;
   const text = String(content).replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
@@ -299,6 +306,8 @@ function write(rel, content) {
     content = content.replace(/<p class="disclosure-note"><strong>Heads up:<\/strong> this post contains affiliate links\.[\s\S]*?<\/p>/, '<p class="disclosure-note"><strong>Heads up:</strong> this guide has no affiliate links right now. Product links go to the makers\' own sites, and we earn nothing from them. <a href="/affiliate-disclosure/">How we make money</a>.</p>');
   }
   if (rel.endsWith('.html')) content = rewriteHtml(content);
+  const idm = String(content).match(IDENTITY_LEAK);
+  if (idm) IDENTITY_HITS.push(rel + ': ...' + String(content).slice(Math.max(0, idm.index - 40), idm.index + 20).replace(/\s+/g, ' ') + '...');
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, content);
@@ -699,6 +708,7 @@ console.log(`Built ${posts.length} posts, ${config.pillars.length} categories, $
 if (warnings.length) console.log(`Note: ${warnings.length} product(s) need verification`);
 write('compliance-report.txt', COMPLIANCE_HITS.length ? COMPLIANCE_HITS.join('\n') + '\n' : 'OK: 0 Amazon rating, review, bestseller or availability phrases in generated files\n');
 if (COMPLIANCE_HITS.length) console.log('Amazon compliance: ' + COMPLIANCE_HITS.length + ' file(s) flagged, see dist/compliance-report.txt');
+if (IDENTITY_HITS.length) errors.push('Identity guard: ' + IDENTITY_HITS.length + ' generated file(s) contain the owner\'s first name, surname or "Sarum" (public name is Sarem only): ' + IDENTITY_HITS.slice(0, 5).join(' | '));
 if (COMPLIANCE_STRICT && COMPLIANCE_HITS.length) errors.push('Amazon compliance: ' + COMPLIANCE_HITS.length + ' generated file(s) still contain Amazon ratings, reviews, bestseller or availability wording (see compliance-report.txt)');
 if (errors.length) {
   console.error('\nBUILD ERRORS:\n- ' + errors.join('\n- '));
