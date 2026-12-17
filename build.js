@@ -484,7 +484,7 @@ function card(post) {
   <a class="card-link" href="/${post.slug}/">
     <img src="${heroUrl(post)}" alt="" width="1200" height="630" loading="lazy">
     <div class="card-body">
-      <span class="eyebrow">${esc(pillar?.name || '')}</span>
+      <span class="eyebrow">${esc((CAT_OF[post.slug] || pillar)?.name || '')}</span>
       <h3>${esc(post.title)}</h3>
       <p>${esc(post.description)}</p>
     </div>
@@ -574,7 +574,7 @@ for (const post of posts) {
   const body = `<article class="post wrap-narrow">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${(CAT_OF[post.slug] || pillar).slug}/">${esc((CAT_OF[post.slug] || pillar).name)}</a></nav>
   <h1>${esc(post.title)}</h1>
-  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem</a></p>
+  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc((CAT_OF[post.slug] || pillar).name)} · By <a href="/about/">Sarem</a></p>
   ${disclosureTop}
   <img class="hero" src="${heroUrl(post)}" alt="${esc(post.heroAlt || post.title)}" width="1200" height="630">
   <div class="prose">${tidyTables(markdown(post.intro), post.slug)}</div>
