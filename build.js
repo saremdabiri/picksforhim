@@ -19,7 +19,7 @@ const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
 const CLAIM_FIXES = [
   [/\bSarem Dabiri\b/g, 'Sarem'], // public name is Sarem (owner's middle name; rule 12.48)
   [/\bSarum\b/gi, 'Sarem'], // 'Sarum' was a typo (Dec 16); always publish Sarem
-  [/We picked these from Amazon ratings, review counts and (?:what each listing says|availability), checked on the date shown on this page\./g, 'We picked these for what each product does and who it suits, using the details on each listing, checked on the date shown on this page.'],
+  [/We picked these from Amazon ratings, review counts and (?:what each listing says|availability), checked on the date shown on this page\./g, 'We picked these for what each product does and who it suits, using the details each maker and retailer published when the picks were chosen.'],
   [/Ratings were checked on the date shown on this page and change over time\./g, 'Product details were checked on the date shown on this page and can change.'],
   [/What is the most popular stocking stuffer for teen boys in 2026\?/g, 'What is a good stocking stuffer for teen boys in 2026?'],
   [/The LEGO Star Wars Gingerbread AT-AT and the Nintendo Switch 2 Pro Controller each show 30,000\+ bought in the past month on Amazon, and the Carhartt A18 beanie shows 20,000\+\./g, 'The LEGO Star Wars Gingerbread AT-AT, a Nintendo Switch 2 Pro Controller and a Carhartt A18 beanie are all easy picks that fit in a stocking.'],
