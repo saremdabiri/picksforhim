@@ -131,4 +131,4 @@ Sunlight reflecting off water creates glare that hides what is under the surface
 
 Probably. Every state sets its own rules, according to [Take Me Fishing](https://www.takemefishing.org/get-a-fishing-license/), and most start requiring a license at age 15 or 16. Some states offer free or reduced-fee licenses, so check his state wildlife agency before the season starts.
 
-More ideas in our [gifts for outdoorsman](/gifts-for-outdoorsman/), [hunting gifts for men](/gifts-for-hunters/) and [Christmas gifts for dad](/christmas-gifts-for-dad/) guides. Fishing offshore? See our [offshore fishing tech gifts](/offshore-fishing-tech-gifts/) for LiveScope, chartplotters and electric reels.
+More ideas in our [gifts for outdoorsman](/gifts-for-outdoorsman/), [hunting gifts for men](/gifts-for-hunters/) and [Christmas gifts for dad](/christmas-gifts-for-dad/) guides. Fishing offshore? See our [offshore fishing tech gifts](/offshore-fishing-tech-gifts/) for LiveScope, chartplotters and electric reels. Heading out on the ice? See [which portable power stations keep working in the cold](/portable-power-station-for-ice-fishing/).
