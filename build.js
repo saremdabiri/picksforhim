@@ -273,7 +273,7 @@ function promoBox(id) {
   return `<aside class="promo-box" aria-label="${esc(pr.title)}"><p class="eyebrow">Brand codes</p><h2>${esc(pr.title)}</h2><ul>${rows}</ul><p class="promo-terms">${esc(pr.terms)} ${esc(pr.endText || '')}</p><p class="promo-cta"><a class="btn btn-small" href="${esc(pr.url)}" rel="sponsored nofollow noopener" target="_blank">${esc(pr.cta)}</a></p><p class="promo-note">Codes from ${esc(pr.merchant)}; we earn a commission if you buy through these links.</p></aside>`;
 }
 const pillarBySlug = Object.fromEntries(config.pillars.map((p) => [p.slug, p]));
-// Consolidation (Dec 4, 2026, approved by Sarum): retired slugs -> target path. Built as instant meta-refresh redirect stubs
+// Consolidation (Dec 4, 2026, approved by Sarem): retired slugs -> target path. Built as instant meta-refresh redirect stubs
 // (GitHub Pages can't send HTTP 301s; Google treats an instant meta refresh as a permanent redirect). Links to them are rewritten.
 const redirectsFile = path.join(ROOT, 'data/redirects.json');
 const REDIRECTS = fs.existsSync(redirectsFile) ? JSON.parse(fs.readFileSync(redirectsFile, 'utf8')) : {};
@@ -540,7 +540,7 @@ for (const post of posts) {
   const jsonLd = [{
     '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: post.description,
     datePublished: `${post.date}T12:00:00+00:00`, dateModified: `${post.updated || post.date}T12:00:00+00:00`, image: `${SITE}${heroUrl(post)}`,
-    author: { '@type': 'Person', name: 'Sarum', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: config.siteName },
+    author: { '@type': 'Person', name: 'Sarem', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: config.siteName },
     mainEntityOfPage: `${SITE}/${post.slug}/`,
   }];
   jsonLd.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: pillar.name, item: `${SITE}/category/${pillar.slug}/` }, { '@type': 'ListItem', position: 3, name: post.title, item: `${SITE}/${post.slug}/` } ] });
@@ -553,7 +553,7 @@ for (const post of posts) {
   const body = `<article class="post wrap-narrow">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${pillar.slug}/">${esc(pillar.name)}</a></nav>
   <h1>${esc(post.title)}</h1>
-  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarum</a></p>
+  <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem</a></p>
   ${disclosureTop}
   <img class="hero" src="${heroUrl(post)}" alt="${esc(post.heroAlt || post.title)}" width="1200" height="630">
   <div class="prose">${tidyTables(markdown(post.intro), post.slug)}</div>
