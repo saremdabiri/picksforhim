@@ -1,6 +1,6 @@
 ---
 {
- "title": "GTA 6 Storage: PS5 SSD or Xbox Expansion Card for 212 GB",
+ "title": "GTA 6 Storage: PS5 SSD or Xbox Expansion Card for Up to 212 GB",
  "slug": "gta-6-storage-upgrade",
  "pillar": "tech",
  "date": "2026-12-17",
@@ -27,7 +27,7 @@
   {
    "title": "Xbox Series X|S: Seagate Storage Expansion Card",
    "product": "seagate-xbox-storage-expansion-card",
-   "text": "The card that plugs into the storage expansion port on the back of an Xbox Series X or Series S. Seagate and Xbox say it matches the performance of the console's internal SSD, so Series X|S games run directly from it. Seagate currently lists 1 TB, 2 TB and 4 TB versions (an earlier 512 GB card also exists) with a 3-year limited warranty.\n\n**Best for:** a 512 GB Series S owner: that console fills up fast once a 212 GB game is installed."
+   "text": "The card that plugs into the storage expansion port on the back of an Xbox Series X or Series S. Seagate and Xbox say it matches the performance of the console's internal SSD, so Series X|S games run directly from it. Seagate currently lists 1 TB, 2 TB and 4 TB versions (an earlier 512 GB card also exists) with a 3-year limited warranty.\n\n**Best for:** a 512 GB Series S owner: that console fills up fast once a game that needs up to 212 GB is installed."
   },
   {
    "title": "Xbox Series X|S: WD_BLACK C50 Storage Expansion Card",
@@ -55,7 +55,7 @@
  ],
  "pinTag": "GTA 6 Storage",
  "pinHeadlines": [
-  "GTA 6 Needs 212 GB",
+  "GTA 6 Needs Up to 212 GB",
   "PS5 SSD for GTA 6",
   "Xbox Storage for GTA 6"
  ],
