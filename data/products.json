@@ -3719,5 +3719,33 @@
     "linkType": "search",
     "verified": true,
     "lastVerified": "2026-12-17"
+  },
+  {
+    "id": "lego-marvel-doctor-doom-bust-76345",
+    "name": "LEGO Marvel Doctor Doom Bust 76345",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "A 379-piece, 18+ display bust of Doctor Doom from Avengers: Doomsday with a minifigure and nameplate pedestal (LEGO specs).",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=lego+76345+doctor+doom+bust",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=lego+76345+doctor+doom+bust"
+  },
+  {
+    "id": "lego-marvel-new-avengers-tower-76352",
+    "name": "LEGO Marvel Avengers: Doomsday New Avengers Tower 76352",
+    "pillar": "home",
+    "merchant": "Amazon",
+    "description": "A 954-piece, four-level Avengers: Doomsday tower with 6 minifigures (LEGO specs).",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=lego+76352+new+avengers+tower",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=lego+76352+new+avengers+tower"
   }
 ]
