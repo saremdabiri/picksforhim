@@ -1,6 +1,265 @@
 {
+  "categories": [
+  {
+    "slug": "tech-gadgets",
+    "name": "Tech & Gadgets",
+    "title": "Men's Tech and Gadgets: Comparisons and Buying Guides",
+    "description": "Our guides to men's tech: headphones, wearables, smart rings, laser engravers, fishing electronics and portable power, compared on the maker's own specs.",
+    "intro": "Start here if you're buying a gadget and want to know which one fits, what it costs to run and where the catch is. Each guide compares a short list of products on the maker's published specs (battery, compatibility, subscriptions, size) and says who each one is not for.",
+    "sections": [
+      {
+        "id": "compare",
+        "heading": "Everyday tech, compared",
+        "intro": "Phones, audio and wearables people use every day.",
+        "links": [
+          [
+            "tech-gifts-for-men"
+          ],
+          [
+            "best-headphones-for-men"
+          ],
+          [
+            "wearable-tech-gifts-for-men"
+          ]
+        ],
+        "extra": [
+          {
+            "url": "/smart-ring-finder/",
+            "title": "Smart ring finder",
+            "note": "Answer three questions and get a ring match, including no-subscription options."
+          }
+        ]
+      },
+      {
+        "id": "maker",
+        "heading": "Hobby, maker and off-grid tech",
+        "intro": "Bigger-ticket gear where the specs decide whether it works for the job.",
+        "links": [
+          [
+            "best-enclosed-laser-engraver-for-beginners"
+          ],
+          [
+            "offshore-fishing-tech-gifts"
+          ],
+          [
+            "portable-power-station-for-ice-fishing"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "smart-home",
+    "name": "Smart Home, Garage & Security",
+    "title": "Smart Home, Garage and Home Security Guides",
+    "description": "Smart home devices compared by platform (Alexa, Google Home, Apple Home, Matter), plus bird feeder cameras, garage gear and home safes.",
+    "intro": "Smart home gear only works if it works with what's already in the house. These guides check platform compatibility (Alexa, Google Home, Apple Home, Matter) and ongoing subscription costs on each maker's own pages, then cover the garage and home security side.",
+    "sections": [
+      {
+        "id": "smart-home",
+        "heading": "Smart home devices",
+        "intro": "Compatibility first, then features.",
+        "links": [
+          [
+            "smart-home-gifts-for-men"
+          ],
+          [
+            "smart-bird-feeder-no-subscription"
+          ]
+        ]
+      },
+      {
+        "id": "garage",
+        "heading": "Garage, car and workshop",
+        "intro": "Tools and gear for the garage and the car.",
+        "links": [
+          [
+            "garage-gifts-for-men"
+          ]
+        ]
+      },
+      {
+        "id": "security",
+        "heading": "Home security",
+        "links": [
+          [
+            "best-gun-safes-for-home"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gaming",
+    "name": "Gaming & Collectibles",
+    "title": "Gaming Gear and Collectibles: Guides for Players and Fans",
+    "description": "Gaming accessories, LEGO sets for adults, and Star Wars and Harry Potter collectibles, with notes on who each pick suits.",
+    "intro": "Gear for people who play and people who collect. The gaming guide covers consoles and accessories; the other three cover display-worthy sets and fan collectibles for adults.",
+    "sections": [
+      {
+        "id": "gaming",
+        "heading": "Gaming gear",
+        "links": [
+          [
+            "christmas-gifts-for-husband-gamer"
+          ]
+        ]
+      },
+      {
+        "id": "collectibles",
+        "heading": "Building sets and collectibles",
+        "links": [
+          [
+            "lego-sets-for-adults"
+          ],
+          [
+            "gifts-for-star-wars-fans"
+          ],
+          [
+            "harry-potter-gifts-for-adults"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "outdoor-gear",
+    "name": "Outdoors, Fishing & Hunting",
+    "title": "Outdoor Gear Guides: Fishing, Hunting, Camping and Golf",
+    "description": "Fishing gear and electronics, ice-fishing power, hunting and duck-hunting gear, camping, golf, fitness and travel guides.",
+    "intro": "Guides for time outside, grouped by activity. Fishing and hunting gear is chosen for the conditions it has to handle (cold, water, weight), and the electronics guides use the maker's own specs for battery, range and cold-weather limits.",
+    "sections": [
+      {
+        "id": "fishing",
+        "heading": "Fishing",
+        "links": [
+          [
+            "fishing-gifts-for-men"
+          ],
+          [
+            "offshore-fishing-tech-gifts"
+          ],
+          [
+            "portable-power-station-for-ice-fishing"
+          ]
+        ]
+      },
+      {
+        "id": "hunting",
+        "heading": "Hunting",
+        "links": [
+          [
+            "gifts-for-hunters"
+          ],
+          [
+            "gifts-for-duck-hunters"
+          ]
+        ]
+      },
+      {
+        "id": "camping",
+        "heading": "Camping, grilling and the outdoors",
+        "links": [
+          [
+            "gifts-for-outdoorsman"
+          ],
+          [
+            "gifts-for-men-who-like-to-grill"
+          ]
+        ]
+      },
+      {
+        "id": "sport",
+        "heading": "Golf, fitness and travel",
+        "links": [
+          [
+            "golf-gifts-for-men"
+          ],
+          [
+            "fitness-gifts-for-men"
+          ],
+          [
+            "gifts-for-men-who-like-to-travel"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "grooming-style",
+    "name": "Grooming & Style",
+    "title": "Men's Grooming and Style: Shavers, Cologne, Watches and Leather",
+    "description": "Electric shavers compared, cologne, watches and leather goods for men, with who each pick suits and what to check first.",
+    "intro": "Things he uses every morning and wears every day. The shaver guide compares head systems, cleaning stations and running costs from the makers' specs; the others cover cologne, watches and leather goods.",
+    "sections": [
+      {
+        "id": "grooming",
+        "heading": "Grooming",
+        "links": [
+          [
+            "best-luxury-electric-shavers-for-men"
+          ],
+          [
+            "best-cologne-for-men"
+          ]
+        ]
+      },
+      {
+        "id": "style",
+        "heading": "Watches and leather",
+        "links": [
+          [
+            "luxury-watches-for-men-gift-guide"
+          ],
+          [
+            "leather-gifts-for-men"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "food-drink",
+    "name": "Food & Drink",
+    "title": "Food and Drink Gear for Men: Grilling, Coffee, Whiskey and Wine",
+    "description": "Guides to grilling, cooking, coffee, whiskey, wine and cocktail gear, from thermometers and grinders to glassware.",
+    "intro": "Gear for the kitchen, the grill and the bar cart. Each guide explains what the gear does and who it's for; nothing here requires buying alcohol (the drinks guides focus on glassware and tools).",
+    "sections": [
+      {
+        "id": "cooking",
+        "heading": "Grilling and cooking",
+        "links": [
+          [
+            "gifts-for-men-who-like-to-grill"
+          ],
+          [
+            "gifts-for-men-who-like-to-cook"
+          ],
+          [
+            "coffee-gifts-for-men"
+          ]
+        ]
+      },
+      {
+        "id": "bar",
+        "heading": "Whiskey, wine and cocktails",
+        "links": [
+          [
+            "whiskey-gifts-for-men"
+          ],
+          [
+            "wine-gifts-for-him"
+          ],
+          [
+            "cocktail-gifts-for-him"
+          ]
+        ]
+      }
+    ]
+  }
+],
   "homeShelvesTitle": "Picks worth a look",
-  "homeShelves": [{"title":"Interesting finds","intro":"Clever gear that solves a real problem, picked from maker specs.","items":[{"product":"meater-plus","note":"Wireless smart thermometer for grill, smoker and oven; no probe wire through the lid."},{"product":"ember-mug-2","note":"Heated smart mug that holds coffee at the temperature you set in an app."},{"product":"garmin-inreach-mini-3-plus","note":"Compact satellite communicator with two-way messaging and SOS beyond cell range."}]},{"title":"Tech and gaming","intro":"Headsets, consoles and wearables worth comparing.","items":[{"product":"meta-quest-3s","note":"All-in-one VR and mixed-reality headset; no PC or console needed."},{"product":"nintendo-switch-2","note":"Nintendo's console with a larger 1080p screen; play on the TV or handheld."},{"product":"oura-ring-5","note":"Smart ring for sleep, activity and readiness tracking. A paid membership is needed for full features."}]},{"title":"Everyday upgrades","intro":"Things you carry or use every day, done better.","items":[{"product":"anker-maggo-power-bank-10k","note":"Magnetic Qi2 power bank that snaps onto an iPhone, with a fold-out stand and display."},{"product":"braun-series-9-pro-plus","note":"Braun's flagship foil shaver with a 6-in-1 cleaning center; wet or dry."},{"product":"apple-airtag-4-pack","note":"Find My trackers for keys, wallet, luggage and a gear bag."}]},{"title":"Premium, built to last","intro":"Bigger purchases where quality is worth paying for.","items":[{"product":"garmin-forerunner-970","note":"Garmin's premium training watch with an AMOLED screen and maps."},{"product":"breville-barista-express","note":"Espresso machine with a built-in conical burr grinder and steam wand."},{"product":"sonos-ace","note":"Over-ear headphones with active noise cancelling, spatial audio and TV audio swap."}]},{"title":"Digital: read and listen","intro":"No shipping needed. You can buy these for yourself or give them as a gift.","items":[{"product":"audible-gift-membership","note":"An Audible membership in 1-, 3-, 6- and 12-month plans."},{"product":"kindle-unlimited-gift","note":"Amazon's ebook subscription in 6-, 12- and 24-month plans."},{"product":"kindle-paperwhite-16gb","note":"Kindle Paperwhite with a 7-inch glare-free display and weeks of battery life."}]},{"title":"Winter gear","intro":"For cold mornings and evenings outside.","items":[{"product":"unihand-rechargeable-hand-warmers-2-pack","note":"Two rechargeable pocket hand warmers that snap together into one."},{"product":"carhartt-a18-beanie","note":"Carhartt's classic rib-knit watch cap."},{"product":"solo-stove-bonfire-stand","note":"Stainless steel, low-smoke wood-burning fire pit with stand."}]}],
+  "homeShelves": [{"title":"Interesting finds","intro":"Clever gear that solves a real problem, picked from maker specs.","items":[{"product":"meater-plus","note":"Wireless smart thermometer for grill, smoker and oven; no probe wire through the lid."},{"product":"ember-mug-2","note":"Heated smart mug that holds coffee at the temperature you set in an app."},{"product":"garmin-inreach-mini-3-plus","note":"Compact satellite communicator with two-way messaging and SOS beyond cell range."}]},{"title":"Tech and gaming","category":"tech-gadgets","intro":"Headsets, consoles and wearables worth comparing.","items":[{"product":"meta-quest-3s","note":"All-in-one VR and mixed-reality headset; no PC or console needed."},{"product":"nintendo-switch-2","note":"Nintendo's console with a larger 1080p screen; play on the TV or handheld."},{"product":"oura-ring-5","note":"Smart ring for sleep, activity and readiness tracking. A paid membership is needed for full features."}]},{"title":"Everyday upgrades","intro":"Things you carry or use every day, done better.","items":[{"product":"anker-maggo-power-bank-10k","note":"Magnetic Qi2 power bank that snaps onto an iPhone, with a fold-out stand and display."},{"product":"braun-series-9-pro-plus","note":"Braun's flagship foil shaver with a 6-in-1 cleaning center; wet or dry."},{"product":"apple-airtag-4-pack","note":"Find My trackers for keys, wallet, luggage and a gear bag."}]},{"title":"Premium, built to last","intro":"Bigger purchases where quality is worth paying for.","items":[{"product":"garmin-forerunner-970","note":"Garmin's premium training watch with an AMOLED screen and maps."},{"product":"breville-barista-express","note":"Espresso machine with a built-in conical burr grinder and steam wand."},{"product":"sonos-ace","note":"Over-ear headphones with active noise cancelling, spatial audio and TV audio swap."}]},{"title":"Digital: read and listen","intro":"No shipping needed. You can buy these for yourself or give them as a gift.","items":[{"product":"audible-gift-membership","note":"An Audible membership in 1-, 3-, 6- and 12-month plans."},{"product":"kindle-unlimited-gift","note":"Amazon's ebook subscription in 6-, 12- and 24-month plans."},{"product":"kindle-paperwhite-16gb","note":"Kindle Paperwhite with a 7-inch glare-free display and weeks of battery life."}]},{"title":"Winter gear","category":"outdoor-gear","intro":"For cold mornings and evenings outside.","items":[{"product":"unihand-rechargeable-hand-warmers-2-pack","note":"Two rechargeable pocket hand warmers that snap together into one."},{"product":"carhartt-a18-beanie","note":"Carhartt's classic rib-knit watch cap."},{"product":"solo-stove-bonfire-stand","note":"Stainless steel, low-smoke wood-burning fire pit with stand."}]}],
   "titleOverrides": {
     "best-gifts-for-men-in-their-50s": "Christmas Gifts for Men Over 50 (2026): 8 Picks Worth Keeping",
     "christmas-gifts-for-boyfriend": "Christmas Gifts for Boyfriend 2026: 8 Gifts He'll Actually Use",
@@ -258,35 +517,35 @@
     }
   ],
   "navLinks": [
-    {
-      "label": "Tech & Gadgets",
-      "url": "/category/gift-guides/#tech"
-    },
-    {
-      "label": "Smart Home",
-      "url": "/category/gift-guides/#smart-home"
-    },
-    {
-      "label": "Automotive",
-      "url": "/category/gift-guides/#automotive"
-    },
-    {
-      "label": "Gaming",
-      "url": "/category/gift-guides/#gaming"
-    },
-    {
-      "label": "Outdoors",
-      "url": "/category/gift-guides/#outdoors"
-    },
-    {
-      "label": "Grooming & Style",
-      "url": "/category/gift-guides/#grooming-style"
-    },
-    {
-      "label": "Gifts",
-      "url": "/category/gift-guides/#partner"
-    }
-  ],
+  {
+    "label": "Tech & Gadgets",
+    "url": "/category/tech-gadgets/"
+  },
+  {
+    "label": "Smart Home",
+    "url": "/category/smart-home/"
+  },
+  {
+    "label": "Garage & Car",
+    "url": "/category/smart-home/#garage"
+  },
+  {
+    "label": "Gaming",
+    "url": "/category/gaming/"
+  },
+  {
+    "label": "Outdoors",
+    "url": "/category/outdoor-gear/"
+  },
+  {
+    "label": "Grooming & Style",
+    "url": "/category/grooming-style/"
+  },
+  {
+    "label": "Gifts",
+    "url": "/category/gift-guides/"
+  }
+],
   "browse": {
     "pillar": "gift-guides",
     "intro": "Shop by category first, or start with the person you're buying for. The line under each link says what that guide covers.",
@@ -620,30 +879,34 @@
   },
   "shopTitle": "Shop by category",
   "shopCategories": [
-    {
-      "label": "Tech & Gadgets",
-      "url": "/category/gift-guides/#tech"
-    },
-    {
-      "label": "Smart Home",
-      "url": "/category/gift-guides/#smart-home"
-    },
-    {
-      "label": "Automotive",
-      "url": "/category/gift-guides/#automotive"
-    },
-    {
-      "label": "Gaming",
-      "url": "/category/gift-guides/#gaming"
-    },
-    {
-      "label": "Outdoors",
-      "url": "/category/gift-guides/#outdoors"
-    },
-    {
-      "label": "Grooming & Style",
-      "url": "/category/gift-guides/#grooming-style"
-    }
-  ],
+  {
+    "label": "Tech & Gadgets",
+    "url": "/category/tech-gadgets/"
+  },
+  {
+    "label": "Smart Home",
+    "url": "/category/smart-home/"
+  },
+  {
+    "label": "Garage & Car",
+    "url": "/category/smart-home/#garage"
+  },
+  {
+    "label": "Gaming",
+    "url": "/category/gaming/"
+  },
+  {
+    "label": "Outdoors",
+    "url": "/category/outdoor-gear/"
+  },
+  {
+    "label": "Grooming & Style",
+    "url": "/category/grooming-style/"
+  },
+  {
+    "label": "Food & Drink",
+    "url": "/category/food-drink/"
+  }
+],
   "popularTitle": "Start here"
 }
