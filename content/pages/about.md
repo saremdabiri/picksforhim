@@ -5,7 +5,7 @@
 
 ## Who's behind {{siteName}}
 
-{{siteName}} is run by Sarum. Sarum also runs [Fur & Nest](https://thefurandnest.com/about/), a home-and-gear site for people who live with dogs and cats, and the sister site [Picks for Her](https://picksforher.com/). At home he shares the house with a Belgian Malinois, a German Shepherd and three cats, which is why Fur & Nest exists. On {{siteName}}, Sarum sets the rules below for how every guide is put together and what is allowed on the site.
+{{siteName}} is run by Sarem. Sarem also runs [Fur & Nest](https://thefurandnest.com/about/), a home-and-gear site for people who live with dogs and cats, and the sister site [Picks for Her](https://picksforher.com/). At home he shares the house with a Belgian Malinois, a German Shepherd and three cats, which is why Fur & Nest exists. On {{siteName}}, Sarem sets the rules below for how every guide is put together and what is allowed on the site.
 
 ## How picks are chosen: research, not product testing
 
