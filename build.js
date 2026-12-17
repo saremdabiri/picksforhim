@@ -513,6 +513,18 @@ const browseGroups = (config.browse?.groups || []).map((g) => ({ ...g, links: g.
 { const inBrowse = new Set(browseGroups.flatMap((g) => g.links.map(([s]) => s))); if (browseGroups.length) for (const po of posts) if (!inBrowse.has(po.slug)) warnings.push(`browse: "${po.slug}" is not in any browse group`); }
 const browseHtml = browseGroups.length ? `<section class="browse"><p class="lede">${esc(config.browse.intro || '')}</p><nav class="browse-jump" aria-label="Jump to a section">${browseGroups.map((g) => `<a href="#${g.id}">${esc(g.short || g.heading)}</a>`).join('')}<a href="#all-guides">All guides</a></nav>${browseGroups.map((g) => `<div class="browse-group" id="${g.id}"><h2>${esc(g.heading)}</h2><ul>${g.links.map(([slug, label]) => `<li><a href="/${slug}/">${esc(label)}</a><span>${esc(posts.find((x) => x.slug === slug).description || '')}</span></li>`).join('')}</ul></div>`).join('')}</section>` : '';
 const BROWSE_CSS = '<style>.browse{margin:8px 0 40px}.browse-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}.browse-jump a{border:1px solid currentColor;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.95rem;line-height:1.3}.browse-group{scroll-margin-top:24px;margin-top:32px}.browse-group h2{margin:0 0 10px}.browse-group ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.browse-group li a{font-weight:600}.browse-group li span{display:block;font-size:.9rem;opacity:.75;margin-top:2px}</style>';
+// Evergreen shopping categories (owner, Dec 17, 2026). site.config.json "categories" = [{ slug, name, title, description, intro,
+// sections: [{ id, heading, intro, links: [[postSlug]], extra: [{ url, title, note }] }] }]. Each renders an indexable page at
+// /category/<slug>/ (in the sitemap). Article URLs never change. The build fails on an unknown guide, a slug that collides with an
+// old pillar URL, or a category with fewer than 3 distinct guides (no empty or near-empty categories).
+const CATS = (config.categories || []).map((c) => ({ ...c, sections: (c.sections || []).map((s) => ({ ...s, links: (s.links || []).filter(([slug]) => { const ok = posts.some((x) => x.slug === slug); if (!ok) errors.push(`categories: "${slug}" in ${c.slug} is not a live guide`); return ok; }) })) }));
+const CAT_BY = Object.fromEntries(CATS.map((c) => [c.slug, c]));
+for (const c of CATS) {
+  const n = new Set(c.sections.flatMap((s) => s.links.map(([x]) => x))).size;
+  if (n < 3) errors.push(`categories: ${c.slug} has only ${n} guide(s); minimum is 3`);
+  if (pillarBySlug[c.slug]) errors.push(`categories: ${c.slug} collides with an existing pillar URL`);
+}
+const CAT_OF = {}; for (const c of CATS) for (const s of c.sections) for (const [slug] of s.links) if (!CAT_OF[slug]) CAT_OF[slug] = c;
 const hubBrowse = browseGroups.length ? `<section class="browse-hub prose"><h2 id="browse-by">Narrow it down: guides by person, hobby and occasion</h2><p>Each of these guides is written for one kind of reader. If you know who you're shopping for or what they're into, start there:</p>${browseGroups.map((g) => `<p><strong>${esc(g.heading)}:</strong> ${g.links.filter(([s]) => s !== config.checklistHub?.slug).map(([slug, label]) => `<a href="/${slug}/">${esc(label)}</a>`).join(' · ')}</p>`).join('')}<p><a href="/category/${BROWSE_PILLAR}/">See every guide, sorted by person, hobby and occasion →</a></p></section>` : '';
 // Post pages
 for (const post of posts) {
@@ -552,7 +564,7 @@ for (const post of posts) {
     author: { '@type': 'Person', name: 'Sarem', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: config.siteName },
     mainEntityOfPage: `${SITE}/${post.slug}/`,
   }];
-  jsonLd.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: pillar.name, item: `${SITE}/category/${pillar.slug}/` }, { '@type': 'ListItem', position: 3, name: post.title, item: `${SITE}/${post.slug}/` } ] });
+  jsonLd.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: (CAT_OF[post.slug] || pillar).name, item: `${SITE}/category/${(CAT_OF[post.slug] || pillar).slug}/` }, { '@type': 'ListItem', position: 3, name: post.title, item: `${SITE}/${post.slug}/` } ] });
   if (items.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: post.listHeading || post.title, itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: productById[it.product].name, url: `${SITE}/${post.slug}/#pick-${i + 1}` })) });
   if ((post.faq || []).length) jsonLd.push({
     '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -560,7 +572,7 @@ for (const post of posts) {
   });
 
   const body = `<article class="post wrap-narrow">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${pillar.slug}/">${esc(pillar.name)}</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${(CAT_OF[post.slug] || pillar).slug}/">${esc((CAT_OF[post.slug] || pillar).name)}</a></nav>
   <h1>${esc(post.title)}</h1>
   <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc(pillar.name)} · By <a href="/about/">Sarem</a></p>
   ${disclosureTop}
@@ -590,9 +602,9 @@ for (const post of posts) {
   const shelvesHtml = (config.homeShelves || []).map((s) => {
     const ps = (s.items || []).map((it) => (typeof it === 'string' ? { product: it } : it)).map((it) => ({ p: productById[it.product], it })).filter((x) => x.p && !x.p.unpaid);
     if (!ps.length) return '';
-    return `<section class="quick-picks home-shelf" aria-label="${esc(s.title)}"><h2>${esc(s.title)}</h2>${s.intro ? `<p class="shelf-intro">${esc(s.intro)}</p>` : ''}<ol>${ps.map(({ p, it }) => { const g = it.guide || shelfGuide(p.id); return `<li><div><strong>${esc(p.name)}</strong><span>${esc(it.note || p.description)}${g ? ` <a href="${g}">Read the guide</a>` : ''}</span></div>${buyButton(p, 'btn btn-small')}</li>`; }).join('')}</ol></section>`;
+    return `<section class="quick-picks home-shelf" aria-label="${esc(s.title)}"><h2>${esc(s.title)}</h2>${s.intro ? `<p class="shelf-intro">${esc(s.intro)}</p>` : ''}<ol>${ps.map(({ p, it }) => { const g = it.guide || shelfGuide(p.id); return `<li><div><strong>${esc(p.name)}</strong><span>${esc(it.note || p.description)}${g ? ` <a href="${g}">Read the guide</a>` : ''}</span></div>${buyButton(p, 'btn btn-small')}</li>`; }).join('')}</ol>${s.category ? (CAT_BY[s.category] ? `<p class="shelf-more"><a href="/category/${s.category}/">Shop all ${esc(CAT_BY[s.category].name)} →</a></p>` : (errors.push(`homeShelves: unknown category "${s.category}"`), '')) : ''}</section>`;
   }).join('');
-  const shelvesBlock = shelvesHtml ? `<style>.home-shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:0 24px}.home-shelves .quick-picks{margin:14px 0}.home-shelf .shelf-intro{margin:0 0 4px;color:var(--muted);font-size:.95rem}.home-shelf li{flex-direction:column;align-items:flex-start;gap:8px}</style><section aria-labelledby="shop-picks-h"><h2 class="section-title" id="shop-picks-h">${esc(config.homeShelvesTitle || 'Worth buying right now')}</h2><p class="disclosure-note"><strong>Heads up:</strong> the buttons below are affiliate links. If you buy through them we may earn a commission, at no extra cost to you. <a href="/affiliate-disclosure/">How we make money</a>.</p><div class="home-shelves">${shelvesHtml}</div></section>` : '';
+  const shelvesBlock = shelvesHtml ? `<style>.home-shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:0 24px}.home-shelves .quick-picks{margin:14px 0}.home-shelf .shelf-intro{margin:0 0 4px;color:var(--muted);font-size:.95rem}.home-shelf li{flex-direction:column;align-items:flex-start;gap:8px}.home-shelf li>*{max-width:100%}.home-shelf .btn{box-sizing:border-box;max-width:100%;white-space:normal}.shelf-more{margin:6px 0 0;font-weight:600}</style><section aria-labelledby="shop-picks-h"><h2 class="section-title" id="shop-picks-h">${esc(config.homeShelvesTitle || 'Worth buying right now')}</h2><p class="disclosure-note"><strong>Heads up:</strong> the buttons below are affiliate links. If you buy through them we may earn a commission, at no extra cost to you. <a href="/affiliate-disclosure/">How we make money</a>.</p><div class="home-shelves">${shelvesHtml}</div></section>` : '';
   const pillarsHtml = config.pillars.map((p) => {
     const n = posts.filter((x) => x.pillar === p.slug).length;
     return `<a class="pillar pillar-${p.slug}" href="/category/${p.slug}/"><strong>${esc(p.name)}</strong><span>${esc(p.blurb)}</span><em>${n ? n + (n === 1 ? ' guide' : ' guides') : 'New edit coming soon'}</em></a>`;
@@ -609,7 +621,7 @@ for (const post of posts) {
   ${checklistBox}
   <section><h2 class="section-title">Latest guides</h2><div class="grid grid-3">${posts.slice(0, 9).map(card).join('')}</div></section>
   ${printables.length ? `<section><h2 class="section-title">Our printables</h2><p class="lede" style="margin-bottom:18px">Planners, checklists and cards we designed for pet-loving homes. Instant download from our Etsy shop.</p><div class="grid grid-3">${printables.slice(0, 3).map(printableCard).join('')}</div><p style="margin-top:16px"><a href="/printables/">See all printables →</a></p></section>` : ''}
-  <section><h2 class="section-title">Browse by topic</h2><div class="pillars">${pillarsHtml}</div></section>
+  <section><h2 class="section-title">Browse by topic</h2><div class="pillars">${CATS.length ? CATS.map((c) => { const n = new Set(c.sections.flatMap((s) => s.links.map(([x]) => x))).size; return `<a class="pillar" href="/category/${c.slug}/"><strong>${esc(c.name)}</strong><span>${esc(c.description)}</span><em>${n} guides</em></a>`; }).join('') + (BROWSE_PILLAR && pillarBySlug[BROWSE_PILLAR] ? `<a class="pillar" href="/category/${BROWSE_PILLAR}/"><strong>${esc(pillarBySlug[BROWSE_PILLAR].name)}</strong><span>${esc(pillarBySlug[BROWSE_PILLAR].blurb)}</span><em>${posts.filter((x) => x.pillar === BROWSE_PILLAR).length} guides</em></a>` : '') : pillarsHtml}</div></section>
 </div>`;
   write('index.html', layout({ title: config.homeTitle || config.siteName, description: config.tagline, urlPath: '/', body }));
 }
@@ -623,6 +635,29 @@ for (const p of config.pillars) {
 </div></section>
 <div class="wrap">${p.slug === BROWSE_PILLAR ? browseHtml : ''}${list.length ? `${p.slug === BROWSE_PILLAR && browseHtml ? '<h2 class="section-title" id="all-guides">Every guide, newest first</h2>' : ''}<div class="grid grid-3">${list.map(card).join('')}</div>` : `<p class="empty">New guides for this topic are on the way. In the meantime, <a href="/">see the latest posts</a>.</p>`}</div>`;
   write(`category/${p.slug}/index.html`, layout({ title: p.name, description: p.blurb, urlPath: `/category/${p.slug}/`, body, extraHead: (NOINDEX_PILLARS.has(p.slug) ? '<meta name="robots" content="noindex, follow">' : '') + (p.slug === BROWSE_PILLAR && browseHtml ? BROWSE_CSS : '') }));
+}
+
+// Evergreen category pages (see CATS above): intro, jump links, a card grid per section, links to the other categories.
+const CAT_CSS = '<style>.cat-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}.cat-jump{justify-content:center}.cat-jump a{color:inherit;border:1px solid currentColor;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.95rem;opacity:.9}.cat-jump a:hover{opacity:1}.cat-sec{margin:32px 0}.cat-sec>p{max-width:62ch}.cat-sec .grid{margin-top:14px}.cat-list{list-style:none;padding:0;margin:14px 0 0}.cat-list li{padding:12px 0;border-bottom:1px solid var(--line,#e5ddd2)}.cat-list li span{display:block;color:var(--muted,#6b6259);font-size:.95rem;margin-top:2px}.cat-more{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 32px}.shelf-more{margin:4px 0 0}</style>';
+for (const c of CATS) {
+  const all = [];
+  const secs = c.sections.map((s) => {
+    const ps = s.links.map(([slug]) => posts.find((x) => x.slug === slug)); all.push(...ps);
+    return `<section class="cat-sec" id="${s.id}"><h2 class="section-title">${esc(s.heading)}</h2>${s.intro ? `<p>${esc(s.intro)}</p>` : ''}<div class="grid grid-3">${ps.map(card).join('')}</div>${(s.extra || []).length ? `<ul class="cat-list">${s.extra.map((e) => `<li><a href="${e.url}"><strong>${esc(e.title)}</strong></a><span>${esc(e.note || '')}</span></li>`).join('')}</ul>` : ''}</section>`;
+  }).join('');
+  const uniq = [...new Map(all.map((p) => [p.slug, p])).values()];
+  const body = `<section class="hero-band small"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+  <h1>${esc(c.name)}</h1><p class="lede">${esc(c.intro)}</p>
+  ${c.sections.length > 1 ? `<nav class="cat-jump" aria-label="Jump to a section">${c.sections.map((s) => `<a href="#${s.id}">${esc(s.heading)}</a>`).join('')}</nav>` : ''}
+</div></section>
+<div class="wrap">${secs}<section class="cat-sec"><h2 class="section-title">More categories</h2><div class="cat-more">${CATS.filter((x) => x.slug !== c.slug).map((x) => `<a class="popular-chip" href="/category/${x.slug}/">${esc(x.name)}</a>`).join('')}${BROWSE_PILLAR ? `<a class="popular-chip" href="/category/${BROWSE_PILLAR}/">Gift guides by person and occasion</a>` : ''}</div></section></div>`;
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.title || c.name, description: c.description, url: `${SITE}/category/${c.slug}/` },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: c.name, item: `${SITE}/category/${c.slug}/` }] },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: c.name, itemListElement: uniq.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: `${SITE}/${p.slug}/` })) },
+  ];
+  write(`category/${c.slug}/index.html`, layout({ title: c.title || c.name, description: c.description, urlPath: `/category/${c.slug}/`, body, extraHead: CAT_CSS + `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` }));
 }
 
 // Printables page (our own products on Etsy)
@@ -691,7 +726,7 @@ for (const [from, to] of Object.entries(REDIRECTS)) {
 }
 
 // Sitemap, RSS, robots
-const urls = ['/', ...(printables.length ? ['/printables/'] : []), ...config.pillars.filter((p) => !NOINDEX_PILLARS.has(p.slug)).map((p) => `/category/${p.slug}/`), ...posts.map((p) => `/${p.slug}/`), ...pages.map((p) => `/${p.slug}/`), '/holiday-gift-checklist/'];
+const urls = ['/', ...(printables.length ? ['/printables/'] : []), ...config.pillars.filter((p) => !NOINDEX_PILLARS.has(p.slug)).map((p) => `/category/${p.slug}/`), ...CATS.map((c) => `/category/${c.slug}/`), ...posts.map((p) => `/${p.slug}/`), ...pages.map((p) => `/${p.slug}/`), '/holiday-gift-checklist/'];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => { const po = posts.find((p) => `/${p.slug}/` === u); const lm = po ? (po.updated || po.date) : (u === '/' && posts[0] ? (posts[0].updated || posts[0].date) : ''); return `  <url><loc>${SITE}${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ''}</url>`; }).join('\n')}
