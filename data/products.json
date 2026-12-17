@@ -3747,5 +3747,61 @@
     "verified": true,
     "lastVerified": "2026-12-17",
     "searchUrl": "https://www.amazon.com/s?k=lego+76352+new+avengers+tower"
+  },
+  {
+    "id": "samsung-990-pro-heatsink-2tb",
+    "name": "Samsung 990 PRO with Heatsink 2TB PCIe 4.0 NVMe M.2 SSD (PS5 compatible)",
+    "pillar": "tech",
+    "merchant": "Amazon",
+    "description": "Samsung's PCIe 4.0 M.2 2280 SSD with a fitted heatsink; Samsung lists it as PS5 compatible, reads up to 7,450 MB/s.",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=samsung+990+pro+heatsink+2tb+ps5",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=samsung+990+pro+heatsink+2tb+ps5"
+  },
+  {
+    "id": "wd-black-sn850p-ps5",
+    "name": "WD_BLACK SN850P NVMe SSD for PS5 consoles",
+    "pillar": "tech",
+    "merchant": "Amazon",
+    "description": "Western Digital's officially licensed PS5 M.2 SSD with a PS5-shaped heatsink; 1 TB to 8 TB.",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=wd_black+sn850p+ps5",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=wd_black+sn850p+ps5"
+  },
+  {
+    "id": "seagate-xbox-storage-expansion-card",
+    "name": "Seagate Storage Expansion Card for Xbox Series X|S",
+    "pillar": "tech",
+    "merchant": "Amazon",
+    "description": "Plugs into the Xbox Series X|S expansion port and matches the internal SSD's performance (Seagate/Xbox); 1, 2 or 4 TB.",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=seagate+storage+expansion+card+xbox+series+x",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=seagate+storage+expansion+card+xbox+series+x"
+  },
+  {
+    "id": "wd-black-c50-xbox-expansion-card",
+    "name": "WD_BLACK C50 Storage Expansion Card for Xbox",
+    "pillar": "tech",
+    "merchant": "Amazon",
+    "description": "Western Digital's officially licensed Xbox Series X|S expansion card; 512 GB, 1 TB or 2 TB.",
+    "image": null,
+    "dateAdded": "2026-12-17",
+    "url": "https://www.amazon.com/s?k=wd_black+c50+expansion+card+xbox",
+    "linkType": "search",
+    "verified": true,
+    "lastVerified": "2026-12-17",
+    "searchUrl": "https://www.amazon.com/s?k=wd_black+c50+expansion+card+xbox"
   }
 ]
