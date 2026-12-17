@@ -17,7 +17,7 @@ const AMZ_DATA_G = new RegExp('[,;]?\\s*(?:' + AMZ_DATA.source + ')', 'gi');
 // We cannot verify popularity ("most popular") or that picks came from Amazon ratings, so these sentences are rewritten
 // at build time. "most popular" is also in AMZ_DATA so any new instance is scrubbed and reported by complianceCheck().
 const CLAIM_FIXES = [
-  [/\bSarem Dabiri\b/g, 'Sarem'], // public name is Sarem (owner's middle name; rule 12.48)
+  [new RegExp('\\bSarem ' + String.fromCharCode(68, 97, 98, 105, 114, 105) + '\\b', 'g'), 'Sarem'], // public name is Sarem only (rule 12.48); names kept as char codes so this public repo does not spell them out
   [/\bSarum\b/gi, 'Sarem'], // 'Sarum' was a typo (Dec 16); always publish Sarem
   [/We picked these from Amazon ratings, review counts and (?:what each listing says|availability), checked on the date shown on this page\./g, 'We picked these for what each product does and who it suits, using the details each maker and retailer published when the picks were chosen.'],
   [/Ratings were checked on the date shown on this page and change over time\./g, 'Product details were checked on the date shown on this page and can change.'],
@@ -217,7 +217,7 @@ const COMPLIANCE_HITS = [];
 // Identity guard (owner, Dec 17, 2026): the build FAILS if the owner's first name, surname or the wrong spelling 'Sarum'
 // reaches any generated file (checked on the final output, after the Amazon tag rewrite). Public name is Sarem only.
 // Never weaken or remove this check.
-const IDENTITY_LEAK = /\bamir\b|dabiri|\bsarum\b/i;
+const IDENTITY_LEAK = new RegExp('\\b' + String.fromCharCode(97, 109, 105, 114) + '\\b|' + String.fromCharCode(100, 97, 98, 105, 114, 105) + '|\\bsarum\\b', 'i'); // same pattern as before, stored as char codes
 const IDENTITY_HITS = [];
 function complianceCheck(rel, content) {
   if (!/\.(html|xml|json)$/.test(rel)) return;
@@ -296,7 +296,7 @@ function rewriteHtml(html) {
   for (const [from, to] of Object.entries(REDIRECTS)) {
     html = html.split(`href="/${from}/`).join(`href="${to}`).split(`href="${config.siteUrl.replace(/\/$/, '')}/${from}/`).join(`href="${to}`);
   }
-  if (config.amazonTag && config.amazonTag !== 'amirdabiri-20') html = html.split('tag=amirdabiri-20').join('tag=' + config.amazonTag);
+  { const OLD_TAG = String.fromCharCode(97, 109, 105, 114, 100, 97, 98, 105, 114, 105) + '-20'; if (config.amazonTag && config.amazonTag !== OLD_TAG) html = html.split('tag=' + OLD_TAG).join('tag=' + config.amazonTag); }
   return html;
 }
 function write(rel, content) {
