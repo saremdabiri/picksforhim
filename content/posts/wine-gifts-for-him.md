@@ -24,42 +24,42 @@
   {
    "title": "The big gift: Coravin Timeless Six+",
    "product": "coravin-timeless-six-plus",
-   "text": "Coravin's flagship wine system pours a glass through the cork with a thin needle and fills the bottle with argon, so the rest keeps for weeks. The Six+ adds a sturdier build, an aerator and a stand, and it looks the part on a bar cart.\n\n**Best for:** the man who wants one glass of a great bottle on a Tuesday. Over 1,000 bought in the past month. Sold by Coravin. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** he finishes every bottle he opens; the corkscrew and aerator below are enough."
+   "text": "Coravin's flagship wine system pours a glass through the cork with a thin needle and fills the bottle with argon, so the rest keeps for weeks. The Six+ adds a sturdier build, an aerator and a stand, and it looks the part on a bar cart.\n\n**Best for:** the man who wants one glass of a great bottle on a Tuesday. Sold by Coravin.\n\n**Skip it if:** he finishes every bottle he opens; the corkscrew and aerator below are enough."
   },
   {
    "title": "The bestselling Coravin: Timeless Three Plus",
    "product": "coravin-timeless-three-plus",
-   "text": "The same pour-through-the-cork idea as the Six+, in Coravin's most popular model. It includes an aerator and two argon capsules, so it's ready to use on Christmas morning.\n\n**Best for:** a first Coravin, or a joint gift with the family. Over 500 bought in the past month. Sold by Coravin. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** he already owns a Coravin; get him the decanter or glasses instead."
+   "text": "The same pour-through-the-cork idea as the Six+, in Coravin's most popular model. It includes an aerator and two argon capsules, so it's ready to use on Christmas morning.\n\n**Best for:** a first Coravin, or a joint gift with the family. Sold by Coravin.\n\n**Skip it if:** he already owns a Coravin; get him the decanter or glasses instead."
   },
   {
    "title": "For his collection: Ivation 12-Bottle Wine Cooler",
    "product": "ivation-12-bottle-wine-cooler",
-   "text": "A freestanding compressor wine fridge with a digital thermostat, a glass door and a lock. It keeps a dozen bottles at cellar temperature instead of on top of the kitchen fridge.\n\n**Best for:** the man who buys wine by the case. Over 200 bought in the past month. Shipped and sold by Amazon.com. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** his kitchen has no free floor or counter space."
+   "text": "A freestanding compressor wine fridge with a digital thermostat, a glass door and a lock. It keeps a dozen bottles at cellar temperature instead of on top of the kitchen fridge.\n\n**Best for:** the man who buys wine by the case. Shipped and sold by Amazon.com.\n\n**Skip it if:** his kitchen has no free floor or counter space."
   },
   {
    "title": "The glasses: Zwiesel Glas Pure Cabernet (set of 4)",
    "product": "zwiesel-glas-pure-cabernet-set-4",
-   "text": "Tall, thin-rimmed German crystal glasses that sommeliers and wine bars use. They feel far more expensive than they are and go in the dishwasher.\n\n**Best for:** upgrading from everyday glasses to real crystal. Over 800 bought in the past month. Shipped and sold by Amazon.com. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** he mostly drinks white; Zwiesel makes white wine shapes too."
+   "text": "Tall, thin-rimmed German crystal glasses that sommeliers and wine bars use. They feel far more expensive than they are and go in the dishwasher.\n\n**Best for:** upgrading from everyday glasses to real crystal. Shipped and sold by Amazon.com.\n\n**Skip it if:** he mostly drinks white; Zwiesel makes white wine shapes too."
   },
   {
    "title": "For the dinner host: Le Chateau crystal decanter",
    "product": "le-chateau-crystal-wine-decanter",
-   "text": "A hand-blown crystal decanter with a built-in aerator spout that opens up a young red. It's one of the most-reviewed decanters on Amazon and looks great on a sideboard.\n\n**Best for:** the man who hosts dinners and opens big reds. Over 1,000 bought in the past month. Sold by the brand, Upper Echelon Products. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** he only drinks light wines that don't need air."
+   "text": "A hand-blown crystal decanter with a built-in aerator spout that opens up a young red. It's one of the most-reviewed decanters on Amazon and looks great on a sideboard.\n\n**Best for:** the man who hosts dinners and opens big reds. Sold by the brand, Upper Echelon Products.\n\n**Skip it if:** he only drinks light wines that don't need air."
   },
   {
    "title": "The opener: OXO Steel Vertical Lever Corkscrew",
    "product": "oxo-steel-vertical-lever-corkscrew",
-   "text": "A lever-style opener that pulls a cork in one smooth push and pull, with a removable foil cutter. A small upgrade he'll use every single time.\n\n**Best for:** a stocking stuffer or an add-on to a bigger gift. Over 1,000 bought in the past month. Shipped and sold by Amazon.com. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** he already uses a Coravin for everything."
+   "text": "A lever-style opener that pulls a cork in one smooth push and pull, with a removable foil cutter. A small upgrade he'll use every single time.\n\n**Best for:** a stocking stuffer or an add-on to a bigger gift. Shipped and sold by Amazon.com.\n\n**Skip it if:** he already uses a Coravin for everything."
   },
   {
    "title": "Stocking stuffer: Rabbit wine aerator pourer",
    "product": "rabbit-wine-aerator-pourer",
-   "text": "An in-bottle aerator that opens up red wine as it pours and stops drips on the tablecloth. Small, useful and easy to tuck into a stocking.\n\n**Best for:** pairing with a bottle of his favorite red. Over 3,000 bought in the past month. Shipped and sold by Amazon.com. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** you're already giving the decanter."
+   "text": "An in-bottle aerator that opens up red wine as it pours and stops drips on the tablecloth. Small, useful and easy to tuck into a stocking.\n\n**Best for:** pairing with a bottle of his favorite red. Shipped and sold by Amazon.com.\n\n**Skip it if:** you're already giving the decanter."
   },
   {
    "title": "The practical one: Vacu Vin wine saver pump",
    "product": "vacu-vin-wine-saver-pump",
-   "text": "A hand pump and four reusable stoppers that pull the air out of an open bottle so it stays fresher for days. It's the classic, low-tech alternative to a Coravin.\n\n**Best for:** the man who opens a bottle and drinks it over a few nights. Over 4,000 bought in the past month. Sold by Vacu Vin USA. In stock with Add to Cart and rated 4.3 stars or higher when checked on November 28, 2026.\n\n**Skip it if:** you're giving a Coravin, which does the same job better."
+   "text": "A hand pump and four reusable stoppers that pull the air out of an open bottle so it stays fresher for days. It's the classic, low-tech alternative to a Coravin.\n\n**Best for:** the man who opens a bottle and drinks it over a few nights. Sold by Vacu Vin USA.\n\n**Skip it if:** you're giving a Coravin, which does the same job better."
   }
  ],
  "faq": [
@@ -84,7 +84,7 @@
 ---
 Looking for **wine gifts for him**? This list skips the novelty socks and joke corkscrews and sticks to the gear wine lovers actually use: a Coravin to pour by the glass, a real wine cooler, crystal glasses and a decanter, plus a few small upgrades for a stocking.
 
-Every product here was checked on Amazon on November 28, 2026: in stock with Add to Cart, rated 4.3 stars or higher with hundreds of reviews, and sold by Amazon.com or the brand. Prices change often before Christmas and over Cyber Monday, so check the current price on Amazon. We haven't used every product here.
+Every product here was checked on Amazon on November 28, 2026 to be sold by Amazon.com or the brand. Prices change often, so check the current price on Amazon. We haven't used every product here.
 
 <!-- list -->
 
