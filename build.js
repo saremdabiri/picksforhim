@@ -219,7 +219,40 @@ const COMPLIANCE_HITS = [];
 // Never weaken or remove this check.
 const IDENTITY_LEAK = new RegExp('\\b' + String.fromCharCode(97, 109, 105, 114) + '\\b|' + String.fromCharCode(100, 97, 98, 105, 114, 105) + '|\\bsarum\\b', 'i'); // same pattern as before, stored as char codes
 const IDENTITY_HITS = [];
+// ---------- Pre-publication guard (added Dec 17, 2026; owner directive section 11 + Dec 17 instructions) ----------
+// Runs on every generated HTML page through complianceCheck(); hits go to COMPLIANCE_HITS, so a strict build FAILS and nothing deploys.
+// 1) Amazon rating / review-count / sales-volume / price-drop claims that AMZ_DATA does not already catch.
+// 2) Black Friday / Cyber Monday / 'deal week' wording outside Nov 1 - Dec 2 (expired promotions).
+// 3) An affiliate (rel="sponsored") link that appears before any affiliate disclosure on the page.
+// Redirect stubs (noindex pages under 2 KB) are skipped. Do not weaken; fix the page instead.
+const PUBLISH_CLAIMS = /\b(highest|top)[- ]rated\b|\bthousands of (reviews|ratings|buyers)\b|\brated by (more than|over) [\d,]+|\breviews on amazon\b|\bamazon'?s choice\b|\bon sale (right )?now\b|\b(already )?marked down\b|\bbought in the past month\b/i;
+const PUBLISH_PROMO = /\b(black friday|cyber monday|deal week)\b/i;
+function publishGuard(rel, content) {
+  if (!/\.html$/.test(rel)) return;
+  const html = String(content);
+  if (html.length < 2048 && /name="robots" content="noindex"/i.test(html)) return;
+  const bodyAt = html.search(/<body/i);
+  const body = bodyAt >= 0 ? html.slice(bodyAt) : html;
+  const meta = (html.match(/<meta[^>]+(?:name="description"|property="og:description")[^>]*>/gi) || []).map((t) => (t.match(/content="([^"]*)"/i) || ['', ''])[1]).join(' ');
+  const text = (meta + ' ' + body.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' '))
+    .replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ');
+  const c = text.match(new RegExp('.{0,50}(?:' + PUBLISH_CLAIMS.source + ').{0,30}', 'i'));
+  if (c) COMPLIANCE_HITS.push(rel + ': claim: ' + c[0].trim());
+  const now = new Date(); const y = now.getFullYear();
+  const promoSeason = now >= new Date(y, 10, 1) && now < new Date(y, 11, 3);
+  if (!promoSeason) {
+    const p = text.match(new RegExp('.{0,50}(?:' + PUBLISH_PROMO.source + ').{0,30}', 'i'));
+    if (p) COMPLIANCE_HITS.push(rel + ': expired promotion: ' + p[0].trim());
+  }
+  const main = body.split(/<footer\b/i)[0];
+  const a = main.search(/<a\b[^>]*\brel="[^"]*sponsored/i);
+  if (a >= 0) {
+    const before = main.slice(0, a).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ');
+    if (!/affiliate link|earn a (?:small )?commission|as an amazon associate/i.test(before)) COMPLIANCE_HITS.push(rel + ': affiliate link before any disclosure');
+  }
+}
 function complianceCheck(rel, content) {
+  publishGuard(rel, content);
   if (!/\.(html|xml|json)$/.test(rel)) return;
   const text = String(content).replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
   const m = text.match(new RegExp('.{0,60}(?:' + AMZ_DATA.source + ').{0,40}', 'i'));
