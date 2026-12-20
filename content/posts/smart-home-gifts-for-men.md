@@ -121,7 +121,7 @@ A **smart home gift** saves him a little time every day. A **garage gift** is fo
 ## Tips for buying smart home gifts
 
 - **Check compatibility.** Make sure the thermostat works with his heating system and the doorbell matches his wiring.
-- **Stick to one platform.** Gifts that work with what he already owns get set up; the rest stay in the box.
+- **Stick to one platform.** Gifts that work with what he already owns get set up; the rest stay in the box. The same goes for watches and rings: our [wearable tech gifts for men](/wearable-tech-gifts-for-men/) guide shows which picks need an iPhone and which work with Android.
 - **Check the plan.** Ring cameras work without a subscription, but recorded video needs a Ring plan, so mention it on the gift card.
 
 For a gadget he can enjoy from the window, see our [smart bird feeder without a subscription](/smart-bird-feeder-no-subscription/) comparison. Need more ideas? Try our [tech gifts for men](/tech-gifts-for-men/), [garage gifts for men](/garage-gifts-for-men/), [christmas gifts for husband who has everything](/christmas-gifts-for-husband-who-has-everything/) and [christmas gifts for husband](/christmas-gifts-for-husband/) guides. Shopping for her too? See our sister site's [tech gifts for women](https://picksforher.com/tech-gifts-for-women/).
