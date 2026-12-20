@@ -114,7 +114,7 @@ Every pick below was checked on Amazon this week: in stock, rated 4.4 stars or h
 
 ## What are the best Christmas gifts for men over 50?
 
-The best Christmas gifts for men over 50 upgrade a hobby or a daily habit. Men this age usually own a watch, a grill and a cooler, but rarely the version they'd pick for themselves. That's why this list leans on long-lasting brands like Tissot, Traeger, Garmin and YETI. If he golfs, start with the Garmin; if he cooks, the Traeger; if you want one gift that feels like a milestone, the Tissot PRX.
+The best Christmas gifts for men over 50 upgrade a hobby or a daily habit. Men this age usually own a watch, a grill and a cooler, but rarely the version they'd pick for themselves. That's why this list leans on long-lasting brands like Tissot, Traeger, Garmin and YETI. If he golfs, start with the Garmin; if he cooks, the Traeger; if you want one gift that feels like a milestone, the Tissot PRX. If he'd rather have a smartwatch or the Oura Ring, our [wearable tech gifts for men](/wearable-tech-gifts-for-men/) guide compares Apple Watch, Garmin and Oura picks, including which work with iPhone or Android and which need a membership.
 
 ## What about Christmas gifts for men over 60 or 70?
 
