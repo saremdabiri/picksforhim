@@ -91,7 +91,7 @@
  "updated": "2026-11-18"
 }
 ---
-**Looking for gifts for boyfriend?** Did you know people value a sentimental gift more than the giver expects? The best gifts for a boyfriend mix the two: something with your words or memories in it, plus something he'll use every day. Our top picks are the **What I Love About You** fill-in book, **AirPods Pro 3** and the **Tissot PRX** watch, and every pick below was rated 4.4 stars or higher on Amazon when we checked on November 18, 2026.
+**Looking for gifts for boyfriend?** Did you know people value a sentimental gift more than the giver expects? The best gifts for a boyfriend mix the two: something with your words or memories in it, plus something he'll use every day. Our top picks are the **What I Love About You** fill-in book, **AirPods Pro 3** and the **Tissot PRX** watch.
 
 Whether it's your first Christmas together, his birthday or an anniversary, here is what to give him.
 
@@ -117,7 +117,7 @@ The best sentimental gifts for a boyfriend carry your own words or shared memori
 
 ## What should I get my boyfriend for Christmas?
 
-For Christmas, pair one practical gift with one personal one. AirPods Pro 3 or a Tissot PRX are the safe, high-impact picks he'll use every day; a Nintendo Switch 2 or Meta Quest 3S win with gamers. Then add something small and sentimental, like a filled-in What I Love About You book or an engraved wallet card, so the gift feels like it could only have come from you.
+For Christmas, pair one practical gift with one personal one. AirPods Pro 3 or a Tissot PRX are the safe, high-impact picks he'll use every day; a Nintendo Switch 2 or Meta Quest 3S win with gamers, and our [gamer gift guide](/christmas-gifts-for-husband-gamer/) compares more gaming picks, including the DualSense Edge controller. Then add something small and sentimental, like a filled-in What I Love About You book or an engraved wallet card, so the gift feels like it could only have come from you.
 
 ## How to pick
 
