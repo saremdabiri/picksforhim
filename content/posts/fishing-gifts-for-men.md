@@ -117,7 +117,7 @@ Sources: [PENN Battle IV](https://www.pennfishing.com/products/battle-iv-spinnin
 
 ## Fishing equipment for men: what to buy first
 
-If you're shopping for fishing equipment rather than a novelty gift, rank it by how often he'll use it. **Polarized sunglasses** go on every trip, from a dock or a boat. A **better reel** is the next most-used upgrade, as long as you match the size to his rod. A **fishfinder** only pays off if he fishes from a boat or kayak. A **fillet knife** and a **cooler** matter most to the angler who keeps his catch.
+If you're shopping for fishing equipment rather than a novelty gift, rank it by how often he'll use it. **Polarized sunglasses** go on every trip, from a dock or a boat. A **better reel** is the next most-used upgrade, as long as you match the size to his rod. A **fishfinder** only pays off if he fishes from a boat or kayak. A **fillet knife** and a **cooler** matter most to the angler who keeps his catch. If the gadgets appeal to him more than the tackle, our [tech gifts for men](/tech-gifts-for-men/) cover a GPS running watch, a smart ring and noise-cancelling headphones; and if fishing is only one of his hobbies, start with our [gifts for men sorted by what he's into](/top-10-gifts-for-men-2026/).
 
 ## What do you get a dad who loves fishing?
 
