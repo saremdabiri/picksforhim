@@ -15,7 +15,7 @@
  "listHeading": "The best tech gifts for men in 2026",
  "items": [
   {
-   "title": "The most-wanted console of the year: Nintendo Switch 2",
+   "title": "The console upgrade: Nintendo Switch 2",
    "product": "nintendo-switch-2",
    "text": "A bigger, sharper screen, faster performance and the new Mario Kart World era, at home on the TV or on the go. Over 20,000 bought last month, rated 4.8 stars and sold by Amazon.com."
   },
