@@ -104,7 +104,7 @@ Every pick was listed under 25 dollars when we checked on November 22, 2026. Pri
 
 ## What is the best Christmas gift for a man under 25 dollars?
 
-The best Christmas gift for a man under 25 dollars is something practical he'll use every day, like the Carhartt A18 beanie or an Anker 10,000mAh power bank. Both are brands men already trust, both have thousands of strong reviews, and neither is the kind of thing most men buy for themselves. If he spends time outside in winter, rechargeable hand warmers are the runner-up. Holiday spending is still high: the [National Retail Federation's 2026 holiday forecast](https://nrf.com/research-insights/holiday-data-and-trends) shows shoppers plan to spend more on gifts this year, so a smart small gift stands out.
+The best Christmas gift for a man under 25 dollars is something practical he'll use every day, like the Carhartt A18 beanie or an Anker 10,000mAh power bank. Both are practical, everyday picks, and neither is the kind of thing most men buy for themselves. If he spends time outside in winter, rechargeable hand warmers are the runner-up. Holiday spending is still high: the [National Retail Federation's 2026 holiday forecast](https://nrf.com/research-insights/holiday-data-and-trends) shows shoppers plan to spend more on gifts this year, so a smart small gift stands out.
 
 ## What can I get my husband or boyfriend for Christmas under 25 dollars?
 
