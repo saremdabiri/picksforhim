@@ -29,7 +29,7 @@
   {
    "title": "For weekend getaways: KomalC 32 Inch Leather Duffle Bag",
    "product": "komalc-32-inch-leather-duffle",
-   "text": "A big leather duffle with room for a long weekend, sturdy handles and a shoulder strap. Pair it with a trip for your anniversary and the gift explains itself.\n\n**Best for:** couples who travel by car or plan an anniversary weekend away. Rated by nearly 4,000 buyers, sold by Komal's Passion Leather. In stock with Add to Cart and rated 4.5 stars or higher when checked on November 26, 2026.\n\n**Skip it if:** he only flies carry-on; the smaller RusticTown bag below fits under the seat."
+   "text": "A big leather duffle with room for a long weekend, sturdy handles and a shoulder strap. Pair it with a trip for your anniversary and the gift explains itself.\n\n**Best for:** couples who travel by car or plan an anniversary weekend away. Sold by Komal's Passion Leather. In stock with Add to Cart and rated 4.5 stars or higher when checked on November 26, 2026.\n\n**Skip it if:** he only flies carry-on; the smaller RusticTown bag below fits under the seat."
   },
   {
    "title": "For carry-on travel: RusticTown Handmade Leather Duffel",
