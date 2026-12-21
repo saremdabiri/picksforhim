@@ -43,7 +43,7 @@
     {
       "title": "The backyard centerpiece: Solo Stove Bonfire with stand",
       "product": "solo-stove-bonfire-stand",
-      "text": "A stainless steel, low-smoke wood-burning fire pit that turns the backyard into the place everyone wants to be. The stand lets it sit on a deck or patio.\n\n**Best for:** the husband who loves hosting."
+      "text": "A stainless steel, low-smoke wood-burning fire pit that turns the backyard into a place to gather. The stand lets it sit on a deck or patio.\n\n**Best for:** the husband who loves hosting."
     },
     {
       "title": "The pitmaster's gift: Traeger Woodridge Pro",
