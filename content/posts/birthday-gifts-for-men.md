@@ -97,3 +97,5 @@ Here are the birthday gifts men actually want this year, for your husband, boyfr
 More ideas: [gifts for husband](/gifts-for-husband/) and [top Christmas gifts for men](/top-christmas-gifts-for-men/).
 
 **Related:** if he's a Wizarding World fan, see our [Harry Potter gifts for adults](/harry-potter-gifts-for-adults/).
+
+**Shopping by his age or what he's into?** See our [gifts for men over 50](/best-gifts-for-men-in-their-50s/), our [gifts for men in their 30s](/best-gifts-for-men-in-their-30s/) and, for the gadget lover, our [tech gifts for men](/tech-gifts-for-men/).
