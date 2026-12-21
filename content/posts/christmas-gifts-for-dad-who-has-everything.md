@@ -116,3 +116,5 @@ A digital photo frame is the easiest sentimental gift to get right. Set up the A
 More ideas: [Christmas gifts for dad](/christmas-gifts-for-dad/), [gifts for men who have everything](/gifts-for-men-who-have-everything/), [Christmas gifts for husband who has everything](/christmas-gifts-for-husband-who-has-everything/), [retirement gifts for men](/retirement-gifts-for-men/) and [golf gifts for men](/golf-gifts-for-men/).
 
 Shopping for the grandfather of the family? See our [Christmas gifts for grandpa](/christmas-gifts-for-grandpa/) guide.
+
+**More gift guides for the men in your family:** if he prefers a glass of red to a whiskey, see our [wine gifts for him](/wine-gifts-for-him/), and for the dad who mixes drinks for guests, our [cocktail gifts for him](/cocktail-gifts-for-him/). Buying for your partner's father? See [Christmas gifts for your boyfriend's dad](/christmas-gifts-for-boyfriends-dad/).
