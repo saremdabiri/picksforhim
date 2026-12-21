@@ -96,3 +96,5 @@ Every pick below was checked on Amazon this week: in stock, rated 4.4 stars or h
 - **Buy from Amazon or the brand.** For watches and fragrance, the seller matters as much as the product.
 
 More ideas: [Christmas gifts for husband](/christmas-gifts-for-husband/), [gifts for husband](/gifts-for-husband/) and [anniversary gifts for husband](/anniversary-gifts-for-husband/).
+
+**More guides for couples:** for a leather (third) anniversary, see [leather anniversary gifts for your husband](/leather-anniversary-gifts-for-husband/) and our broader [leather gifts for men](/leather-gifts-for-men/). Just engaged? Start with [engagement gifts for your fiancé](/engagement-gifts-for-fiance/) and [Christmas gifts for your fiancé](/christmas-gifts-for-fiance/).
