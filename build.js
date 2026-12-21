@@ -175,6 +175,18 @@ const CLAIM_FIXES = [
   [/\b(the|a|an|its|their|'s) famous (?=[A-Za-z])/g, '$1 '],
   [/'s famous /g, "'s "],
   [/ everyone is talking about/g, ''],
+  // ---- Owner Dec 21 (Task C finding): popularity wording + stale 'checked on Amazon this week/today' residue (the rating clause was scrubbed, the undated timestamp stayed) ----
+  [/(?:Yes\. )?(?:Every|Each) (?:pick|product)(?: below| here| on this page| in this guide)? (?:was|were) (?:re-)?checked on Amazon (?:this week|today|on the date (?:of this guide|shown on this page))(?:[^.]|\.(?=com\b))*\./g, 'Prices and availability change, so check the current listing before you buy.'],
+  [/,? all checked on Amazon\b/g, ''],
+  [/, a favorite with runners, cyclists and golfers for winding down at home/g, ', made for winding down at home after a run, ride or round'],
+  [/, a favorite with runners and cyclists for winding down after training/g, ', made for winding down after training'],
+  [/The integrated-bracelet Swiss icon of the moment, in a 40mm case/g, 'The integrated-bracelet Swiss watch, in a 40mm case'],
+  [/ that made the Cocktail Time a favorite with watch fans/g, ' that gives the Cocktail Time its look'],
+  [/Bellroy is a favorite with men who like clean design\./g, 'Bellroy suits men who like clean design.'],
+  [/, a favorite for glassing for deer/g, ', built for glassing for deer'],
+  [/, a favorite of beauty editors(?: and TikTok alike)?/g, ''],
+  [/ A favorite of stylists and hotels\./g, ''],
+  [/, so it's a favorite with people who style their hair or wear curls/g, ', so it suits people who style their hair or wear curls'],
 ];
 function fixClaims(s) { if (typeof s !== 'string') return s; for (const [re, rep] of CLAIM_FIXES) s = s.replace(re, rep); return s; }
 function scrubFragment(s) { s = fixClaims(s); return typeof s === 'string' && AMZ_DATA.test(s) ? s.replace(AMZ_DATA_G, '').replace(/\(\s*\)/g, '').replace(/\s{2,}/g, ' ').trim() : s; }
@@ -225,7 +237,7 @@ const IDENTITY_HITS = [];
 // 2) Black Friday / Cyber Monday / 'deal week' wording outside Nov 1 - Dec 2 (expired promotions).
 // 3) An affiliate (rel="sponsored") link that appears before any affiliate disclosure on the page.
 // Redirect stubs (noindex pages under 2 KB) are skipped. Do not weaken; fix the page instead.
-const PUBLISH_CLAIMS = /\b(highest|top)[- ]rated\b|\bthousands of (reviews|ratings|buyers)\b|\brated by (more than|over) [\d,]+|\breviews on amazon\b|\bamazon'?s choice\b|\bon sale (right )?now\b|\b(already )?marked down\b|\bbought in the past month\b/i;
+const PUBLISH_CLAIMS = /\b(highest|top)[- ]rated\b|\bthousands of (reviews|ratings|buyers)\b|\brated by (more than|over) [\d,]+|\breviews on amazon\b|\bamazon'?s choice\b|\bon sale (right )?now\b|\b(already )?marked down\b|\bbought in the past month\b|\beveryone (?:asks|loves|talks)\b|\b(?:a|an|the) favou?rite (?:with|of|among)\b|\bicon of the moment\b|\bchecked on amazon (?:this week|today)\b|\ball checked on amazon\b/i; // popularity + stale-check terms added Dec 21 (owner)
 const PUBLISH_PROMO = /\b(black friday|cyber monday|deal week)\b/i;
 function publishGuard(rel, content) {
   if (!/\.html$/.test(rel)) return;
