@@ -95,3 +95,5 @@ Here are the birthday gifts men actually want this year, for your husband, boyfr
 - **Add a card with a plan.** Pair the rangefinder with a tee time, the smoker with a cookout.
 
 More ideas: [gifts for husband](/gifts-for-husband/) and [top Christmas gifts for men](/top-christmas-gifts-for-men/).
+
+**Related:** if he's a Wizarding World fan, see our [Harry Potter gifts for adults](/harry-potter-gifts-for-adults/).
