@@ -5,9 +5,9 @@
  "pillar": "gift-guides",
  "date": "2026-10-24",
  "updated": "2026-11-17",
- "description": "The best Christmas gifts for teenage boys in 2026, for ages 13-15, 14-16 and 16-18: Nintendo Switch 2, Meta Quest 3S, AirPods 5, Beats Solo 4, JBL Flip 7, Apple Watch SE 3 and more, all rated 4.5 stars or higher on Amazon.",
+ "description": "Gifts for teenage boys in 2026, for ages 13-15, 14-16 and 16-18: Nintendo Switch 2, Meta Quest 3S, AirPods 5, Beats Solo 4, JBL Flip 7, Apple Watch SE 3 and more, for birthdays and holidays all year.",
  "heroAlt": "A wrapped gift beside a game console, wireless headphones and a portable speaker on a teen's desk",
- "keyword": "christmas gifts for teenage boys",
+ "keyword": "gifts for teenage boys",
  "quickPicks": [
   "nintendo-switch-2",
   "meta-quest-3s",
