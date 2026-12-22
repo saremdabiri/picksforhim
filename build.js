@@ -351,6 +351,8 @@ function write(rel, content) {
     content = content.replace(/<p class="disclosure-note"><strong>Heads up:<\/strong> this post contains affiliate links\.[\s\S]*?<\/p>/, '<p class="disclosure-note"><strong>Heads up:</strong> this guide has no affiliate links right now. Product links go to the makers\' own sites, and we earn nothing from them. <a href="/affiliate-disclosure/">How we make money</a>.</p>');
   }
   if (rel.endsWith('.html')) content = rewriteHtml(content);
+  // Page-level Awin attribution (Dec 22, 2026, recovery directive W-37): every awin1 cread.php link gets clickref=<siteKey>-<page slug> unless it already has one.
+  if (rel.endsWith('.html')) { const ref = ((config.siteKey || 'site') + '-' + (rel.replace(/(^|\/)index\.html$/, '').replace(/\/$/, '') || 'home').replace(/\//g, '-')).slice(0, 50); content = content.replace(/href="(https:\/\/www\.awin1\.com\/cread\.php\?[^"]*)"/g, (m, u) => { if (/[?&](amp;)?clickref=/.test(u)) return m; const amp = u.includes('&amp;') ? '&amp;' : '&'; const i = u.search(/&(amp;)?ued=/); const ins = amp + 'clickref=' + encodeURIComponent(ref); return 'href="' + (i >= 0 ? u.slice(0, i) + ins + u.slice(i) : u + ins) + '"'; }); }
   const idm = String(content).match(IDENTITY_LEAK);
   if (idm) IDENTITY_HITS.push(rel + ': ...' + String(content).slice(Math.max(0, idm.index - 40), idm.index + 20).replace(/\s+/g, ' ') + '...');
   const file = path.join(DIST, rel);
