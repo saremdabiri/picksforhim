@@ -4,7 +4,7 @@
  "slug": "gta-6-storage-upgrade",
  "pillar": "tech",
  "date": "2026-12-17",
- "description": "Rockstar says GTA VI needs up to 212 GB of free space. How to add room on PS5 (an M.2 SSD that meets Sony's rules) or Xbox Series X|S (a Storage Expansion Card), and why a USB drive won't let you play it.",
+ "description": "Rockstar lists up to 212 GB of free space for GTA VI, depending on the console. How to add room on PS5 (an M.2 SSD that meets Sony's rules) or Xbox Series X|S (a Storage Expansion Card), and why a USB drive won't let you play it.",
  "heroAlt": "A game console beside a small solid-state drive and an expansion card on a desk",
  "keyword": "gta 6 storage",
  "quickPicks": [
@@ -63,7 +63,7 @@
 }
 ---
 
-Rockstar says Grand Theft Auto VI needs up to 212 GB of free space on PS5 and Xbox Series X|S ([Rockstar support](https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements)). If his console is already full, or it's a new console with GTA VI under the tree, the fix is more storage of the right kind. A cheap USB drive won't run the game on either console.
+**What's official:** Rockstar's support page says Grand Theft Auto VI needs up to 212 GB of available space, depending on your device ([Rockstar support](https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements)). It gives one maximum, not a separate figure for each console, and PlayStation tells PS5 owners to clear at least 212 GB. **What isn't fixed:** the exact install size can differ between consoles, and updates add to it over time. If his console is already full, or it's a new console with GTA VI under the tree, the fix is more storage of the right kind. A cheap USB drive won't run the game on either console.
 
 Below are two PS5 SSDs and two Xbox expansion cards, checked against Sony's and Microsoft's own storage rules and each maker's specs. Picks for Him isn't affiliated with Rockstar, Sony or Microsoft.
 
@@ -78,9 +78,11 @@ Below are two PS5 SSDs and two Xbox expansion cards, checked against Sony's and 
 
 ## What size to buy
 
+These are our estimates, based on Rockstar's 212 GB maximum. A drive has less usable space than the number on the box, and updates add to the install, so leave some room.
+
 - **1 TB:** GTA VI takes about a fifth of it, which leaves room for a few other big games.
 - **2 TB:** the comfortable size if he keeps several large games installed. GTA VI takes about a tenth of it.
-- **Series S owners:** on the 512 GB Series S, GTA VI takes a large share of the drive (Xbox also sells a 1 TB Series S). An expansion card is the only way to add storage that can run it.
+- **Series S owners:** on the 512 GB Series S, GTA VI takes more than half of the space left for games, because part of the 512 GB is reserved for the system (Xbox also sells a 1 TB Series S). An expansion card is the only way to add storage that can run it.
 
 ## Installing a PS5 SSD: what Sony tells you to do
 
