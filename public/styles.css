@@ -251,3 +251,5 @@ a:hover { color: var(--gold); }
   article.post > .crumbs, article.post > h1, article.post > .post-meta, article.post > .disclosure-note:not(.bottom) { order: 0; }
   article.post > .quick-picks { order: 1; margin-top: 8px; }
 }
+/* Tap targets (Dec 22, 2026, W-40 mobile test): buy buttons were 38 px tall on phones; 44 px minimum on touch screens. */
+@media (pointer: coarse) { .btn-small { padding-top: 11px; padding-bottom: 11px; } .btn { min-height: 44px; } }
