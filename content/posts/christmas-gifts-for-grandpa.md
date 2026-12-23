@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "date": "2026-11-16",
  "updated": "2026-11-19",
- "description": "The best Christmas gifts for grandpa in 2026: an Aura photo frame the grandkids fill from their phones, a Kindle Paperwhite, UGG Tasman slippers, Glencairn whisky glasses, a Theragun Mini, a grandpa life story journal and more, all rated 4.6 stars or higher on Amazon when checked.",
+ "description": "The best Christmas gifts for grandpa in 2026: an Aura photo frame the grandkids fill from their phones, a Kindle Paperwhite, UGG Tasman slippers, Glencairn whisky glasses, a Theragun Mini, a grandpa life story journal and more.",
  "heroAlt": "A grandfather in a cozy sweater smiling at family photos on a digital picture frame beside a wrapped Christmas gift and a whisky glass",
  "keyword": "christmas gifts for grandpa",
  "quickPicks": [

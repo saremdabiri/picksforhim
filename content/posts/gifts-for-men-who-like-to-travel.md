@@ -4,7 +4,7 @@
  "slug": "gifts-for-men-who-like-to-travel",
  "pillar": "gift-guides",
  "date": "2026-11-08",
- "description": "The best gifts for men who like to travel in 2026: Bose QuietComfort noise-cancelling headphones, Apple AirTags for his bags, an Anker MagGo power bank, a Samsonite Freeform carry-on, the Ridge Wallet and more, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best gifts for men who like to travel in 2026: Bose QuietComfort noise-cancelling headphones, Apple AirTags for his bags, an Anker MagGo power bank, a Samsonite Freeform carry-on, the Ridge Wallet and more.",
  "heroAlt": "A man's carry-on suitcase, noise-cancelling headphones, slim metal wallet, power bank and insulated tumbler on an airport gate seat",
  "keyword": "gifts for men who like to travel",
  "quickPicks": [

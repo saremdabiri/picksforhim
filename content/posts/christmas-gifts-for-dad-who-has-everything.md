@@ -4,7 +4,7 @@
  "slug": "christmas-gifts-for-dad-who-has-everything",
  "pillar": "gift-guides",
  "date": "2026-11-13",
- "description": "The best Christmas gifts for dad who has everything in 2026: an Aura photo frame the whole family fills, an Oura Ring 5, a Solo Stove Bonfire, a Bartesian cocktail machine, a TheraGun Prime and more, all rated 4.4 stars or higher on Amazon when checked.",
+ "description": "The best Christmas gifts for dad who has everything in 2026: an Aura photo frame the whole family fills, an Oura Ring 5, a Solo Stove Bonfire, a Bartesian cocktail machine, a TheraGun Prime and more.",
  "heroAlt": "A wrapped Christmas gift beside a digital photo frame, a whisky glass and a fire pit glowing on a patio",
  "keyword": "christmas gifts for dad who has everything",
  "quickPicks": [

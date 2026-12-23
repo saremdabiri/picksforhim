@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "date": "2026-11-12",
  "updated": "2026-11-19",
- "description": "The best gifts for Star Wars fans in 2026: LEGO Ultimate Collector Series sets, the Black Series stormtrooper helmet, the LEGO Millennium Falcon, the Razor Crest and more Star Wars gifts for adults, all rated 4.7 stars or higher on Amazon.",
+ "description": "The best gifts for Star Wars fans in 2026: LEGO Ultimate Collector Series sets, the Black Series stormtrooper helmet, the LEGO Millennium Falcon, the Razor Crest and more Star Wars gifts for adults.",
  "heroAlt": "A collectible Star Wars style display shelf with model starships in soft light",
  "keyword": "gifts for star wars fans",
  "quickPicks": [

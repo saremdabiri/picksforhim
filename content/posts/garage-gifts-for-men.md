@@ -4,7 +4,7 @@
  "slug": "garage-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-11-16",
- "description": "The best garage gifts for men in 2026: a DEWALT 247-piece mechanics tool set, a DEWALT 20V MAX combo kit, a NOCO Boost jump starter, a CRAFTSMAN VERSASTACK rolling tower and more gifts for the DIY dad, all shipped and sold by Amazon.com and rated 4.3 stars or higher.",
+ "description": "The best garage gifts for men in 2026: a DEWALT 247-piece mechanics tool set, a DEWALT 20V MAX combo kit, a NOCO Boost jump starter, a CRAFTSMAN VERSASTACK rolling tower and more gifts for the DIY dad.",
  "heroAlt": "A tidy home garage workbench with hand tools on a pegboard in warm light",
  "keyword": "garage gifts for men",
  "quickPicks": [

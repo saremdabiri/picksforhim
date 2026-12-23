@@ -4,7 +4,7 @@
  "slug": "leather-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-11-14",
- "description": "The best leather gifts for men in 2026: a Samsonite leather briefcase, a handmade leather duffel, a watch box and watch roll, a buffalo-leather dopp kit and slim Bellroy and Fossil wallets, all rated 4.5 stars or higher on Amazon.",
+ "description": "The best leather gifts for men in 2026: a Samsonite leather briefcase, a handmade leather duffel, a watch box and watch roll, a buffalo-leather dopp kit and slim Bellroy and Fossil wallets.",
  "heroAlt": "A brown leather wallet, watch and travel bag on a dark wooden table",
  "keyword": "leather gifts for men",
  "quickPicks": [

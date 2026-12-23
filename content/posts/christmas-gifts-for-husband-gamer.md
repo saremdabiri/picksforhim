@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "updated": "2026-11-15",
  "date": "2026-11-09",
- "description": "The best Christmas gifts for husband gamer in 2026: Nintendo Switch 2, Meta Quest 3S, the PlayStation DualSense Edge pro controller, SteelSeries Arctis Nova Pro Omni and HyperX Cloud Alpha Wireless headsets, the Logitech G Pro X Superlight 2 mouse and more, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best Christmas gifts for husband gamer in 2026: Nintendo Switch 2, Meta Quest 3S, the PlayStation DualSense Edge pro controller, SteelSeries Arctis Nova Pro Omni and HyperX Cloud Alpha Wireless headsets, the Logitech G Pro X Superlight 2 mouse and more.",
  "heroAlt": "A man in a gaming chair holding a black pro controller with a wireless headset around his neck in front of a TV lit up by a game",
  "keyword": "christmas gifts for husband gamer",
  "quickPicks": [

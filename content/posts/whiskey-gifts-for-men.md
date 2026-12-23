@@ -4,7 +4,7 @@
  "slug": "whiskey-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-11-11",
- "description": "The best whiskey and bourbon gifts for men in 2026: a Bartesian cocktail machine, a Marquis by Waterford decanter set, Glencairn and Riedel glasses, a Crafthouse smoking box, a whiskey smoker kit and a clear ice ball maker, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best whiskey and bourbon gifts for men in 2026: a Bartesian cocktail machine, a Marquis by Waterford decanter set, Glencairn and Riedel glasses, a Crafthouse smoking box, a whiskey smoker kit and a clear ice ball maker.",
  "heroAlt": "A glass of whiskey with a large clear ice cube on a dark wooden bar",
  "keyword": "whiskey gifts for men",
  "quickPicks": [

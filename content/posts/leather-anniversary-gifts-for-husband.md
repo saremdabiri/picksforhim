@@ -4,7 +4,7 @@
  "slug": "leather-anniversary-gifts-for-husband",
  "pillar": "gift-guides",
  "date": "2026-11-26",
- "description": "Leather anniversary gifts for husband in 2026: 8 classy 3rd anniversary gifts for him, from a Samsonite leather briefcase and a handmade leather duffel to a leather dopp kit, valet tray, journal and slim wallets, all rated 4.5 stars or higher on Amazon.",
+ "description": "Leather anniversary gifts for husband in 2026: 8 classy 3rd anniversary gifts for him, from a Samsonite leather briefcase and a handmade leather duffel to a leather dopp kit, valet tray, journal and slim wallets.",
  "heroAlt": "A brown leather duffel bag, wallet and journal on a wooden table",
  "keyword": "leather anniversary gifts for husband",
  "quickPicks": [

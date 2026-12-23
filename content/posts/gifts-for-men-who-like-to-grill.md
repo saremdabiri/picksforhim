@@ -4,7 +4,7 @@
  "slug": "gifts-for-men-who-like-to-grill",
  "pillar": "gift-guides",
  "date": "2026-11-10",
- "description": "The best gifts for men who like to grill and smoke in 2026: a Traeger Woodridge Pro pellet smoker, the Ninja Woodfire ProConnect XL, a Blackstone 36-inch griddle, the Weber Original Kettle, MEATER Plus and Alpha Grillers thermometers and more, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best gifts for men who like to grill and smoke in 2026: a Traeger Woodridge Pro pellet smoker, the Ninja Woodfire ProConnect XL, a Blackstone 36-inch griddle, the Weber Original Kettle, MEATER Plus and Alpha Grillers thermometers and more.",
  "heroAlt": "A man flipping burgers on a black outdoor griddle next to a pellet smoker on a backyard patio at dusk",
  "keyword": "gifts for men who like to grill",
  "quickPicks": [

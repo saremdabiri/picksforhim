@@ -4,7 +4,7 @@
  "slug": "coffee-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-11-17",
- "description": "The best coffee gifts for men in 2026: the Breville Barista Express and Barista Pro, De'Longhi Magnifica Duo and Rivelia, an OXO burr grinder, a Fellow Stagg EKG Pro kettle and a YETI Rambler, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best coffee gifts for men in 2026: the Breville Barista Express and Barista Pro, De'Longhi Magnifica Duo and Rivelia, an OXO burr grinder, a Fellow Stagg EKG Pro kettle and a YETI Rambler.",
  "heroAlt": "A man pouring coffee in a warm kitchen in the morning",
  "keyword": "coffee gifts for men",
  "quickPicks": [

@@ -4,7 +4,7 @@
  "slug": "christmas-gifts-for-brother",
  "pillar": "gift-guides",
  "date": "2026-11-09",
- "description": "The best Christmas gifts for brother in 2026, for adult brothers, brothers-in-law and gifts from a sister: the Meta Quest 3S, LEGO Millennium Falcon, Bose SoundLink Max, Garmin Instinct 3, Solo Stove Bonfire, plus a funny pick, all rated 4.4 stars or higher.",
+ "description": "The best Christmas gifts for brother in 2026, for adult brothers, brothers-in-law and gifts from a sister: the Meta Quest 3S, LEGO Millennium Falcon, Bose SoundLink Max, Garmin Instinct 3, Solo Stove Bonfire, plus a funny pick.",
  "heroAlt": "Two adult brothers laughing by a Christmas tree as one opens a wrapped gift",
  "keyword": "christmas gifts for brother",
  "quickPicks": [

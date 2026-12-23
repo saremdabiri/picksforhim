@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "updated": "2026-11-24",
  "date": "2026-11-15",
- "description": "The best Harry Potter gifts for adults in 2026: LEGO Hogwarts Great Hall, Diagon Alley and Sorcerer's Stone Collectors' Edition sets, the Noble Collection Elder Wand, Wizard Chess set and Marauder's Map, all rated 4.7 stars or higher on Amazon.",
+ "description": "The best Harry Potter gifts for adults in 2026: LEGO Hogwarts Great Hall, Diagon Alley and Sorcerer's Stone Collectors' Edition sets, the Noble Collection Elder Wand, Wizard Chess set and Marauder's Map.",
  "heroAlt": "A candlelit study with old books, a wooden wand and a chess board",
  "keyword": "harry potter gifts for adults",
  "quickPicks": [

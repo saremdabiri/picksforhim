@@ -4,7 +4,7 @@
  "slug": "cocktail-gifts-for-him",
  "pillar": "gift-guides",
  "date": "2026-11-18",
- "description": "The best cocktail gifts for him in 2026: the Bartesian Professional and Duet cocktail machines, a Coravin wine system, a Crafthouse smoking box, pro bar tools by Charles Joly and clear ice, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best cocktail gifts for him in 2026: the Bartesian Professional and Duet cocktail machines, a Coravin wine system, a Crafthouse smoking box, pro bar tools by Charles Joly and clear ice.",
  "heroAlt": "A cocktail being stirred on a dark home bar with bottles and glasses behind",
  "keyword": "cocktail gifts for him",
  "quickPicks": [

@@ -4,7 +4,7 @@
  "slug": "white-elephant-gifts-for-men",
  "pillar": "gift-guides",
  "date": "2026-11-03",
- "description": "The best white elephant gifts for men in 2026: 8 funny and useful picks that get stolen at gift exchanges, from an indoor s'mores maker and rechargeable hand warmers to toilet golf and The Screaming Goat, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best white elephant gifts for men in 2026: 8 funny and useful picks that get stolen at gift exchanges, from an indoor s'mores maker and rechargeable hand warmers to toilet golf and The Screaming Goat.",
  "heroAlt": "A wrapped gift box with a bow next to a tabletop s'mores maker, a pair of hand warmers and a small goat figure on a holiday party table",
  "keyword": "white elephant gifts for men",
  "quickPicks": [

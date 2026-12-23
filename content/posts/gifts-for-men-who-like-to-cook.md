@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "updated": "2026-11-27",
  "date": "2026-11-07",
- "description": "The best gifts for men who like to cook in 2026: the MEATER Plus wireless thermometer, a Shun Classic chef's knife, Ninja Woodfire and Traeger smokers, the Ninja Artisan pizza oven, a Le Creuset Dutch oven and more, all rated 4.3 stars or higher on Amazon.",
+ "description": "The best gifts for men who like to cook in 2026: the MEATER Plus wireless thermometer, a Shun Classic chef's knife, Ninja Woodfire and Traeger smokers, the Ninja Artisan pizza oven, a Le Creuset Dutch oven and more.",
  "heroAlt": "A man slicing a smoked brisket on a maple cutting board next to a chef's knife, a red Dutch oven and a wireless meat thermometer",
  "keyword": "gifts for men who like to cook",
  "quickPicks": [

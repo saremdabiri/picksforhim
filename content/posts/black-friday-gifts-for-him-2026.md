@@ -5,7 +5,7 @@
  "pillar": "gift-guides",
  "date": "2026-10-27",
  "updated": "2026-11-28",
- "description": "The best Black Friday gifts for him in 2026, checked November 28: the Nintendo Switch 2 (40K+ bought last month), Apple Watch Series 12, Meta Quest 3S, Garmin watches with Black Friday deals, a Traeger grill and a DEWALT drill set, all rated 4.4 stars or higher and sold by Amazon.com, the brand or an authorized dealer.",
+ "description": "The best Black Friday gifts for him in 2026, checked November 28: the Nintendo Switch 2 (40K+ bought last month), Apple Watch Series 12, Meta Quest 3S, Garmin watches with Black Friday deals, a Traeger grill and a DEWALT drill set.",
  "heroAlt": "Wrapped gifts in black paper with gold ribbon beside headphones, a watch and a game controller",
  "keyword": "black friday gifts for him 2026",
  "quickPicks": [
