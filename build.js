@@ -197,7 +197,7 @@ function trimSentence(p) {
     const cut = Math.max(...[',', ';', ':', ' - ', ' – ', ' — ', ' with ', ' rated ', ' and ', ' (', ' that ', ' which '].map((c) => s.lastIndexOf(c, idx)));
     if (cut < 25) return '';
     const tail = (p.match(/[.!?]+["')\]*_]*\s*$/) || ['. '])[0];
-    s = s.slice(0, cut).replace(/[\s,;:(–—-]+$/, '') + tail;
+    s = s.slice(0, cut).replace(/[\s,;:(–—-]+$/, '').replace(/(?:[\s,;:]+(?:and|or|all|with|by|each|both))+$/i, '') + tail; // W-42 (Dec 23): never leave a dangling joining word ('Sold by X and.' / ', all.')
   }
   return AMZ_DATA.test(s) ? '' : s;
 }
@@ -440,8 +440,11 @@ const checklistForm = (cta) => `<form class="cl-form" action="${FORM_ACTION}" me
 const checklistBox = `<section class="cl-box"><p class="eyebrow">Free download</p><h2>The 2026 Holiday Gift Checklist</h2><p>A printable list to plan every person, budget and order date, plus our best gift ideas. Enter your email and it's yours.</p>${checklistForm('Send me the checklist')}<p class="cl-small"><a href="/holiday-gift-checklist/">See what's in the checklist and how to use it →</a></p></section>`;
 // ---------- load posts ----------
 const postDir = path.join(ROOT, 'content/posts');
+const RATING_SOURCE_POSTS = new Set(); // W-42 (d): source posts that still hold rating/review wording the scrubber hides
 const posts = fs.readdirSync(postDir).filter((f) => f.endsWith('.md')).map((file) => {
-  const { data, body } = scrubParsed(parseFrontMatter(fs.readFileSync(path.join(postDir, file), 'utf8')));
+  const rawPost = fs.readFileSync(path.join(postDir, file), 'utf8');
+  if (AMZ_DATA.test(rawPost)) RATING_SOURCE_POSTS.add(file);
+  const { data, body } = scrubParsed(parseFrontMatter(rawPost));
   const slug = data.slug || file.replace(/\.md$/, '');
   if (config.titleOverrides && config.titleOverrides[slug]) data.title = config.titleOverrides[slug]; // shorter titles, Dec 16 2026 (URLs unchanged)
   if (data.draft) return null;
@@ -859,6 +862,7 @@ write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 // ---------- report ----------
 console.log(`Built ${posts.length} posts, ${config.pillars.length} categories, ${pages.length} pages → dist/`);
 if (warnings.length) console.log(`Note: ${warnings.length} product(s) need verification`);
+if (typeof RATING_SOURCE_POSTS !== 'undefined') console.log('Rating-source count (W-42): ' + RATING_SOURCE_POSTS.size + ' source post(s) still contain Amazon rating/review wording (hidden by the scrubber; clean when the page is edited anyway)');
 write('compliance-report.txt', COMPLIANCE_HITS.length ? COMPLIANCE_HITS.join('\n') + '\n' : 'OK: 0 Amazon rating, review, bestseller or availability phrases in generated files\n');
 if (COMPLIANCE_HITS.length) console.log('Amazon compliance: ' + COMPLIANCE_HITS.length + ' file(s) flagged, see dist/compliance-report.txt');
 { const fresh = RESIDUE_HITS.filter((h) => !RESIDUE_BASELINE.has(h)); const gone = [...RESIDUE_BASELINE].filter((h) => !RESIDUE_HITS.includes(h));
