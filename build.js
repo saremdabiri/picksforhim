@@ -410,6 +410,7 @@ function fmtDate(iso) {
   return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }
 function affiliateUrl(p) {
+  if (p.paused || p.safetyHold) { errors.push(`product "${p.id}" is paused for safety (${p.paused || p.safetyHold}) but a page links to it`); return '#'; }
   let url = p.url;
   if (config.amazonTag && /amazon\./.test(url) && !/[?&]tag=/.test(url)) {
     url += (url.includes('?') ? '&' : '?') + 'tag=' + encodeURIComponent(config.amazonTag);
@@ -551,8 +552,9 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <p class="footer-disclosure">${esc(config.siteName)} is reader-supported. Some links on this site are affiliate links, which means we may earn a small commission if you buy through them, at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. <a href="/affiliate-disclosure/">Read our full disclosure</a>.</p>
+    <p class="footer-legal">Our guides are general information, not professional advice, and we don't make, sell or test the products we cover unless a page says so. Check the maker's instructions, safety notices and recalls before you buy or use a product. See our <a href="/terms/">Terms &amp; Disclaimers</a>.</p>
     <nav class="footer-links" aria-label="Site">
-      <a href="/about/">About</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy Policy</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a>
+      <a href="/about/">About</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy/">Privacy &amp; Cookies</a><a href="/terms/">Terms &amp; Disclaimers</a><a href="/editorial-policy/">Editorial &amp; Safety Policy</a><a href="/contact/">Contact &amp; Safety Reports</a><a href="/rss.xml">RSS</a>
     </nav>
     ${popularHtml}
     ${config.sister?`<p class="sister">Shopping for someone else? <a href="${config.sister.url}">${esc(config.sister.name)} →</a></p>`:''}<p class="copyright">© ${YEAR} ${esc(config.siteName)}</p>
@@ -582,6 +584,29 @@ function printableCard(pr) {
   return `<article class="card"><a class="card-link" href="${esc(pr.url)}" rel="noopener" target="_blank">
     <img src="${pr.image}" alt="${esc(pr.name)} printable preview" width="900" height="675" loading="lazy">
     <div class="card-body"><span class="eyebrow">Printable · Etsy</span><h3>${esc(pr.name)}</h3><p>${esc(pr.blurb)}</p><span class="shop-link">See it on Etsy →</span></div></a></article>`;
+}
+
+
+// Contextual safety notes (legal + product-safety audit, Dec 23 2026; permanent part of the build).
+// Matched on slug + title + keyword; at most 2 notes per guide, shown right after the affiliate disclosure.
+// To add a category, add a rule here; every future guide that matches gets the note automatically.
+const SAFETY_RULES = [
+  [/\b(led|light[- ]therapy|face mask|microcurrent|skin ?care device|hair (dryer|tool|straightener)|airwrap|flexstyle|dyson|shark|curling|ipl|laser hair)\b/i, 'Beauty and skin devices: follow the maker\'s instructions and warnings. Heated styling tools can burn. Light-therapy and skin devices are not medical treatment; ask a dermatologist or doctor first if you have a skin condition, are pregnant or take medication that makes skin sensitive to light.'],
+  [/\b(walking pad|treadmill|fitness|exercise|massage gun|workout|rowing|bike trainer)\b/i, 'Exercise equipment: check the weight limit and space needed, keep children and pets away from moving parts, and ask a doctor before starting a new exercise routine.'],
+  [/\b(smart ring|wearable|fitness tracker|oura|ringconn|smartwatch|whoop)\b/i, 'Health readings from wearables are not a diagnosis. Talk to a doctor about any health concern.'],
+  [/\b(power station|battery|batteries|charger|generator|space heater|heated|electric blanket|ice fishing)\b/i, 'Electrical, heated and battery products: use and charge them as the maker directs, never cover, modify or leave them where they can overheat, and check for recalls.'],
+  [/\b(laser|engraver|knife|knives|grill|smoker|fire pit|torch|power tool|garage gifts)\b/i, 'Tools, lasers and cooking gear can cause burns, fires or eye injury. Read the safety instructions and use the protection the maker specifies.'],
+  [/\b(gun safe|firearm|hunting|hunters?|duck|blind)\b/i, 'Hunting and firearm-storage products: follow local laws and the maker\'s safety instructions, and keep firearms secured from children.'],
+  [/\b(teen|teens|teenage|kids?|child|children|boys|girls|baby|toddler)\b/i, 'For children and teens: check the maker\'s age guidance and small-part, battery and choking warnings, and supervise use where needed.'],
+  [/\b(whiskey|whisky|wine|bourbon|cocktail|beer|spirits|food|snack|chocolate|coffee|tea)\b/i, 'Food and drink gifts: check ingredients for allergies. Alcohol gifts are only for adults of legal drinking age.'],
+  [/\b(candles?|wax melt|fireplace)\b/i, 'Candles and open flames: never leave them burning unattended, and keep them away from children, pets and anything that can catch fire.'],
+  [/\b(supplement|vitamin|protein powder|gummies)\b/i, 'Supplements are not evaluated by the FDA to diagnose, treat, cure or prevent disease. Ask a doctor or pharmacist before use.'],
+];
+function safetyNotes(post) {
+  const hay = [post.slug, post.title, post.keyword].filter(Boolean).join(' ').replace(/-/g, ' ');
+  const notes = SAFETY_RULES.filter(([re]) => re.test(hay)).slice(0, 2).map(([, t]) => t);
+  if (!notes.length) return '';
+  return `<aside class="safety-note" aria-label="Safety note"><strong>Safety note:</strong> ${notes.map(esc).join(' ')} <a href="/editorial-policy/">How we handle product safety</a>.</aside>`;
 }
 
 const disclosureTop = `<p class="disclosure-note"><strong>Heads up:</strong> this post contains affiliate links. If you buy through them we may earn a commission, at no extra cost to you. <a href="/affiliate-disclosure/">Learn more</a>.</p>`;
@@ -661,6 +686,7 @@ for (const post of posts) {
   <h1>${esc(post.title)}</h1>
   <p class="post-meta">${post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)} · ${esc((CAT_OF[post.slug] || pillar).name)} · By <a href="/about/">Sarem</a></p>
   ${disclosureTop}
+  ${safetyNotes(post)}
   <img class="hero" src="${heroUrl(post)}" alt="${esc(post.heroAlt || post.title)}" width="1200" height="630">
   <div class="prose">${tidyTables(markdown(post.intro), post.slug)}</div>
   ${post.promo ? promoBox(post.promo) : ''}
@@ -756,6 +782,13 @@ if (printables.length) {
   write('printables/index.html', layout({ title: 'Printables', description: 'Pet care planners, checklists and cards for dog and cat owners. Instant download.', urlPath: '/printables/', body }));
 }
 
+
+// Contact + safety-report form (Dec 23 2026): posts to the shared Fur & Nest form handler as picks-<siteKey>-contact.
+const contactForm = `<form class="contact-form" action="${FORM_ACTION}" method="post"><input type="hidden" name="form-name" value="picks-${config.siteKey}-contact"><input type="text" name="company" tabindex="-1" autocomplete="off" class="cl-hp" aria-hidden="true"><label for="cf-name">Name (optional)</label><input id="cf-name" type="text" name="name" autocomplete="name"><label for="cf-email">Email (so we can reply)</label><input id="cf-email" type="email" name="email" required autocomplete="email"><label for="cf-msg">Message (for a safety concern, include the product and the page)</label><textarea id="cf-msg" name="message" rows="6" required></textarea><button type="submit">Send message</button></form><p class="cl-small">We use what you send only to reply. See our <a href="/privacy/">Privacy &amp; Cookie Policy</a>. For an emergency, contact emergency services.</p>`;
+for (const req of ['terms', 'editorial-policy', 'privacy', 'affiliate-disclosure', 'contact']) {
+  if (!fs.existsSync(path.join(ROOT, 'content/pages', `${req}.md`))) errors.push(`required legal page content/pages/${req}.md is missing (legal audit Dec 23 2026)`);
+}
+
 // Static pages (content/pages/*.md, front matter: title, description, slug)
 const pageDir = path.join(ROOT, 'content/pages');
 const pages = fs.readdirSync(pageDir).filter((f) => f.endsWith('.md')).map((file) => {
@@ -774,7 +807,7 @@ const pages = fs.readdirSync(pageDir).filter((f) => f.endsWith('.md')).map((file
     }
   }
   if (data.slug === 'contact') {
-
+    html += contactForm;
   }
   write(`${data.slug}/index.html`, layout({ title: data.title, description: data.description, urlPath: `/${data.slug}/`,
     body: `<article class="page wrap-narrow"><h1>${esc(data.title)}</h1><div class="prose">${html}</div></article>` }));
