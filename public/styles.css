@@ -255,3 +255,10 @@ a:hover { color: var(--gold); }
 @media (pointer: coarse) { .btn-small { padding-top: 11px; padding-bottom: 11px; } .btn { min-height: 44px; } }
 /* First purchase option higher on phones (Dec 22, 2026, W-40 mobile test): smaller H1 and tighter quick-picks spacing; disclosure stays above the first buy button. */
 @media (max-width: 560px) { .post h1 { font-size: 1.75rem; } .quick-picks { margin: 14px 0; } .quick-picks h2 { margin: .4em 0 .1em; } .quick-picks li { padding: 10px 0; gap: 8px; } }
+
+/* legal + safety audit Dec 23 2026 */
+.safety-note{margin:12px 0 16px;padding:10px 14px;border-left:4px solid #c9a65c;background:rgba(201,166,92,.08);font-size:.92rem;line-height:1.5}
+.footer-legal{font-size:.85rem;opacity:.85;margin:8px 0}
+.contact-form{display:grid;gap:8px;max-width:520px;margin:16px 0}
+.contact-form input,.contact-form textarea{padding:10px 12px;border:1px solid #c9a65c;border-radius:8px;font-size:16px;max-width:100%;box-sizing:border-box;width:100%}
+.contact-form button{justify-self:start;padding:12px 22px;border:0;border-radius:999px;background:#c9a65c;color:#141210;font-weight:600;font-size:16px;cursor:pointer}
