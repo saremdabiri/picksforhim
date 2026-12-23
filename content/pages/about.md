@@ -13,13 +13,14 @@ We don't test the products on this site, and we don't pretend to. {{siteName}} i
 
 - **Start with the person, not the product.** Who the gift is for, what he already has and what the occasion is decide what belongs on the list.
 - **Read the listing and the maker's own information.** Sizes, compatibility, what's in the box and what needs a subscription come from the product listing and, where available, the manufacturer's specs or help pages.
-- **Look for a strong owner-review record.** We favor established brands and products with a high rating across a large number of owner reviews, and pass on products with thin or weak review histories.
+- **Check the track record and safety record.** We favor established brands with clear documentation and support, and we check official recall information and independent reports before recommending products in safety-sensitive categories.
 - **Check availability and keep checking.** We confirm a product is available before linking it and recheck guides over time. When a product goes unavailable or a detail turns out to be wrong, we fix the guide.
 - **Explain what to look for**, so you can judge any option, not only the ones we list.
 
 ## What we don't do
 
-- No fake reviews, ratings or "we tried it" stories. When we say something is popular or highly rated, that is what we mean.
+- No fake reviews or "we tried it" stories, and we don't quote star ratings, review counts or popularity claims.
+- Commissions never override a safety concern. Our full rules are in the [Editorial, Review and Product Safety Policy](/editorial-policy/).
 - No printed prices. Prices change constantly, so the buttons take you to the current price.
 - No cosmetic date bumps. A guide's "Updated" date changes only when its content really changes.
 
