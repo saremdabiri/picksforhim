@@ -231,6 +231,43 @@ const COMPLIANCE_HITS = [];
 // Never weaken or remove this check.
 const IDENTITY_LEAK = new RegExp('\\b' + String.fromCharCode(97, 109, 105, 114) + '\\b|' + String.fromCharCode(100, 97, 98, 105, 114, 105) + '|\\bsarum\\b', 'i'); // same pattern as before, stored as char codes
 const IDENTITY_HITS = [];
+// ---------- Post-filter residue guard (R25, owner Dec 23, 2026) ----------
+// The compliance scrubber deletes rating/review/seller wording. When it removes part of a sentence it can leave
+// an incomplete heading ('...Tote: the'), an empty pick description, an empty FAQ answer, a sentence that stops
+// mid-clause ('... and.') or a meta description ending ', all.'. This check runs on every generated indexable page
+// AFTER scrubbing. Any hit fails the build unless the page+hit is listed in data/residue-baseline.json (known
+// defects awaiting a source fix; that list may only shrink). Fix the SOURCE text; never weaken this check.
+const RES_T = (s) => String(s || '').replace(/<\/?(?:div|p|li|br|td|th|tr|h\d|ul|ol|section|details|summary|figure|figcaption)\b[^>]*>/gi, ' ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
+const RES_DANGLING = /(?:[:,;(&\-–—]|\b(?:the|a|an|and|or|of|than|which|but|nor))$/i;
+const RES_DOT = /\b(?:the|a|an|and|or|than|but|nor|was|were)\.$|,\s*all\.$|\b(?:are|is) all\.$|,\s*\.$|\s\.$|\.\s*\.$|\(\s*\)|\s,/i;
+function residueCheck(rel, html) {
+  const out = [];
+  if (/<meta name="robots" content="[^"]*noindex/i.test(html)) return out; // redirect stubs / consolidated pages
+  if (/(^|\/)thanks\/index\.html$/.test(rel)) return out; // form confirmation pages (not in the sitemap)
+  const body = html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '');
+  for (const m of body.matchAll(/<h([1-4])[^>]*>([\s\S]*?)<\/h\1>/gi)) { const t = RES_T(m[2]).replace(/^\d+/, '').trim(); if (!t || t.length < 3 || RES_DANGLING.test(t)) out.push('heading: ' + RES_T(m[2]).slice(-70)); }
+  for (const m of body.matchAll(/<div class="pick"[^>]*>([\s\S]*?)(?=<div class="pick-product"|<div class="pick"[^>]*>|$)/gi)) {
+    const prose = [...m[1].matchAll(/<p(?=[\s>])[^>]*>([\s\S]*?)<\/p>/gi)].map((x) => RES_T(x[1])).filter((x) => x && !/^(Best for|Skip it if|Good to know|Note)\b/i.test(x));
+    if (!prose.some((x) => x.length >= 25)) out.push('empty pick description: ' + RES_T((m[1].match(/<h3[^>]*>([\s\S]*?)<\/h3>/i) || [])[1]).slice(0, 70));
+  }
+  for (const m of body.matchAll(/<details[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi)) if (RES_T(m[2]).length < 15) out.push('empty FAQ answer: ' + RES_T(m[1]).slice(0, 70));
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+    let j; try { j = JSON.parse(m[1]); } catch { continue; }
+    const walk = (o) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o)) return o.forEach(walk); if (o['@type'] === 'Question') { const a = RES_T(o.acceptedAnswer && o.acceptedAnswer.text); if (a.length < 15 || RES_DOT.test(a)) out.push('FAQ JSON-LD answer: ' + RES_T(o.name).slice(0, 70)); } Object.values(o).forEach(walk); };
+    walk(j);
+  }
+  const vis = body.replace(/<script[\s\S]*?<\/script>/gi, '');
+  for (const m of vis.matchAll(/<(p|li|td|dd|summary|figcaption|blockquote)(?=[\s>])[^>]*>([\s\S]*?)<\/\1>/gi)) { const t = RES_T(m[2]); if (t.length > 3 && (RES_DOT.test(t) || /\b(?:and|or|the)\.\s+[A-Z*]/.test(t))) out.push('truncated sentence: ' + t.slice(-80)); }
+  if (/class="pick"|<article/i.test(body)) for (const re of [/<meta name="description" content="([^"]*)"/i, /<meta property="og:description" content="([^"]*)"/i]) {
+    const mm = html.match(re); const t = mm ? RES_T(mm[1]) : '';
+    if (!mm || t.length < 30 || RES_DOT.test(t) || (!/[.!?]$/.test(t) && RES_DANGLING.test(t))) out.push((re.source.includes('og:') ? 'og:description' : 'meta description') + ': "' + t.slice(-70) + '"');
+  }
+  return [...new Set(out)].map((x) => rel.replace(/index\.html$/, '') + ' :: ' + x);
+}
+const RESIDUE_HITS = [];
+const residueBaselineFile = path.join(path.dirname(fileURLToPath(import.meta.url)), 'data/residue-baseline.json');
+const RESIDUE_BASELINE = new Set(fs.existsSync(residueBaselineFile) ? JSON.parse(fs.readFileSync(residueBaselineFile, 'utf8')) : []);
+// ----------------------------------------------------------------------
 // ---------- Pre-publication guard (added Dec 17, 2026; owner directive section 11 + Dec 17 instructions) ----------
 // Runs on every generated HTML page through complianceCheck(); hits go to COMPLIANCE_HITS, so a strict build FAILS and nothing deploys.
 // 1) Amazon rating / review-count / sales-volume / price-drop claims that AMZ_DATA does not already catch.
@@ -353,6 +390,7 @@ function write(rel, content) {
   if (rel.endsWith('.html')) content = rewriteHtml(content);
   // Page-level Awin attribution (Dec 22, 2026, recovery directive W-37): every awin1 cread.php link gets clickref=<siteKey>-<page slug> unless it already has one.
   if (rel.endsWith('.html')) { const ref = ((config.siteKey || 'site') + '-' + (rel.replace(/(^|\/)index\.html$/, '').replace(/\/$/, '') || 'home').replace(/\//g, '-')).slice(0, 50); content = content.replace(/href="(https:\/\/www\.awin1\.com\/cread\.php\?[^"]*)"/g, (m, u) => { if (/[?&](amp;)?clickref=/.test(u)) return m; const amp = u.includes('&amp;') ? '&amp;' : '&'; const i = u.search(/&(amp;)?ued=/); const ins = amp + 'clickref=' + encodeURIComponent(ref); return 'href="' + (i >= 0 ? u.slice(0, i) + ins + u.slice(i) : u + ins) + '"'; }); }
+  if (rel.endsWith('.html')) RESIDUE_HITS.push(...residueCheck(rel, content));
   const idm = String(content).match(IDENTITY_LEAK);
   if (idm) IDENTITY_HITS.push(rel + ': ...' + String(content).slice(Math.max(0, idm.index - 40), idm.index + 20).replace(/\s+/g, ' ') + '...');
   const file = path.join(DIST, rel);
@@ -790,6 +828,10 @@ console.log(`Built ${posts.length} posts, ${config.pillars.length} categories, $
 if (warnings.length) console.log(`Note: ${warnings.length} product(s) need verification`);
 write('compliance-report.txt', COMPLIANCE_HITS.length ? COMPLIANCE_HITS.join('\n') + '\n' : 'OK: 0 Amazon rating, review, bestseller or availability phrases in generated files\n');
 if (COMPLIANCE_HITS.length) console.log('Amazon compliance: ' + COMPLIANCE_HITS.length + ' file(s) flagged, see dist/compliance-report.txt');
+{ const fresh = RESIDUE_HITS.filter((h) => !RESIDUE_BASELINE.has(h)); const gone = [...RESIDUE_BASELINE].filter((h) => !RESIDUE_HITS.includes(h));
+  write('residue-report.txt', (RESIDUE_HITS.length ? RESIDUE_HITS.join('\n') : 'OK: 0 post-filter residue hits') + '\n' + (gone.length ? '\nFIXED (remove from data/residue-baseline.json):\n' + gone.join('\n') + '\n' : ''));
+  if (RESIDUE_HITS.length) console.log('Residue guard (R25): ' + RESIDUE_HITS.length + ' hit(s), ' + (RESIDUE_HITS.length - fresh.length) + ' known in data/residue-baseline.json; see dist/residue-report.txt');
+  if (fresh.length) errors.push('Residue guard (R25): ' + fresh.length + ' NEW incomplete heading / empty pick / empty FAQ / truncated sentence / malformed description after compliance filtering (fix the source text): ' + fresh.slice(0, 5).join(' | ')); }
 if (IDENTITY_HITS.length) errors.push('Identity guard: ' + IDENTITY_HITS.length + ' generated file(s) contain the owner\'s first name, surname or "Sarum" (public name is Sarem only): ' + IDENTITY_HITS.slice(0, 5).join(' | '));
 if (COMPLIANCE_STRICT && COMPLIANCE_HITS.length) errors.push('Amazon compliance: ' + COMPLIANCE_HITS.length + ' generated file(s) still contain Amazon ratings, reviews, bestseller or availability wording (see compliance-report.txt)');
 if (errors.length) {
