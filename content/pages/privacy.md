@@ -22,7 +22,7 @@ Our pages link to other websites. We're not responsible for their content or pri
 
 ## Your choices
 
-You can block or delete cookies in your browser settings. To ask us to delete a message you sent, email {{contactEmail}}.
+You can block or delete cookies in your browser settings. To ask us to delete a message you sent, use our [contact form](/contact/).
 
 ## Changes
 
