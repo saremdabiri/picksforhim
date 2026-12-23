@@ -33,7 +33,7 @@
   {
    "title": "Game night for two: Nintendo Switch 2",
    "product": "nintendo-switch-2",
-   "text": "The most-bought console of the season, with two Joy-Con controllers in the box so you can play together on the couch from Christmas morning. 20,000+ bought last month, rated 4.8 stars, sold by Amazon.com."
+   "text": "Nintendo's new console comes with two Joy-Con controllers in the box, so you can play together on the couch from Christmas morning."
   },
   {
    "title": "For his commute and long flights: AirPods Max 2",

@@ -4,7 +4,7 @@
  "slug": "stocking-stuffers-for-teen-boys",
  "pillar": "gift-guides",
  "date": "2026-11-27",
- "description": "",
+ "description": "Stocking stuffers for teen boys 2026: the LEGO Star Wars Gingerbread AT-AT, AirPods 5, an Apple AirTag, an Anker MagGo power bank, a Ridge wallet, a Switch 2 Pro Controller, a first cologne and a Carhartt beanie.",
  "heroAlt": "A Christmas stocking on a mantel filled with small wrapped gifts",
  "keyword": "stocking stuffers for teen boys",
  "quickPicks": [
@@ -66,10 +66,6 @@
   {
    "q": "What are good stocking stuffers for teen boys?",
    "a": "Good stocking stuffers for teen boys are small things they'll actually use: the LEGO Star Wars Gingerbread AT-AT, AirPods 5, an Apple AirTag, an Anker MagGo power bank, a Ridge wallet, a Switch 2 Pro Controller, a first cologne like Acqua di Giò, or a Carhartt beanie."
-  },
-  {
-   "q": "What is the most popular stocking stuffer for teen boys in 2026?",
-   "a": ""
   },
   {
    "q": "What is a good expensive stocking stuffer for a teenage boy?",

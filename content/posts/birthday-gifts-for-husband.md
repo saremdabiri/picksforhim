@@ -53,7 +53,7 @@
   {
    "title": "A classic he'll reach for daily: Armani Acqua di Giò",
    "product": "armani-acqua-di-gio",
-   "text": "The fresh, aquatic cologne that's been a bestseller for decades, an easy pick if he prefers something lighter than an amber scent. Rated 4.7 stars by over 26,000 buyers, sold by Armani beauty."
+   "text": "A fresh, aquatic cologne that has been around since 1996, an easy pick if he prefers something lighter than an amber scent."
   }
  ],
  "faq": [

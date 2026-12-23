@@ -67,10 +67,6 @@
   {
    "q": "Apple Watch or Garmin: which should I buy him?",
    "a": "An Apple Watch is the better smartwatch: apps, calls, texts and Apple Pay. A Garmin is the better training and adventure watch, with longer battery life and deeper sport data. Pick by how he spends his weekends."
-  },
-  {
-   "q": "Are these wearable tech gifts sold by Amazon?",
-   "a": "Yes. Every pick on this page was shipped and sold by Amazon.com when we checked, which makes returns and warranty claims simple."
   }
  ],
  "pinTag": "Wearable Tech Gifts for Men",

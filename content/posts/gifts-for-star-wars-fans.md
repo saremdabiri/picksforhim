@@ -66,7 +66,7 @@
   },
   {
    "q": "What is the best Star Wars gift under 100 dollars?",
-   "a": "The LEGO Millennium Falcon 75375 and the N-1 Starfighter are both well under 100 dollars and rated 4.9 stars."
+   "a": "The LEGO Millennium Falcon 75375 and the N-1 Starfighter are both well under 100 dollars."
   }
  ],
  "pinTag": "Gifts for Star Wars Fans",

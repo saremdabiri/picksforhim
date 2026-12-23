@@ -15,9 +15,9 @@
  "listHeading": "The safes worth owning",
  "items": [
   {
-   "title": "BILLCONCH biometric safe: the best-seller",
+   "title": "BILLCONCH biometric safe: the bedside pick",
    "product": "billconch-biometric-safe",
-   "text": "Opens with a fingerprint or a PIN, with a carbon-steel shell and a built-in LED light so you can see inside at night. It holds two standard pistols, or jewelry and cash, and it is one of the best-selling handgun safes on Amazon, with thousands of reviews and 3K+ bought in the past month.\n\n**Best for:** a bedside handgun in a home with children or guests.\n\n**Consider:** register several fingerprints, including from your other hand."
+   "text": "Opens with a fingerprint or a PIN, with a carbon-steel shell and a built-in LED light so you can see inside at night. It holds two standard pistols, or jewelry and cash.\n\n**Best for:** a bedside handgun in a home with children or guests.\n\n**Consider:** register several fingerprints, including from your other hand."
   },
   {
    "title": "Amazon Basics 1.8 cu ft home safe: room for more",
@@ -25,9 +25,9 @@
    "text": "When a nightstand box is too small, this steel home safe gives 1.8 cubic feet for pistol cases, documents and valuables in one locked place. It has an 8-gauge steel door, two live-door bolts, a programmable keypad with a backup key, an interior shelf and pre-drilled holes to anchor it to the floor or wall. Sold by Amazon, 4.6 stars from over 30,000 reviews.\n\n**Best for:** owners who want one bolted-down spot for several items, not quick bedside access."
   },
   {
-   "title": "BILLCONCH fingerprint safe: the crowd favorite",
+   "title": "BILLCONCH fingerprint safe: the app-connected pick",
    "product": "billconch-fingerprint-safe",
-   "text": "One of the most-reviewed handgun safes on Amazon, with fingerprint, keypad and app access. A sensible, well-proven option for the nightstand or closet shelf.\n\n**Best for:** a first safe, or one for each floor of the house."
+   "text": "A handgun safe with fingerprint, keypad and app access. A sensible option for the nightstand or closet shelf.\n\n**Best for:** a first safe, or one for each floor of the house."
   },
   {
    "title": "STOPBOX: no batteries, no electronics",

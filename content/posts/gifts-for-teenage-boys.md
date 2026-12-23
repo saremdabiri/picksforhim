@@ -59,7 +59,7 @@
  "faq": [
   {
    "q": "What are the best Christmas gifts for teenage boys in 2026?",
-   "a": "Tech tops the list: the Nintendo Switch 2, Meta Quest 3S, AirPods 5, Beats Solo 4 headphones and a JBL Flip 7 speaker are all rated 4.5 stars or higher and widely bought this season."
+   "a": "Tech tops the list: the Nintendo Switch 2, Meta Quest 3S, AirPods 5, Beats Solo 4 headphones and a JBL Flip 7 speaker are gifts teens use every day."
   },
   {
    "q": "What is a good Christmas gift for a 14 to 16 year old boy?",

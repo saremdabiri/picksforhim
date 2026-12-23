@@ -65,7 +65,7 @@
   },
   {
    "q": "When should I buy stocking stuffers?",
-   "a": "Early. The best-selling items, like AirPods and AirTags, often sell out or ship late in mid-December."
+   "a": "Early. Popular small tech like AirPods and AirTags can ship late or go out of stock in mid-December, so order the week after Thanksgiving if you can."
   }
  ],
  "pinTag": "Stocking Stuffers for Men",

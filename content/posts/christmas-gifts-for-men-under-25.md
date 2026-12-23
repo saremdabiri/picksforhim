@@ -4,7 +4,7 @@
  "slug": "christmas-gifts-for-men-under-25",
  "pillar": "gift-guides",
  "date": "2026-11-24",
- "description": "",
+ "description": "Christmas gifts for men under 25 dollars: a Carhartt A18 beanie, an Anker 10,000mAh power bank, rechargeable hand warmers, LED work lights, a magnetic pickup tool, golf socks, a Catfather whiskey glass and The Screaming Goat.",
  "heroAlt": "A small stack of wrapped Christmas gifts beside a knit beanie, a power bank and a pair of hand warmers on a wooden table",
  "keyword": "christmas gifts for men under 25",
  "quickPicks": [
