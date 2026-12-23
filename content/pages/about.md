@@ -7,6 +7,8 @@
 
 {{siteName}} is run by Sarem. Sarem also runs [Fur & Nest](https://thefurandnest.com/about/), a home-and-gear site for people who live with dogs and cats, and the sister site [Picks for Her](https://picksforher.com/). At home he shares the house with a Belgian Malinois, a German Shepherd and three cats, which is why Fur & Nest exists. On {{siteName}}, Sarem sets the rules below for how every guide is put together and what is allowed on the site.
 
+Research and writing here are AI-assisted (Sarem uses AI tools, including Anthropic's Claude, to gather manufacturer information and draft and update guides); see [how we use AI](/editorial-policy/).
+
 ## How picks are chosen: research, not product testing
 
 We don't test the products on this site, and we don't pretend to. {{siteName}} is research-based. For each guide we:

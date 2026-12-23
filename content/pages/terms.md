@@ -1,7 +1,7 @@
 ---
 {"title": "Terms of Use and Disclaimers", "slug": "terms", "description": "The terms for using {{siteName}}: what our guides are and aren't, third-party products and merchants, no warranty, limitation of liability and how to contact us."}
 ---
-*Effective December 23, 2026.*
+*Effective December 23, 2026 (updated the same day).*
 
 These terms apply to your use of {{siteName}} (the "site"). By using the site you agree to them. If you don't agree, please don't use the site. They work together with our [Privacy and Cookie Policy](/privacy/), [Affiliate and Advertising Disclosure](/affiliate-disclosure/) and [Editorial, Review and Product Safety Policy](/editorial-policy/).
 
@@ -17,9 +17,14 @@ These terms apply to your use of {{siteName}} (the "site"). By using the site yo
 - **No professional advice.** Nothing on the site is medical, health, dental, dermatological, fitness, nutritional, legal, financial, electrical or other professional advice. For health questions, including skin care devices, light therapy, wearables that report health data, exercise equipment and anything you eat, drink or apply to your body, talk to a qualified professional. Wearables and apps that show health readings are not a diagnosis.
 - **Check before you buy and use.** Before buying or using any product, check the current specifications, compatibility, age and size limits, instructions, safety notices and any recalls (for example at [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls)). Follow the manufacturer's instructions and supervise use where a product calls for it, especially around children.
 
-## Third-party products and merchants
+## We don't sell products
 
-We do not make, sell, ship, install, repair, service or control the products we write about, unless a page clearly says otherwise. When you buy, you buy from a third-party merchant (such as Amazon or a brand's own store) under that merchant's terms. The manufacturer and seller are responsible for their products, prices, product descriptions, warranties, delivery, returns, refunds and customer support. Please take questions or claims about a product or an order to them.
+{{siteName}} is an independent affiliate publishing website. We are not a manufacturer, retailer, distributor, installer or service provider for the products we write about.
+
+- **We don't sell or supply products** and we don't process purchases or payments. When you click through and buy, the purchase is a transaction between you and the third-party retailer (for example Amazon or a brand's own store), under that retailer's terms.
+- **We don't provide refunds, returns, replacements, repairs, servicing or product warranties.** Any warranty comes from the manufacturer or seller.
+- **We don't guarantee** the safety, suitability, quality, effectiveness, compatibility or performance of any third-party product.
+- **Questions, complaints, warranty claims, returns and refunds** about a product or an order should go to the retailer you bought from or to the manufacturer. They control the product, its instructions and its support.
 
 ## Links to other websites
 
@@ -31,11 +36,11 @@ The site and everything on it are provided "as is" and "as available". To the ma
 
 ## Limitation of liability
 
-To the maximum extent permitted by applicable law, Sarem and anyone working on the site will not be liable for any loss or damage arising from your use of the site, its content or any product, merchant or website we link to. This includes personal injury, injury to or death of an animal, property damage, product malfunctions or defects, financial loss, lost data, and indirect, incidental, special or consequential damages, even if we were told such damage was possible.
+To the maximum extent permitted by applicable law, {{siteName}}, Sarem and anyone working on the site exclude all liability, and will not be liable, for any loss or damage arising from your use of the site, its content or any product, merchant or website we link to. This includes personal injury, injury to or death of an animal, property damage, product malfunctions or defects, financial loss, lost data, and indirect, incidental, special or consequential damages, even if we were told such damage was possible.
 
-Where liability can't be excluded but can be limited, our total liability to you for all claims relating to the site is limited to 100 US dollars.
+Where applicable law does not allow liability to be excluded entirely, our liability is limited to the minimum extent that law permits.
 
-**Your legal rights.** Some places don't allow certain warranties or liabilities to be excluded or limited, so some of the above may not apply to you. Nothing in these terms limits or excludes any liability that can't legally be limited or excluded, or any rights you have as a consumer that can't be waived by contract.
+**Your legal rights.** Some places don't allow certain warranties or liabilities to be excluded or limited, so some of the above may not apply to you. Nothing in these terms or in any of our other policies limits or excludes any liability that can't legally be limited or excluded, or any rights you have as a consumer that can't be waived by contract.
 
 ## Content, trademarks and images
 
@@ -51,7 +56,7 @@ We may update these terms. The effective date at the top shows the current versi
 
 ## Governing law
 
-These terms are governed by the laws of the State of Florida, USA, without regard to its conflict-of-law rules, except where the law of the place you live gives you protections that can't be waived.
+Subject to applicable law, these terms are governed by the laws of the State of Florida, USA, without regard to its conflict-of-law rules. This does not take away any protection that the law of the place you live gives you and that can't be waived by agreement.
 
 ## Contact
 

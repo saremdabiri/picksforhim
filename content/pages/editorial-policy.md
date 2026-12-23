@@ -1,7 +1,7 @@
 ---
 {"title": "Editorial, Review and Product Safety Policy", "slug": "editorial-policy", "description": "How {{siteName}} researches products, what we do and don't claim, how commissions are kept out of recommendations, and how we handle recalls, safety reports and corrections."}
 ---
-*Effective December 23, 2026.*
+*Effective December 23, 2026 (updated the same day).*
 
 This page explains how guides on {{siteName}} are researched and written, and what we do when a product's safety is in question.
 
@@ -12,6 +12,10 @@ This page explains how guides on {{siteName}} are researched and written, and wh
 - **No invented experience.** We don't write fake reviews, testimonials or "we tried it" stories, and we don't present owner ratings or popularity as our own testing.
 - **No typed prices.** Prices change, so we send you to the retailer for the current price.
 - **Updates.** A guide's "Updated" date changes only when its content changes. We fix errors when we find them or when readers tell us.
+
+## How we use AI
+
+Research and writing on {{siteName}} are AI-assisted. We use AI tools (including Anthropic's Claude) to gather manufacturers' published information, draft and update guides, check them against our editorial and safety rules, and maintain the site. AI can make mistakes, so we link to sources, label manufacturer statements as such, don't claim hands-on testing, and correct errors when we find them or when readers tell us. Sarem sets the rules on this page and makes the decisions on product safety.
 
 ## Independence and commissions
 

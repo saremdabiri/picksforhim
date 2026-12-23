@@ -1,7 +1,7 @@
 ---
 {"title": "Privacy and Cookie Policy", "slug": "privacy", "description": "What information {{siteName}} collects, the browser storage and cookies involved, the services we use and the choices you have."}
 ---
-*Effective December 23, 2026. Replaces the version from October 2026.*
+*Effective December 23, 2026 (updated the same day). Replaces the version from October 2026.*
 
 This policy explains what information {{siteName}} collects when you visit, how it's used and the choices you have.
 
@@ -10,7 +10,7 @@ This policy explains what information {{siteName}} collects when you visit, how 
 - **Anonymous visit counts (our own counter).** When a page loads, a small script sends our counter the page address, the website you came from (domain only, if your browser shares it), whether the screen is phone-sized or larger, and simple flags such as whether this is your first visit today and whether you clicked a shopping link. Our counter does not set cookies and does not store your IP address, browser details or any ID that identifies you. To work out "first visit today" and how you arrived, it keeps short values in your browser's local storage and session storage. The counter runs on Cloudflare, so Cloudflare processes the connection as described below.
 - **Cloudflare Web Analytics.** We use Cloudflare's privacy-focused analytics to measure page loads and performance. Cloudflare says this product doesn't use cookies or local storage to track visitors.
 - **Hosting logs.** Our pages are hosted on GitHub Pages and some services run on Cloudflare. Like any web host, they process technical data such as your IP address and browser type to deliver pages and protect against abuse, under their own privacy policies.
-- **Email you give us.** If you request our free checklist or send us a message through the contact form, we store what you submit (your email address and, for messages, your name if given and your message) in our form storage on Cloudflare. We use it only to send what you asked for or to reply to you. We may use an email service provider to deliver those emails. We don't send a newsletter, and we won't add you to one without asking.
+- **Email you give us.** If you request our free checklist or send us a message through the contact form, we store what you submit (your email address and, for messages, your name if given and your message) in our form storage on Cloudflare. We use it only to send what you asked for or to reply to you. We reply from our own email account. We don't currently use an email marketing or mailing-list service; if we ever do, we'll update this policy first. We don't send a newsletter, and we won't add you to one without asking.
 
 We do not sell your personal information, and we don't share it for targeted advertising.
 
