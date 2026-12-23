@@ -27,7 +27,7 @@
   {
    "title": "Garmin STRIKER Vivid 7cv: see what's below",
    "product": "garmin-striker-vivid-7cv",
-   "text": "Garmin sells it with a transducer, and its 7-inch screen shows ClearVü and traditional CHIRP sonar, so he sees fish, bait and structure below the boat.\n\n**Smaller boat or kayak?** The [STRIKER 4cv](https://www.amazon.com/dp/B08LF13X8B?tag=amirdabiri-20) is the compact 4-inch version."
+   "text": "Garmin sells it with a transducer, and its 7-inch screen shows ClearVü and traditional CHIRP sonar, so he sees fish, bait and structure below the boat.\n\n**Smaller boat or kayak?** The [STRIKER 4cv](https://www.amazon.com/dp/B08LF13X8B?tag=picksforhim-20) is the compact 4-inch version."
   },
   {
    "title": "Costa Brine polarized sunglasses: see into the water",

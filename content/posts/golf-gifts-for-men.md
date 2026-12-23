@@ -69,7 +69,7 @@
   {
    "title": "Best gag gift: GOODLYSPORTS toilet golf",
    "product": "goodlysports-toilet-golf",
-   "text": "A mini putting green, putter and balls that wrap around the bathroom floor. Every golfer has a friend who needs this.\n\n**Best for:** white elephant parties. Rated 4.5 stars by 1,000+ buyers, 700+ bought last month, shipped by Amazon.\n\n**Also fun:** [funny golf tees](https://www.amazon.com/dp/B07RNY735R?tag=amirdabiri-20) printed with one-liners (4.6 stars, 1,100+ reviews)."
+   "text": "A mini putting green, putter and balls that wrap around the bathroom floor. Every golfer has a friend who needs this.\n\n**Best for:** white elephant parties. Rated 4.5 stars by 1,000+ buyers, 700+ bought last month, shipped by Amazon.\n\n**Also fun:** [funny golf tees](https://www.amazon.com/dp/B07RNY735R?tag=picksforhim-20) printed with one-liners (4.6 stars, 1,100+ reviews)."
   }
  ],
  "faq": [

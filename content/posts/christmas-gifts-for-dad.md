@@ -17,7 +17,7 @@
   {
    "title": "For the grill master: Traeger Woodridge Pro",
    "product": "traeger-pro-22",
-   "text": "Most dads have a grill. Far fewer have a wood-pellet smoker that holds its temperature on its own. It turns weekend cookouts and holiday dinners into his thing. Add a [MEATER Plus](https://www.amazon.com/dp/B07H8WTFHW?tag=amirdabiri-20) wireless thermometer as a stocking stuffer."
+   "text": "Most dads have a grill. Far fewer have a wood-pellet smoker that holds its temperature on its own. It turns weekend cookouts and holiday dinners into his thing. Add a [MEATER Plus](https://www.amazon.com/dp/B07H8WTFHW?tag=picksforhim-20) wireless thermometer as a stocking stuffer."
   },
   {
    "title": "For the dad who keeps moving: Garmin Forerunner 970",

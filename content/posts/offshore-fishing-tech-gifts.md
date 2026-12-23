@@ -22,7 +22,7 @@
   {
    "title": "Garmin ECHOMAP UHD2 94sv: a 9-inch command center",
    "product": "garmin-echomap-uhd2-94sv",
-   "text": "A crisp 9-inch touchscreen with Navionics+ U.S. Coastal charts, ultra high-definition ClearVü and SideVü scanning, and the GT56 transducer in the box. An Amazon's Choice pick with dozens bought every month.\n\n**Fishes inland lakes?** The [93sv](https://www.amazon.com/dp/B0BV7GPNCM?tag=amirdabiri-20) is the same unit with U.S. Inland maps."
+   "text": "A crisp 9-inch touchscreen with Navionics+ U.S. Coastal charts, ultra high-definition ClearVü and SideVü scanning, and the GT56 transducer in the box. An Amazon's Choice pick with dozens bought every month.\n\n**Fishes inland lakes?** The [93sv](https://www.amazon.com/dp/B0BV7GPNCM?tag=picksforhim-20) is the same unit with U.S. Inland maps."
   },
   {
    "title": "Garmin quatix 8: the captain's watch",
