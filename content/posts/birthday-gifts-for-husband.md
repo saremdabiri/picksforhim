@@ -33,7 +33,7 @@
   {
    "title": "For the music lover: AirPods Max 2",
    "product": "airpods-max-2",
-   "text": "Apple's premium over-ear headphones with active noise cancellation, a luxury most husbands won't buy for themselves. Rated 4.5 stars, sold by Amazon.com."
+   "text": "Apple's premium over-ear headphones with active noise cancellation, a luxury most husbands won't buy for themselves. Comparing over-ear and in-ear options? See our [best headphones for men](/best-headphones-for-men/)."
   },
   {
    "title": "For the golfer: Garmin Approach S70",
@@ -67,7 +67,7 @@
   },
   {
    "q": "What do you get a husband who has everything for his birthday?",
-   "a": "Go for an upgrade or an experience: café-style espresso at home, noise-cancelling headphones or a fire pit you'll use together. More in [gifts for men who have everything](/gifts-for-men-who-have-everything/)."
+   "a": "Go for an upgrade or an experience: café-style espresso at home, noise-cancelling headphones or a fire pit you'll use together. More in [gifts for men who have everything](/top-10-gifts-for-men-2026/)."
   },
   {
    "q": "Are these gifts sold by Amazon or the brand?",
@@ -96,3 +96,5 @@ Every pick below was checked on Amazon this week: in stock, rated 4.4 stars or h
 - **Buy from Amazon or the brand.** For watches and fragrance, the seller matters as much as the product.
 
 More ideas: [gifts for husband](/gifts-for-husband/), [luxury gifts for husband](/luxury-gifts-for-husband/) and [birthday gifts for men](/birthday-gifts-for-men/).
+
+**Married this year?** For his first birthday as your husband, our [first-year-married gift guide](/christmas-gifts-for-husband-first-year-married/) has keepsakes that mark your first year together.
