@@ -83,6 +83,8 @@
 }
 ---
 
+**Christmas has passed?** For a birthday, an anniversary or an engagement gift, see our [engagement gifts for fiance (male)](/engagement-gifts-for-fiance/): keepsakes he'll use all year.
+
 **Looking for Christmas gifts for your fiance?** Did you know your first Christmas engaged only happens once? The best Christmas gifts for a fiance (male) mark this year: a **couple's journal** you fill in together, a **watch** he can wear on the wedding day, or something for your first home, like a **Breville espresso machine**.
 
 Every product here was checked on Amazon in November 2026 (dates on each pick): in stock with Add to Cart and rated 4.3 stars or higher. Prices change often before Christmas, so check the current price on Amazon. We haven't used every product here.
