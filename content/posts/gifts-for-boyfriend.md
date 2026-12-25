@@ -52,12 +52,12 @@
   {
    "title": "For the gamer: Nintendo Switch 2",
    "product": "nintendo-switch-2",
-   "text": "Plays on the big TV or as a handheld, with a larger 1080p screen than the original. One of the most-bought gifts on Amazon right now, rated 4.7 stars and sold by Amazon.com."
+   "text": "Plays on the big TV or as a handheld, with a larger 1080p screen than the original. If he plays on a PS5 or Xbox instead, our [GTA 6 storage guide](/gta-6-storage-upgrade/) explains which SSD or expansion card fits his console."
   },
   {
    "title": "For a nostalgic night in: LEGO Game Boy",
    "product": "lego-game-boy",
-   "text": "A life-size LEGO build of the original Game Boy for adults, with swappable Game Paks and screens. Build it together, then it lives on his desk. Rated 4.9 stars by 3,900+ buyers and sold by Amazon.com."
+   "text": "A life-size LEGO build of the original Game Boy for adults, with swappable Game Paks and screens. Build it together, then it lives on his desk. More builds for grown-ups in our [LEGO sets for adults](/lego-sets-for-adults/) guide."
   }
  ],
  "faq": [
