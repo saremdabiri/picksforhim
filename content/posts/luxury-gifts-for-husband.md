@@ -4,7 +4,7 @@
   "slug": "luxury-gifts-for-husband",
   "pillar": "gift-guides",
   "date": "2026-10-29",
-  "updated": "2026-11-11",
+  "updated": "2026-12-25",
   "description": "Don't let him see this list. 10 luxury gifts for your husband in 2026: a Swiss watch, AirPods Max 2, a Breville espresso machine, Normatec boots and more he'd never buy himself.",
   "heroAlt": "A dark gift box with a gold ribbon next to a steel watch and a cup of espresso",
   "keyword": "luxury gifts for husband",
@@ -28,7 +28,7 @@
     {
       "title": "The morning upgrade: Breville Barista Express",
       "product": "breville-barista-express",
-      "text": "An espresso machine with a built-in conical burr grinder and a steam wand, so he grinds fresh beans and pulls a real shot at home. It's one of Amazon's best-selling espresso makers.\n\n**Best for:** the husband who already spends too much at the coffee shop."
+      "text": "An espresso machine with a built-in conical burr grinder and a steam wand, so he grinds fresh beans and pulls a real shot at home.\n\n**Best for:** the husband who already spends too much at the coffee shop."
     },
     {
       "title": "The private bubble: Apple AirPods Max 2",
@@ -80,8 +80,8 @@
       "a": "A watch is the traditional choice because it marks time together, and fragrance or a fine leather wallet work well as a smaller second gift. See our [anniversary gifts for husband](/anniversary-gifts-for-husband/) guide for more."
     },
     {
-      "q": "What luxury gift should I get my husband for Christmas 2026?",
-      "a": "For Christmas, the Tissot PRX, AirPods Max 2 and the Breville Barista Express are the standouts on this list. Our [Christmas gifts for husband](/christmas-gifts-for-husband/) list adds more ideas at every budget."
+      "q": "What luxury gift should I get my husband for Valentine's Day?",
+      "a": "A signature fragrance or the Tissot PRX is the most romantic pick on this list, and a Bellroy wallet with a note tucked inside makes a thoughtful smaller gift. Valentine's Day 2027 is Sunday, February 14, so check the delivery estimate on the retailer's page before you order. Our [anniversary gifts for husband](/anniversary-gifts-for-husband/) guide has more romantic ideas."
     },
     {
       "q": "Do you list prices?",
@@ -121,7 +121,7 @@ That's the trick with luxury gifts for a husband: skip the novelty and upgrade t
 
 - **Upgrade the daily ritual.** Coffee, his commute, the watch on his wrist. The flagship version of something he uses every day gets noticed every day.
 - **Feed the hobby.** Grilling, running, hosting. Buy the centerpiece, not another accessory.
-- **Think about the occasion.** A watch suits an anniversary or a big birthday; fragrance and leather make a lovely second gift at Christmas.
+- **Think about the occasion.** A watch suits an anniversary, Valentine's Day or a big birthday; fragrance and leather make a lovely second gift for any occasion.
 - **Check the details.** Wrist size for a watch, iPhone or Android for headphones, and any membership a smart device needs.
 
 Still deciding? Browse our everyday [gifts for husband](/gifts-for-husband/), the [Christmas gifts for him](/luxury-christmas-gifts-for-him/) edit, or our [top 10 gifts for men 2026](/top-10-gifts-for-men-2026/).
