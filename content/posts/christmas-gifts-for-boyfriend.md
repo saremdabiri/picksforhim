@@ -15,9 +15,9 @@
  "listHeading": "8 Christmas gifts for your boyfriend",
  "items": [
   {
-   "title": "The first great watch: Tissot PRX Powermatic 80",
+   "title": "The first great watch: Tissot PRX 40mm (Swiss quartz)",
    "product": "tissot-prx",
-   "text": "A Swiss automatic with the integrated steel bracelet and slim 70s-inspired case that made the PRX a modern classic. It looks far more expensive than it is and goes with jeans or a suit.\n\n**Best for:** the boyfriend who still checks the time on his phone. Rated 4.6 stars by 390+ buyers, sold by Amazon.com."
+   "text": "A Swiss quartz watch with the integrated steel bracelet and slim 70s-inspired case that made the PRX a modern classic. It looks far more expensive than it is and goes with jeans or a suit.\n\n**Best for:** the boyfriend who still checks the time on his phone."
   },
   {
    "title": "Noise-cancelling luxury: AirPods Max 2",
@@ -62,7 +62,7 @@
   },
   {
    "q": "What is a good luxury Christmas gift for a boyfriend?",
-   "a": "A first Swiss automatic watch, premium headphones or a designer fragrance. They feel special, and he'll think of you every time he uses them."
+   "a": "A first Swiss watch, premium headphones or a designer fragrance. They feel special, and he'll think of you every time he uses them."
   },
   {
    "q": "What is a cute Christmas gift for a boyfriend?",
@@ -100,7 +100,7 @@ Every pick below was re-checked on Amazon on November 4, 2026: in stock with Add
 
 | Gift | Type | Best for | Rating (checked Nov 4) |
 |---|---|---|---|
-| Tissot PRX Powermatic 80 | Swiss automatic watch | His first great watch | 4.6 stars, 390+ reviews |
+| Tissot PRX 40mm quartz | Swiss quartz watch | His first great watch | 4.6 stars, 390+ reviews |
 | AirPods Max 2 | Over-ear headphones | Commuters, music lovers | 4.5 stars, 1,100+ reviews |
 | Nintendo Switch 2 | Game console | Gamers, couch co-op | 4.7 stars, 6,000+ reviews |
 | Valentino Born in Roma Green Stravaganza | Cologne | Date nights | 4.7 stars, 640+ reviews |
