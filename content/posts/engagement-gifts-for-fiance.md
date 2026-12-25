@@ -75,8 +75,8 @@
    "a": "Most couples exchange it within a few weeks of the proposal or at an engagement party. Engagements often last more than a year, so a gift he can use during wedding planning, like a journal or a valet tray, gets plenty of use."
   },
   {
-   "q": "What are engagement gifts for fiance at Christmas?",
-   "a": "If you got engaged this year, combine the two: give a keepsake like the wallet or journal for Christmas and save the duffel for the honeymoon. Our Christmas gifts for fiance guide has more holiday ideas."
+   "q": "Can an engagement gift double as a Valentine's Day gift?",
+   "a": "Yes. If you got engaged recently, Valentine's Day is a natural moment for a keepsake: the Bellroy wallet with a note tucked inside or the leather journal for his vows both work, and the duffel can wait for the honeymoon. Valentine's Day 2027 is Sunday, February 14, so check the delivery date on Amazon before you order. Our [gifts for boyfriend](/gifts-for-boyfriend/) guide has more ideas."
   }
  ]
 }
@@ -84,7 +84,7 @@
 
 **Looking for engagement gifts for fiance (male)?** Did you know he needs a gift too? The best engagement gifts for a male fiance are keepsakes he'll use every day, like a **Bellroy wallet** with a note hidden inside, a **leather journal** for writing his vows, or a **RusticTown leather duffel** for the honeymoon.
 
-Every product here was in stock with Add to Cart and rated 4.3 stars or higher on Amazon when checked on November 26, 2026. Prices change often, so check the current price and delivery date on Amazon before you order. We haven't used every product here.
+Prices change often, so check the current price and delivery date on Amazon before you order. We haven't used every product here.
 
 <!-- list -->
 
