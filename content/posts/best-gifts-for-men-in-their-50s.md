@@ -109,7 +109,7 @@ Start with how he spends his free time, then pick one upgrade for that. We chose
 ## How to choose a gift for a man in his 50s
 
 - **Mark the milestone.** For a 50th birthday, a Swiss watch or a signature cologne is something he'll keep and remember.
-- **Upgrade one hobby, not five.** Golf, grilling and the backyard are where a premium tool gets used all year.
+- **Upgrade one hobby, not five.** Golf, grilling and the backyard are where a premium tool gets used all year. If his backyard hobby is watching birds, see our [smart bird feeder without a subscription](/smart-bird-feeder-no-subscription/) comparison.
 - **Think comfort and recovery.** Sleep tracking and compression boots are things many men won't buy for themselves.
 - **Check the running costs.** Some smart gadgets need a membership; we flag it on each pick.
 - **Buy from the brand or an authorized seller.** For watches and fragrance, the seller matters as much as the product.
