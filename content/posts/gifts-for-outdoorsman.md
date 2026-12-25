@@ -108,7 +108,7 @@ Start with what he does most. A hunter spends cold hours sitting still, so heate
 - **Check his gear first.** Outdoorsmen are picky about brands; a quick look in the garage tells you what he already owns.
 - **Think about the season.** For a winter birthday or Christmas, cold-weather gear like the TIDEWE heated jacket gets used right away.
 - **Size matters for apparel.** Check his jacket and boot size before buying waders or heated gear.
-- **Safety gear is a thoughtful gift.** The inReach Mini 3 Plus gives the people at home peace of mind too.
+- **Safety gear is a thoughtful gift.** The inReach Mini 3 Plus gives the people at home peace of mind too. For a hunter who keeps rifles at home, a [gun safe](/best-gun-safes-for-home/) is the other safety upgrade.
 
 ## What is a good gift for a husband who likes fishing?
 
