@@ -27,9 +27,9 @@
    "text": "A guided journal with one question a day for the two of you to answer together. Start it on Christmas morning and by next Christmas, maybe your first as a married couple, you have a full year of your engagement written down.\n\n**Best for:** couples who want something to look back on. Rated 4.3 stars or higher by thousands of buyers when we checked on November 18, 2026.\n\n**Skip it if:** he hates writing; go with the fill-in book below instead."
   },
   {
-   "title": "The gift he'll wear on the big day: Tissot PRX Powermatic 80",
+   "title": "The gift he'll wear on the big day: Tissot PRX 40mm (Swiss quartz)",
    "product": "tissot-prx",
-   "text": "A Swiss automatic watch with an integrated steel bracelet and a slim 70s-style case. A good watch is a classic engagement gift for a man, and he can wear this one at the wedding and every day after.\n\n**Best for:** the fiance who doesn't own a real watch yet. Engrave the date of the proposal on the caseback at a local jeweler for a personal touch.\n\n**Skip it if:** he already wears a smartwatch every day; see the Oura Ring below."
+   "text": "A Swiss quartz watch (Tissot model T137.410.11.041.00) with a 40mm steel case, blue dial, sapphire crystal, integrated steel bracelet and a slim 70s-style shape. It runs on a battery, so it keeps time even when he doesn't wear it for a few days. A good watch is a classic engagement gift for a man, and he can wear this one at the wedding and every day after.\n\n**Best for:** the fiance who doesn't own a real watch yet. Engrave the date of the proposal on the caseback at a local jeweler for a personal touch.\n\n**Skip it if:** he already wears a smartwatch every day; see the Oura Ring below."
   },
   {
    "title": "Best fill-in gift: What I Love About You book",
@@ -77,7 +77,7 @@
   },
   {
    "q": "Is a watch a good engagement or Christmas gift for a man?",
-   "a": "Yes. A watch is one of the most traditional gifts for a fiance, often given in return for an engagement ring. A Tissot PRX is a Swiss automatic he can wear on the wedding day and every day after, and an engraving of the proposal date makes it personal."
+   "a": "Yes. A watch is one of the most traditional gifts for a fiance, often given in return for an engagement ring. The Tissot PRX 40mm quartz is a Swiss watch he can wear on the wedding day and every day after, and an engraving of the proposal date makes it personal."
   }
  ]
 }
@@ -96,7 +96,7 @@ Every product here was checked on Amazon in November 2026 (dates on each pick): 
 | Gift | Type | Best for | Checked |
 |---|---|---|---|
 | A Year of Us couple's journal | Sentimental | Couples who want a keepsake | Nov 18 |
-| Tissot PRX Powermatic 80 | Watch | Wearing on the wedding day | Nov 18 |
+| Tissot PRX 40mm quartz | Watch | Wearing on the wedding day | Nov 18 |
 | What I Love About You book | Sentimental | Small budgets, add-on gift | Nov 18 |
 | Apple AirPods Pro 3 | Tech | iPhone users, commuters | Nov 24 |
 | Oura Ring 5 | Wearable | Fitness fans who skip watches | Nov 24 |
